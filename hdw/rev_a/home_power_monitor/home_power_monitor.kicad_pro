@@ -513,6 +513,10 @@
     [
       "c7f6620b-804f-4758-a932-e7cd1566609f",
       "+1.6V Reference"
+    ],
+    [
+      "bb38f134-b54b-4aea-8b0a-8066e4ee1f50",
+      "QSPI Flash"
     ]
   ],
   "text_variables": {},

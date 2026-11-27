@@ -518,6 +518,52 @@
 		)
 	)
 	(sheet
+		(at 88.9 125.73)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bb38f134-b54b-4aea-8b0a-8066e4ee1f50")
+		(property "Sheetname" "QSPI Flash"
+			(at 88.9 125.0184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "qspi_flash.kicad_sch"
+			(at 88.9 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 33.02 163.83)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
