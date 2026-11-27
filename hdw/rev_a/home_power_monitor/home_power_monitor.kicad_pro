@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -430,8 +430,12 @@
         "uuid": "011255fd-ec8d-4a71-97cb-a26809b169e1"
       }
     ],
-    "used_designators": "",
-    "variants": []
+    "used_designators": "#FLG1,#PWR1-20",
+    "variants": [
+      {
+        "name": "Development"
+      }
+    ]
   },
   "sheets": [
     [
@@ -489,6 +493,26 @@
     [
       "5a3cb009-ea86-4c5a-b536-c7ecf7092979",
       "current_sense_0"
+    ],
+    [
+      "ebec7dcc-eda2-496e-abe6-2b411040292a",
+      "Platform ETC"
+    ],
+    [
+      "97dcffc6-85bd-44e8-9e27-ccabad89ed2e",
+      "PGOOD LEDs"
+    ],
+    [
+      "c8c73dc7-fbf5-4841-8ecf-f616f0c6f551",
+      "Status LEDs"
+    ],
+    [
+      "3789cb60-1449-45a2-8747-56c404386949",
+      "Mechanical"
+    ],
+    [
+      "c7f6620b-804f-4758-a932-e7cd1566609f",
+      "+1.6V Reference"
     ]
   ],
   "text_variables": {},
