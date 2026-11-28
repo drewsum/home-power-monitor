@@ -1,0 +1,9 @@
+# Local history snapshots (any depth)
+.history/
+
+# CI helper output
+ci-out/
+__pycache__/
+
+# Render tool's temporary copies of the KiCad project
+*.spinrender-src.*

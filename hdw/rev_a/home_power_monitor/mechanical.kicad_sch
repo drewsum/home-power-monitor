@@ -11,7 +11,7 @@
 		(company "Drew Maatman")
 	)
 	(lib_symbols
-		(symbol "Mechanical:MountingHole"
+		(symbol "project_lib:MountingHole"
 			(pin_names
 				(offset 1.016)
 			)
@@ -112,7 +112,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 101.6 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -196,7 +196,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 120.65 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -280,7 +280,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 139.7 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -364,7 +364,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 101.6 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -448,7 +448,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 120.65 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -532,7 +532,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 158.75 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -616,7 +616,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 139.7 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -700,7 +700,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
+		(lib_id "project_lib:MountingHole")
 		(at 158.75 104.14 0)
 		(unit 1)
 		(body_style 1)
