@@ -58,7 +58,7 @@
 		)
 	)
 	(sheet
-		(at 33.02 121.92)
+		(at 33.02 134.62)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -74,7 +74,7 @@
 		)
 		(uuid "2255a18e-390d-4535-8bce-d05f458cebfe")
 		(property "Sheetname" "PIC32MZ Programming"
-			(at 33.02 121.2084 0)
+			(at 33.02 133.9084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85,7 +85,7 @@
 			)
 		)
 		(property "Sheetfile" "pic32mz_programming.kicad_sch"
-			(at 33.02 126.3146 0)
+			(at 33.02 139.0146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -104,7 +104,7 @@
 		)
 	)
 	(sheet
-		(at 33.02 96.52)
+		(at 33.02 109.22)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -120,7 +120,7 @@
 		)
 		(uuid "2f3c153b-2991-4a63-bb14-a5c9eb72c3dd")
 		(property "Sheetname" "POE Telemetry"
-			(at 33.02 95.8084 0)
+			(at 33.02 108.5084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -131,7 +131,7 @@
 			)
 		)
 		(property "Sheetfile" "poe_telemetry.kicad_sch"
-			(at 33.02 100.9146 0)
+			(at 33.02 113.6146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -349,7 +349,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "4a089e51-b5a6-48b4-aeda-7d0835bd932a")
-		(property "Sheetname" "Power over Ethernet"
+		(property "Sheetname" "POE Primary"
 			(at 33.02 83.1084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -360,7 +360,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power_over_ethernet.kicad_sch"
+		(property "Sheetfile" "power_over_ethernet_primary.kicad_sch"
 			(at 33.02 88.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1024,7 +1024,7 @@
 		)
 	)
 	(sheet
-		(at 33.02 109.22)
+		(at 33.02 121.92)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1040,7 +1040,7 @@
 		)
 		(uuid "afd42714-3636-41a7-9d47-1ad61b6efbd3")
 		(property "Sheetname" "Ethernet Jack"
-			(at 33.02 108.5084 0)
+			(at 33.02 121.2084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1051,7 +1051,7 @@
 			)
 		)
 		(property "Sheetfile" "ethernet_jack.kicad_sch"
-			(at 33.02 113.6146 0)
+			(at 33.02 126.3146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1116,7 +1116,7 @@
 		)
 	)
 	(sheet
-		(at 33.02 134.62)
+		(at 33.02 147.32)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1132,7 +1132,7 @@
 		)
 		(uuid "b539ee9c-bcc7-47dc-bd16-1c6eca18a564")
 		(property "Sheetname" "PIC32MZ Clocking"
-			(at 33.02 133.9084 0)
+			(at 33.02 146.6084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1143,7 +1143,7 @@
 			)
 		)
 		(property "Sheetfile" "pic32mz_clocking.kicad_sch"
-			(at 33.02 139.0146 0)
+			(at 33.02 151.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1300,7 +1300,7 @@
 		)
 	)
 	(sheet
-		(at 33.02 160.02)
+		(at 33.02 172.72)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1316,7 +1316,7 @@
 		)
 		(uuid "c0d9f7b0-a74b-4926-9ed4-53af26aeaedd")
 		(property "Sheetname" "USB UART"
-			(at 33.02 159.3084 0)
+			(at 33.02 172.0084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1327,7 +1327,7 @@
 			)
 		)
 		(property "Sheetfile" "usb_uart.kicad_sch"
-			(at 33.02 164.4146 0)
+			(at 33.02 177.1146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1760,7 +1760,7 @@
 		)
 	)
 	(sheet
-		(at 33.02 147.32)
+		(at 33.02 160.02)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1776,7 +1776,7 @@
 		)
 		(uuid "ef1f24f2-aae5-46ef-857c-0e30f4ae5609")
 		(property "Sheetname" "PIC32MZ IO"
-			(at 33.02 146.6084 0)
+			(at 33.02 159.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1787,7 +1787,7 @@
 			)
 		)
 		(property "Sheetfile" "pic32mz_io.kicad_sch"
-			(at 33.02 151.7146 0)
+			(at 33.02 164.4146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1801,6 +1801,52 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
 					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 33.02 96.52)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f0bc6c07-b824-40df-9fed-36419027bddb")
+		(property "Sheetname" "POE Secondary"
+			(at 33.02 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_over_ethernet_secondary.kicad_sch"
+			(at 33.02 100.9146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "42")
 				)
 			)
 		)

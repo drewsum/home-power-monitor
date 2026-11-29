@@ -430,7 +430,7 @@
         "uuid": "011255fd-ec8d-4a71-97cb-a26809b169e1"
       }
     ],
-    "used_designators": "#FLG1,#PWR1-27",
+    "used_designators": "#FLG1,#PWR1-58",
     "variants": [
       {
         "name": "Development"
@@ -460,7 +460,7 @@
     ],
     [
       "4a089e51-b5a6-48b4-aeda-7d0835bd932a",
-      "Power over Ethernet"
+      "POE Primary"
     ],
     [
       "2f3c153b-2991-4a63-bb14-a5c9eb72c3dd",
@@ -601,6 +601,10 @@
     [
       "bb38f134-b54b-4aea-8b0a-8066e4ee1f50",
       "QSPI Flash"
+    ],
+    [
+      "f0bc6c07-b824-40df-9fed-36419027bddb",
+      "POE Secondary"
     ]
   ],
   "text_variables": {},
