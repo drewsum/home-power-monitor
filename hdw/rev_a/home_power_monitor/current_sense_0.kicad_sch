@@ -1809,6 +1809,56 @@
 		)
 		(uuid "fa93db74-a05d-44c4-9418-e2092fcde8c2")
 	)
+	(label "CS0_IN+"
+		(at 109.22 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63891cc1-4520-44b1-80bf-7bc99772400f")
+	)
+	(label "CT0_IN-"
+		(at 72.39 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ba06157-f77f-4eb9-b9cd-42b028f547a5")
+	)
+	(label "CS0_VFG"
+		(at 190.5 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ce90f58-cd0f-47a9-a3d9-7360a7bcec0d")
+	)
+	(label "CS0_IN-"
+		(at 109.22 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4669684-888a-4b36-939a-d26894998b20")
+	)
+	(label "CT0_IN+"
+		(at 72.39 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef115cc8-56cf-447e-940e-cb4239b0b7e4")
+	)
 	(global_label "CURRENT_SENSE_0"
 		(shape output)
 		(at 223.52 88.9 0)
@@ -2456,7 +2506,7 @@
 				)
 			)
 		)
-		(property "Value" "AudioJack2_Ground"
+		(property "Value" "Current Transformer"
 			(at 58.42 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -430,7 +430,7 @@
         "uuid": "011255fd-ec8d-4a71-97cb-a26809b169e1"
       }
     ],
-    "used_designators": "#FLG1,#PWR1-20",
+    "used_designators": "#FLG1,#PWR1-27",
     "variants": [
       {
         "name": "Development"
@@ -493,6 +493,90 @@
     [
       "5a3cb009-ea86-4c5a-b536-c7ecf7092979",
       "current_sense_0"
+    ],
+    [
+      "d271558d-468b-45ab-a561-e2dc4c5ad638",
+      "current_sense_1"
+    ],
+    [
+      "94581a82-f3ee-49d1-8438-d9a70e1526b6",
+      "current_sense_2"
+    ],
+    [
+      "53cb8786-d09e-4562-8f83-538ae002380a",
+      "current_sense_3"
+    ],
+    [
+      "1189615c-26d2-4b72-9a3a-a3ea723e132d",
+      "current_sense_4"
+    ],
+    [
+      "5fc5435c-9458-4e59-8413-c621eba35dcc",
+      "current_sense_5"
+    ],
+    [
+      "4ee4da15-f472-401c-8cb4-bb0aee809f92",
+      "current_sense_6"
+    ],
+    [
+      "854776ed-73b4-4eb3-acc5-68e04051958a",
+      "current_sense_7"
+    ],
+    [
+      "c7bebb6c-60ca-434f-8764-90b2d9ffba16",
+      "current_sense_8"
+    ],
+    [
+      "b213306f-7c3a-478c-af49-615b177fd43d",
+      "current_sense_9"
+    ],
+    [
+      "abf00b7b-166f-443a-bec4-107a909dd76b",
+      "current_sense_10"
+    ],
+    [
+      "b5a24b06-34dc-4441-87c9-e2bbc1f7a27b",
+      "current_sense_11"
+    ],
+    [
+      "b99fabd9-b16f-4292-bba0-c5819298cda0",
+      "current_sense_12"
+    ],
+    [
+      "495bdf9b-a4d9-4b11-8f63-fd61cf236da0",
+      "current_sense_13"
+    ],
+    [
+      "f41df0a1-a949-473f-816b-1ae87a67b7fc",
+      "current_sense_14"
+    ],
+    [
+      "7f0e5341-40a5-4e87-abbe-215bf6b06fa9",
+      "current_sense_15"
+    ],
+    [
+      "e4473779-f02e-4822-99b4-6e4724e67f7f",
+      "current_sense_16"
+    ],
+    [
+      "982abb4b-a131-4b83-968f-1cf3c8768e92",
+      "current_sense_17"
+    ],
+    [
+      "980143a7-77dd-4832-8c8c-60436e89fbb9",
+      "current_sense_18"
+    ],
+    [
+      "cafb2a71-49cc-4e96-8edb-400279048318",
+      "current_sense_19"
+    ],
+    [
+      "79bcf58c-74ec-45c7-b1c2-d198e84e1eb1",
+      "current_sense_20"
+    ],
+    [
+      "6b72878a-8506-4a72-bce0-2708016a718a",
+      "current_sense_21"
     ],
     [
       "ebec7dcc-eda2-496e-abe6-2b411040292a",

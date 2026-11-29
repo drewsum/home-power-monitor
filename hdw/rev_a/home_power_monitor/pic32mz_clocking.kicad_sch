@@ -938,12 +938,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "project_lib:Ferrite_Bead"
+		(symbol "project_lib:FB_Custom"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 0)
+				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -951,7 +952,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "FB"
-				(at -3.81 0.635 90)
+				(at -1.27 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -960,8 +961,8 @@
 					)
 				)
 			)
-			(property "Value" "Device_Ferrite_Bead"
-				(at 3.81 0 90)
+			(property "Value" "FB_Custom"
+				(at 1.905 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -971,7 +972,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at -1.778 0 90)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -992,7 +993,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Inductor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1003,7 +1004,27 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(property "display_footprint" "Foot"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Ampacity" "A"
+				(at 6.35 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1014,49 +1035,72 @@
 					)
 				)
 			)
-			(symbol "Ferrite_Bead_0_1"
-				(polyline
-					(pts
-						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
+				)
+			)
+			(symbol "FB_Custom_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
 					(stroke
 						(width 0)
-						(type solid)
+						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 1.2954)
-					)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
 					(stroke
 						(width 0)
-						(type solid)
+						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -1.2192)
-					)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
 					(stroke
 						(width 0)
-						(type solid)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
 			)
-			(symbol "Ferrite_Bead_1_1"
+			(symbol "FB_Custom_1_1"
 				(pin passive line
 					(at 0 3.81 270)
-					(length 2.54)
-					(name "~"
+					(length 1.27)
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1073,8 +1117,8 @@
 				)
 				(pin passive line
 					(at 0 -3.81 90)
-					(length 2.54)
-					(name "~"
+					(length 1.27)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2706,123 +2750,6 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:Ferrite_Bead")
-		(at 143.51 97.79 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30f6b248-d5cb-4691-9bd0-34706d343a61")
-		(property "Reference" "L?"
-			(at 144.145 93.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "600R 0.5A"
-			(at 143.51 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductors_SMD:L_0603"
-			(at 143.51 96.012 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 143.51 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi-Key PN" "490-1014-1-ND"
-			(at 65.024 -110.236 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "500cd028-953a-4c82-9f64-ebb052ce65a1")
-		)
-		(pin "2"
-			(uuid "76e6d4d5-65ea-4bb8-9dd2-8e57ebea06e5")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/b539ee9c-bcc7-47dc-bd16-1c6eca18a564"
-					(reference "L?")
-					(unit 1)
-				)
-			)
-			(project "Nixie_Clock_Core"
-				(path "/16fdce21-b570-4d81-a458-e8839d611806/e5c9ef11-2d61-484d-80e2-ac34f2486528"
-					(reference "L1102")
-					(unit 1)
-				)
-			)
-			(project "LED_Panel_Controller"
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cad2d97"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e01bcc3"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e697952"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005eae2f15"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f5829c2"
-					(reference "L?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "project_lib:C_Custom")
 		(at 171.45 103.505 0)
 		(unit 1)
@@ -2957,6 +2884,129 @@
 				)
 				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f5829c2"
 					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:FB_Custom")
+		(at 143.51 45.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35258977-7455-498b-981d-6a02a4ca982b")
+		(property "Reference" "FB?"
+			(at 143.51 46.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 143.51 43.815 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:L_0402"
+			(at 143.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 143.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 143.51 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ampacity" "1.3A"
+			(at 143.51 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 143.51 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "490-16508-1-ND"
+			(at 143.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2366c712-6aa9-4b25-9d24-b97bb886e316")
+		)
+		(pin "1"
+			(uuid "bc15d7cb-1cdb-4a87-a351-d311d53adfb3")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/b539ee9c-bcc7-47dc-bd16-1c6eca18a564"
+					(reference "FB?")
 					(unit 1)
 				)
 			)
@@ -3443,18 +3493,18 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:Ferrite_Bead")
-		(at 143.51 45.72 270)
+		(lib_id "project_lib:FB_Custom")
+		(at 143.51 97.79 90)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5aa5d415-91e8-48ba-8b7c-763cab68b66d")
-		(property "Reference" "L?"
-			(at 144.145 41.91 90)
+		(uuid "5d12f74b-97b9-4d26-8a87-cb67975157d5")
+		(property "Reference" "FB?"
+			(at 143.51 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3463,8 +3513,8 @@
 				)
 			)
 		)
-		(property "Value" "600R 0.5A"
-			(at 143.51 49.53 90)
+		(property "Value" "220"
+			(at 143.51 95.885 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3473,8 +3523,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductors_SMD:L_0603"
-			(at 143.51 43.942 90)
+		(property "Footprint" "project_lib:L_0402"
+			(at 143.51 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3485,7 +3535,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 45.72 0)
+			(at 143.51 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3495,18 +3545,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 143.51 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi-Key PN" "490-1014-1-ND"
-			(at 65.024 -162.306 0)
+		(property "Description" "Inductor"
+			(at 143.51 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3516,44 +3556,60 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "1b50909e-a830-4d41-a567-c0a8c649d078")
+		(property "display_footprint" "0402"
+			(at 143.51 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ampacity" "1.3A"
+			(at 143.51 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 143.51 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "490-16508-1-ND"
+			(at 143.51 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "da995773-f823-47de-afcc-af8be68acdc4")
+			(uuid "897f3808-9580-4216-a783-37e0505bf1d8")
+		)
+		(pin "1"
+			(uuid "2584e651-a1ed-4128-bc63-d373c31fd513")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/b539ee9c-bcc7-47dc-bd16-1c6eca18a564"
-					(reference "L?")
-					(unit 1)
-				)
-			)
-			(project "Nixie_Clock_Core"
-				(path "/16fdce21-b570-4d81-a458-e8839d611806/e5c9ef11-2d61-484d-80e2-ac34f2486528"
-					(reference "L1101")
-					(unit 1)
-				)
-			)
-			(project "LED_Panel_Controller"
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cad2d97"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e01bcc3"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e697952"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005eae2f15"
-					(reference "L?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f5829c2"
-					(reference "L?")
+					(reference "FB?")
 					(unit 1)
 				)
 			)
