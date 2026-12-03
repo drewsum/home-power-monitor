@@ -2698,9 +2698,9 @@
 		)
 		(uuid "7aec7bff-f845-4c50-8097-a0d9fbd5fe88")
 	)
-	(text "Feedback:\n* Output sensing: TL431 compares the divided 12 V output to its 2.5 V reference and drives the opto LED, with type-II compensation from cathode to REF.\n* Isolation: the opto transistor pulls COMP down against a pull-up to VB, so more LED current means less duty cycle.\n* Secondary soft-start: an RC and a dual series Schottky clamp the TL431 cathode at startup so the output ramps up without overshoot, and they reset when the output collapses."
+	(text "Feedback:\n* Output sensing: TL431 compares the divided 11.4V V output to its 2.5 V reference and drives the opto LED, with type-II compensation from cathode to REF.\n* Isolation: the opto transistor pulls COMP down against a pull-up to VB, so more LED current means less duty cycle.\n* Secondary soft-start: an RC and a dual series Schottky clamp the TL431 cathode at startup so the output ramps up without overshoot, and they reset when the output collapses."
 		(exclude_from_sim no)
-		(at 21.59 165.1 0)
+		(at 21.59 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2708,6 +2708,17 @@
 			(justify left)
 		)
 		(uuid "8ebb1a08-559e-482b-bfa0-374d50688dc6")
+	)
+	(text "1 kΩ + 22 nF, cathode → REF	Type-II integrator zero ≈ 7.2 kHz\n100 pF C0G, cathode → REF	High-frequency noise pole ≈ 1.6 MHz\n2.0 kΩ, VB → COMP	Opto collector pull-up; sets the COMP swing for the opto current\n511 Ω + 10 nF, VB → COMP	Primary-side pole ≈ 6.4 kHz, zero ≈ 31 kHz\n10 kΩ + 1 µF + BAT54S	Secondary soft-start ≈ 12 ms; resets when Vout collapses"
+		(exclude_from_sim no)
+		(at 12.7 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b789c671-6f68-41bf-b6a5-ea744b8c1092")
 	)
 	(text "MIN_TOFF = 7.5k -> 0.75us\nMIN_TON = 5.1k -> 0.5us\nLLD = GND -> No light load\nTRIG/DIS = GND -> No trigger"
 		(exclude_from_sim no)
@@ -2721,25 +2732,25 @@
 		(uuid "d24fb2a5-ee67-4fb4-b870-1400ba85cfc4")
 	)
 	(junction
-		(at 148.59 115.57)
+		(at 148.59 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1314038f-75a0-41b9-9c4b-55d6ba15a655")
 	)
 	(junction
-		(at 191.77 130.81)
+		(at 191.77 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1521358f-a3d7-42b8-b3ba-f256a4dac3a3")
 	)
 	(junction
-		(at 71.12 115.57)
+		(at 71.12 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "188b26fe-8635-4158-a9be-c893d942b15e")
 	)
 	(junction
-		(at 116.84 115.57)
+		(at 116.84 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "19f91a5d-2f02-41eb-a88d-147951c7f1c5")
@@ -2751,7 +2762,7 @@
 		(uuid "1f0b063b-e0bb-4cdd-a7be-9e4a712b9a47")
 	)
 	(junction
-		(at 71.12 138.43)
+		(at 71.12 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "311dedb0-effb-4229-b18f-7158546fcb87")
@@ -2769,13 +2780,13 @@
 		(uuid "669e7021-d270-4b16-b9c5-5aad7e7fbf23")
 	)
 	(junction
-		(at 135.89 143.51)
+		(at 135.89 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "69b80bf0-650f-4e9e-b6f1-25973550f24b")
 	)
 	(junction
-		(at 116.84 128.27)
+		(at 116.84 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6fac24c1-3b96-487e-8841-3a5b385d1f12")
@@ -2785,6 +2796,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7755a689-13cf-4fd4-b3f7-69dcb9572d03")
+	)
+	(junction
+		(at 191.77 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "795b0350-9061-43ce-9445-394a6a36a511")
 	)
 	(junction
 		(at 43.18 67.31)
@@ -2805,7 +2822,7 @@
 		(uuid "87388576-80a6-47b4-9c73-5acca39095bc")
 	)
 	(junction
-		(at 191.77 143.51)
+		(at 191.77 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94b87665-1e39-42cf-8a60-f9702dc11f76")
@@ -2829,7 +2846,7 @@
 		(uuid "a3858450-b7aa-436d-bd74-200e9b9f7c5c")
 	)
 	(junction
-		(at 83.82 138.43)
+		(at 83.82 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a697ef93-4c2a-43f8-bc9f-13378052c992")
@@ -2847,13 +2864,13 @@
 		(uuid "d0cb9cff-a92b-4753-bd12-fc2d28315393")
 	)
 	(junction
-		(at 135.89 115.57)
+		(at 135.89 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d2e92ffc-06ea-409f-b037-187731f3869b")
 	)
 	(junction
-		(at 148.59 130.81)
+		(at 148.59 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d4086ddd-2a0b-4476-8e16-593ace508edf")
@@ -2871,13 +2888,13 @@
 		(uuid "e4147d96-84fd-476b-b678-167c3e2a5e6f")
 	)
 	(junction
-		(at 148.59 143.51)
+		(at 148.59 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e87de555-1a45-4f2b-8c02-576c35624da3")
 	)
 	(junction
-		(at 181.61 143.51)
+		(at 181.61 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fc85898f-9031-41ff-a03b-7908ad377d37")
@@ -2934,7 +2951,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 115.57) (xy 135.89 115.57)
+			(xy 116.84 116.84) (xy 135.89 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2944,7 +2961,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 138.43) (xy 71.12 138.43)
+			(xy 33.02 139.7) (xy 71.12 139.7)
 		)
 		(stroke
 			(width 0)
@@ -2994,7 +3011,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 128.27) (xy 116.84 128.27)
+			(xy 130.81 129.54) (xy 116.84 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3004,7 +3021,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 125.73) (xy 104.14 138.43)
+			(xy 104.14 127) (xy 104.14 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3014,7 +3031,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 135.89) (xy 83.82 138.43)
+			(xy 83.82 137.16) (xy 83.82 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3064,7 +3081,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 143.51) (xy 135.89 147.32)
+			(xy 135.89 144.78) (xy 135.89 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3084,7 +3101,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 138.43) (xy 86.36 138.43)
+			(xy 83.82 139.7) (xy 86.36 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3094,7 +3111,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 143.51) (xy 161.29 143.51)
+			(xy 148.59 144.78) (xy 161.29 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3154,7 +3171,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 118.11) (xy 191.77 115.57)
+			(xy 191.77 119.38) (xy 191.77 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3174,7 +3191,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 143.51) (xy 135.89 143.51)
+			(xy 101.6 144.78) (xy 135.89 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3194,7 +3211,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 115.57) (xy 33.02 115.57)
+			(xy 71.12 116.84) (xy 33.02 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3254,7 +3271,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 125.73) (xy 83.82 128.27)
+			(xy 83.82 127) (xy 83.82 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3284,7 +3301,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 115.57) (xy 191.77 115.57)
+			(xy 148.59 116.84) (xy 191.77 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3294,7 +3311,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 143.51) (xy 191.77 143.51)
+			(xy 181.61 144.78) (xy 191.77 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3304,7 +3321,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 154.94) (xy 181.61 143.51)
+			(xy 181.61 156.21) (xy 181.61 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3354,7 +3371,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 152.4) (xy 135.89 153.67)
+			(xy 135.89 153.67) (xy 135.89 154.94)
 		)
 		(stroke
 			(width 0)
@@ -3364,7 +3381,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 146.05) (xy 83.82 143.51)
+			(xy 83.82 147.32) (xy 83.82 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3374,7 +3391,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 130.81) (xy 148.59 143.51)
+			(xy 148.59 132.08) (xy 148.59 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3384,7 +3401,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 146.05) (xy 191.77 143.51)
+			(xy 191.77 147.32) (xy 191.77 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3424,7 +3441,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 130.81) (xy 161.29 130.81)
+			(xy 148.59 132.08) (xy 161.29 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3434,7 +3451,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 143.51) (xy 135.89 143.51)
+			(xy 148.59 144.78) (xy 135.89 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3474,7 +3491,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 115.57) (xy 116.84 115.57)
+			(xy 104.14 116.84) (xy 116.84 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3494,7 +3511,17 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 125.73) (xy 191.77 130.81)
+			(xy 191.77 114.3) (xy 191.77 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9346d3cb-4556-499c-ac54-8153198def07")
+	)
+	(wire
+		(pts
+			(xy 191.77 127) (xy 191.77 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3524,7 +3551,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 128.27) (xy 116.84 146.05)
+			(xy 116.84 129.54) (xy 116.84 147.32)
 		)
 		(stroke
 			(width 0)
@@ -3534,7 +3561,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 143.51) (xy 171.45 143.51)
+			(xy 168.91 144.78) (xy 171.45 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3554,7 +3581,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 128.27) (xy 71.12 115.57)
+			(xy 71.12 129.54) (xy 71.12 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3574,7 +3601,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 115.57) (xy 83.82 115.57)
+			(xy 71.12 116.84) (xy 83.82 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3584,7 +3611,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 149.86) (xy 165.1 149.86)
+			(xy 138.43 151.13) (xy 165.1 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3604,7 +3631,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 125.73) (xy 116.84 128.27)
+			(xy 116.84 127) (xy 116.84 129.54)
 		)
 		(stroke
 			(width 0)
@@ -3624,7 +3651,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 125.73) (xy 148.59 130.81)
+			(xy 148.59 127) (xy 148.59 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3634,7 +3661,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 149.86) (xy 165.1 154.94)
+			(xy 165.1 151.13) (xy 165.1 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3674,7 +3701,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 135.89) (xy 135.89 143.51)
+			(xy 135.89 137.16) (xy 135.89 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3694,7 +3721,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 115.57) (xy 116.84 118.11)
+			(xy 116.84 116.84) (xy 116.84 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3704,7 +3731,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 143.51) (xy 86.36 143.51)
+			(xy 83.82 144.78) (xy 86.36 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3714,7 +3741,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 130.81) (xy 191.77 143.51)
+			(xy 191.77 132.08) (xy 191.77 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3724,7 +3751,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 130.81) (xy 191.77 130.81)
+			(xy 168.91 132.08) (xy 191.77 132.08)
 		)
 		(stroke
 			(width 0)
@@ -3734,7 +3761,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 115.57) (xy 135.89 120.65)
+			(xy 135.89 116.84) (xy 135.89 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3744,7 +3771,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 118.11) (xy 148.59 115.57)
+			(xy 148.59 119.38) (xy 148.59 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3764,7 +3791,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 135.89) (xy 71.12 138.43)
+			(xy 71.12 137.16) (xy 71.12 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3774,7 +3801,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 138.43) (xy 101.6 138.43)
+			(xy 104.14 139.7) (xy 101.6 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3804,7 +3831,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 115.57) (xy 83.82 118.11)
+			(xy 83.82 116.84) (xy 83.82 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3814,7 +3841,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 154.94) (xy 181.61 154.94)
+			(xy 165.1 156.21) (xy 181.61 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3864,7 +3891,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 118.11) (xy 104.14 115.57)
+			(xy 104.14 119.38) (xy 104.14 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3884,7 +3911,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 138.43) (xy 83.82 138.43)
+			(xy 71.12 139.7) (xy 83.82 139.7)
 		)
 		(stroke
 			(width 0)
@@ -3894,7 +3921,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 115.57) (xy 135.89 115.57)
+			(xy 148.59 116.84) (xy 135.89 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3914,7 +3941,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 143.51) (xy 181.61 143.51)
+			(xy 179.07 144.78) (xy 181.61 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3958,7 +3985,7 @@
 	)
 	(global_label "POE_VB"
 		(shape input)
-		(at 33.02 115.57 180)
+		(at 33.02 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3968,7 +3995,7 @@
 		)
 		(uuid "2226a175-89cb-4cde-a607-0f02ad2f6309")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.9591 115.57 0)
+			(at 22.9591 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +4081,7 @@
 	)
 	(global_label "POE_COMP"
 		(shape output)
-		(at 33.02 138.43 180)
+		(at 33.02 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4064,7 +4091,7 @@
 		)
 		(uuid "b5a8913b-815a-415d-a083-2287a77ad90b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.9958 138.43 0)
+			(at 19.9958 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4276,7 +4303,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0402"
 			(at 232.41 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4286,7 +4313,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "Tol"
+		(property "Tolerance" "1%"
 			(at 232.41 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4296,7 +4323,7 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
+		(property "Wattage" "1/16W"
 			(at 232.41 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4397,7 +4424,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0402"
 			(at 118.11 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4407,7 +4434,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "Tol"
+		(property "Tolerance" "1%"
 			(at 118.11 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4417,7 +4444,7 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
+		(property "Wattage" "1/16W"
 			(at 118.11 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4455,7 +4482,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:C_Custom")
-		(at 165.1 130.81 90)
+		(at 165.1 132.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -4465,7 +4492,7 @@
 		(dnp no)
 		(uuid "10ee5677-bf7a-4710-b5a8-cfb83402a8b9")
 		(property "Reference" "C?"
-			(at 165.1 116.84 90)
+			(at 165.1 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4474,8 +4501,8 @@
 				)
 			)
 		)
-		(property "Value" "C"
-			(at 165.1 119.38 90)
+		(property "Value" "100pF"
+			(at 165.1 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4485,7 +4512,7 @@
 			)
 		)
 		(property "Footprint" "project_lib:C_0402"
-			(at 168.91 129.8448 0)
+			(at 168.91 131.1148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4496,7 +4523,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 130.175 0)
+			(at 162.56 131.445 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4507,7 +4534,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 165.1 130.81 0)
+			(at 165.1 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4518,7 +4545,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 165.1 121.92 90)
+			(at 165.1 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4528,7 +4555,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 165.1 124.46 90)
+			(at 165.1 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4537,8 +4564,8 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7R"
-			(at 165.1 127 90)
+		(property "Dielectric" "NP0"
+			(at 165.1 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4547,8 +4574,8 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 165.1 130.81 0)
+		(property "Digi-Key PN" ""
+			(at 165.1 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4559,7 +4586,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 165.1 130.81 0)
+			(at 165.1 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4579,6 +4606,138 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
 					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:R_Custom")
+		(at 191.77 110.49 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12b65068-5273-4b56-a3e3-3b401689d113")
+		(property "Reference" "R?"
+			(at 193.294 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 191.77 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:R_0402"
+			(at 191.77 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 191.77 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 186.944 108.458 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 187.198 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Wattage" "1/16W"
+			(at 186.436 112.268 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" ""
+			(at 184.15 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 191.77 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65d2e570-f893-4809-9d40-663c2a7fae9b")
+		)
+		(pin "2"
+			(uuid "a2adca21-8733-49ca-b231-16be9ca51237")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
+					(reference "R?")
 					(unit 1)
 				)
 			)
@@ -4663,7 +4822,7 @@
 	)
 	(symbol
 		(lib_id "Isolator:TCMT1107")
-		(at 93.98 140.97 0)
+		(at 93.98 142.24 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4674,7 +4833,7 @@
 		(dnp no)
 		(uuid "1b4ffb8a-a5df-4789-b27d-3de94c12f9f7")
 		(property "Reference" "U?"
-			(at 93.98 135.89 0)
+			(at 93.98 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4684,7 +4843,7 @@
 			)
 		)
 		(property "Value" "TCMT1107"
-			(at 93.98 146.05 0)
+			(at 93.98 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4694,7 +4853,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOP-4_4.4x2.6mm_P1.27mm"
-			(at 93.98 148.59 0)
+			(at 93.98 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4705,7 +4864,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/83510/tcmt1100.pdf"
-			(at 93.98 142.24 0)
+			(at 93.98 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4717,7 +4876,7 @@
 			)
 		)
 		(property "Description" "Optocoupler, Vce 70V, CTR 80-160%, Viso 3750V (RMS), SOP-4"
-			(at 93.98 140.97 0)
+			(at 93.98 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4813,7 +4972,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0402"
 			(at 119.634 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4833,7 +4992,7 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
+		(property "Wattage" "1/16W"
 			(at 119.126 85.598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4882,7 +5041,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:GND")
-		(at 135.89 153.67 0)
+		(at 135.89 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4892,7 +5051,7 @@
 		(dnp no)
 		(uuid "1fc05b46-d528-4059-a708-d78afcc2b260")
 		(property "Reference" "#PWR037"
-			(at 135.89 160.02 0)
+			(at 135.89 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4903,7 +5062,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 157.48 0)
+			(at 135.89 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4913,7 +5072,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 153.67 0)
+			(at 135.89 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4924,7 +5083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 153.67 0)
+			(at 135.89 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4935,7 +5094,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 153.67 0)
+			(at 135.89 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4959,7 +5118,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:R_Custom")
-		(at 165.1 143.51 90)
+		(at 165.1 144.78 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4969,7 +5128,7 @@
 		(dnp no)
 		(uuid "22c6a98d-2648-45b4-a77d-a6a96688e8c7")
 		(property "Reference" "R?"
-			(at 165.1 146.05 90)
+			(at 165.1 147.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4978,8 +5137,8 @@
 				)
 			)
 		)
-		(property "Value" "R"
-			(at 165.1 143.51 90)
+		(property "Value" "1k"
+			(at 165.1 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4989,7 +5148,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 143.51 0)
+			(at 165.1 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,7 +5159,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 143.51 0)
+			(at 165.1 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5011,7 +5170,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 165.1 143.51 0)
+			(at 165.1 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5021,8 +5180,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 165.1 140.97 90)
+		(property "display_footprint" "0402"
+			(at 165.1 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5031,8 +5190,8 @@
 				)
 			)
 		)
-		(property "Tolerance" "Tol"
-			(at 165.1 138.43 90)
+		(property "Tolerance" "1%"
+			(at 165.1 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5041,8 +5200,8 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
-			(at 165.1 135.89 90)
+		(property "Wattage" "1/16W"
+			(at 165.1 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5052,7 +5211,7 @@
 			)
 		)
 		(property "Digi-Key PN" "PN"
-			(at 154.94 135.89 0)
+			(at 154.94 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5078,9 +5237,8 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:R_Custom")
-		(at 116.84 121.92 0)
-		(mirror y)
+		(lib_id "project_lib:C_Custom")
+		(at 256.54 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -5088,30 +5246,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3cdf6100-be0c-4e3e-95c5-3ce45134fa9a")
-		(property "Reference" "R?"
-			(at 118.364 121.92 0)
+		(uuid "3ac83e38-e85f-43f0-90e9-0398166b79ee")
+		(property "Reference" "C?"
+			(at 257.175 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 116.84 121.92 90)
+		(property "Value" "22uF"
+			(at 257.175 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "project_lib:R_0402"
-			(at 116.84 121.92 0)
+		(property "Footprint" ""
+			(at 257.5052 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,7 +5281,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 121.92 0)
+			(at 257.175 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5133,7 +5292,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 116.84 121.92 0)
+			(at 256.54 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5142,38 +5301,41 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 112.014 119.888 0)
+		(property "display_footprint" "1206"
+			(at 252.73 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Tolerance" "1%"
-			(at 112.268 121.92 0)
+		(property "Voltage" "25V"
+			(at 252.73 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Wattage" "W"
-			(at 111.506 123.698 0)
+		(property "Dielectric" "X6S"
+			(at 252.73 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 109.22 111.76 0)
+			(at 267.335 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5184,7 +5346,139 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 116.84 121.92 0)
+			(at 256.54 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28f42d84-6e9c-4b80-a260-f62b85117ffa")
+		)
+		(pin "2"
+			(uuid "fd72f0ef-458c-49d8-9fea-47afe01aebd8")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
+					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:R_Custom")
+		(at 116.84 123.19 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3cdf6100-be0c-4e3e-95c5-3ce45134fa9a")
+		(property "Reference" "R?"
+			(at 118.364 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 116.84 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:R_0402"
+			(at 116.84 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 112.014 121.158 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 112.268 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Wattage" "1/16W"
+			(at 111.506 124.968 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" ""
+			(at 109.22 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 116.84 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5211,7 +5505,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:GND_POE")
-		(at 83.82 146.05 0)
+		(at 83.82 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5221,7 +5515,7 @@
 		(dnp no)
 		(uuid "3d434f0c-f56c-4e0d-b6fd-f45e6d6da7d1")
 		(property "Reference" "#PWR035"
-			(at 83.82 152.4 0)
+			(at 83.82 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5232,7 +5526,7 @@
 			)
 		)
 		(property "Value" "GND_POE"
-			(at 83.82 149.86 0)
+			(at 83.82 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5242,7 +5536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 146.05 0)
+			(at 83.82 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5253,7 +5547,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 146.05 0)
+			(at 83.82 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5264,7 +5558,7 @@
 			)
 		)
 		(property "Description" "GROUND power-flag symbol"
-			(at 83.82 146.05 0)
+			(at 83.82 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5637,7 +5931,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:C_Custom")
-		(at 116.84 149.86 0)
+		(at 116.84 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -5647,7 +5941,7 @@
 		(dnp no)
 		(uuid "463b7c70-1f83-463b-937d-973f769104e6")
 		(property "Reference" "C?"
-			(at 117.475 147.32 0)
+			(at 117.475 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5658,7 +5952,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 117.475 152.4 0)
+			(at 117.475 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5669,7 +5963,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 117.8052 153.67 0)
+			(at 117.8052 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5680,7 +5974,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 117.475 147.32 0)
+			(at 117.475 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5691,7 +5985,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 116.84 149.86 0)
+			(at 116.84 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5700,8 +5994,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 113.03 147.32 0)
+		(property "display_footprint" "0603"
+			(at 113.03 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5711,8 +6005,8 @@
 				(justify right)
 			)
 		)
-		(property "Voltage" "V"
-			(at 113.03 149.86 0)
+		(property "Voltage" "25V"
+			(at 113.03 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5723,7 +6017,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 113.03 152.4 0)
+			(at 113.03 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5734,7 +6028,7 @@
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 127.635 137.16 0)
+			(at 127.635 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5745,7 +6039,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 116.84 149.86 0)
+			(at 116.84 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5835,7 +6129,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0603"
 			(at 222.25 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5846,7 +6140,7 @@
 				(justify right)
 			)
 		)
-		(property "Voltage" "V"
+		(property "Voltage" "25V"
 			(at 222.25 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6037,141 +6331,6 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:C_Custom")
-		(at 218.44 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4e6c645b-ee5a-4e78-98cf-99bc9f7a96b8")
-		(property "Reference" "C?"
-			(at 219.075 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 219.075 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.4052 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.075 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "display_footprint" "Foot"
-			(at 214.63 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "V"
-			(at 214.63 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 214.63 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Digi-Key PN" ""
-			(at 229.235 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 218.44 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d27238c0-633a-4e63-be8e-3ebaaa4264ec")
-		)
-		(pin "2"
-			(uuid "69c98f23-4498-43b4-a9f1-e859da04731f")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
-					(reference "C?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "project_lib:GND")
 		(at 96.52 69.85 90)
 		(unit 1)
@@ -6251,40 +6410,39 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:C_Custom")
-		(at 205.74 45.72 0)
+		(lib_id "power:+12V")
+		(at 191.77 106.68 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "56c84699-20fa-49c0-8366-092e9e482f0e")
-		(property "Reference" "C?"
-			(at 206.375 43.18 0)
+		(uuid "5c689b2e-ee69-4bb2-bb50-834bd9dc2b21")
+		(property "Reference" "#PWR073"
+			(at 191.77 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 206.375 48.26 0)
+		(property "Value" "+12V"
+			(at 191.77 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 206.7052 49.53 0)
+			(at 191.77 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6295,7 +6453,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 206.375 43.18 0)
+			(at 191.77 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6305,62 +6463,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 205.74 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "display_footprint" "Foot"
-			(at 201.93 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "V"
-			(at 201.93 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 201.93 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Digi-Key PN" ""
-			(at 216.535 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 205.74 45.72 0)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 191.77 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6371,150 +6475,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b010e9e2-851a-4e01-ad37-19c01a8f0f9c")
-		)
-		(pin "2"
-			(uuid "ac0440a2-52d5-49d7-8df1-cd3c723a3ba8")
+			(uuid "653415d7-3a9f-44b7-b3b4-0e3236c9a894")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
-					(reference "C?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:C_Custom")
-		(at 231.14 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5fb1efae-6686-4966-88b0-3488b72d6f4f")
-		(property "Reference" "C?"
-			(at 231.775 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 231.775 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 232.1052 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.775 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 231.14 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "display_footprint" "Foot"
-			(at 227.33 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "V"
-			(at 227.33 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 227.33 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Digi-Key PN" ""
-			(at 241.935 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 231.14 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec88b322-0a4a-46b7-8df5-4d3041022a53")
-		)
-		(pin "2"
-			(uuid "21417ac5-6cb2-41e6-b326-ef088fe084cc")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
-					(reference "C?")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -6522,7 +6488,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:GND")
-		(at 116.84 153.67 0)
+		(at 116.84 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6532,7 +6498,7 @@
 		(dnp no)
 		(uuid "6158cd89-5439-47f7-af86-b4c6af00597b")
 		(property "Reference" "#PWR036"
-			(at 116.84 160.02 0)
+			(at 116.84 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6543,7 +6509,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 116.84 157.48 0)
+			(at 116.84 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6553,7 +6519,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 153.67 0)
+			(at 116.84 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6564,7 +6530,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 153.67 0)
+			(at 116.84 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6575,7 +6541,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 116.84 153.67 0)
+			(at 116.84 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6592,141 +6558,6 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:C_Custom")
-		(at 256.54 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "61777733-695f-4dd4-b301-6a71a9566985")
-		(property "Reference" "C?"
-			(at 257.175 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 257.175 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 257.5052 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.175 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 256.54 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "display_footprint" "Foot"
-			(at 252.73 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "V"
-			(at 252.73 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 252.73 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Digi-Key PN" ""
-			(at 267.335 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 256.54 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aef7211c-9a04-471f-9c37-19562c2b6985")
-		)
-		(pin "2"
-			(uuid "c3f67220-f41d-4b37-b37a-9c7afc43b0d5")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
-					(reference "C?")
 					(unit 1)
 				)
 			)
@@ -6797,7 +6628,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0402"
 			(at 233.934 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,7 +6648,7 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
+		(property "Wattage" "1/16W"
 			(at 233.426 85.598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6866,7 +6697,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:R_Custom")
-		(at 148.59 121.92 0)
+		(at 148.59 123.19 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6877,7 +6708,7 @@
 		(dnp no)
 		(uuid "63f7c268-1ef8-4571-a45b-dbdd59c40cfc")
 		(property "Reference" "R?"
-			(at 150.114 121.92 0)
+			(at 150.114 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6887,18 +6718,18 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 148.59 121.92 90)
+		(property "Value" "2.52k"
+			(at 148.59 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
 			)
 		)
 		(property "Footprint" "project_lib:R_0402"
-			(at 148.59 121.92 0)
+			(at 148.59 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6909,7 +6740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 121.92 0)
+			(at 148.59 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6920,7 +6751,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 121.92 0)
+			(at 148.59 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6929,8 +6760,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 143.764 119.888 0)
+		(property "display_footprint" "0402"
+			(at 143.764 121.158 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6940,7 +6771,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 144.018 121.92 0)
+			(at 144.018 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6949,8 +6780,8 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
-			(at 143.256 123.698 0)
+		(property "Wattage" "1/16W"
+			(at 143.256 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6960,7 +6791,7 @@
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 140.97 111.76 0)
+			(at 140.97 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6971,7 +6802,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 148.59 121.92 0)
+			(at 148.59 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7193,7 +7024,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:R_Custom")
-		(at 71.12 132.08 0)
+		(at 71.12 133.35 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7204,7 +7035,7 @@
 		(dnp no)
 		(uuid "697ea942-c1fb-48ae-9c5b-153d0cf422d4")
 		(property "Reference" "R?"
-			(at 72.644 132.08 0)
+			(at 72.644 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7214,8 +7045,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 71.12 132.08 90)
+		(property "Value" "2k"
+			(at 71.12 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7225,7 +7056,7 @@
 			)
 		)
 		(property "Footprint" "project_lib:R_0402"
-			(at 71.12 132.08 0)
+			(at 71.12 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7236,7 +7067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 132.08 0)
+			(at 71.12 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7247,7 +7078,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 132.08 0)
+			(at 71.12 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7256,8 +7087,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 66.294 130.048 0)
+		(property "display_footprint" "0402"
+			(at 66.294 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7267,7 +7098,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 66.548 132.08 0)
+			(at 66.548 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7276,8 +7107,8 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
-			(at 65.786 133.858 0)
+		(property "Wattage" "1/16W"
+			(at 65.786 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7287,7 +7118,7 @@
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 63.5 121.92 0)
+			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7298,7 +7129,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 71.12 132.08 0)
+			(at 71.12 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7318,6 +7149,141 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
 					(reference "R?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 205.74 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6bcbef55-1c47-4506-9dae-50b017aadf51")
+		(property "Reference" "C?"
+			(at 206.375 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 206.375 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 206.7052 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 206.375 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "1206"
+			(at 201.93 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 201.93 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X6S"
+			(at 201.93 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Digi-Key PN" ""
+			(at 216.535 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 205.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "366590a8-8b3f-44cd-af49-d09e0a51b63a")
+		)
+		(pin "2"
+			(uuid "dc8a7e58-f82d-42ef-a848-fc3261a473f1")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
+					(reference "C?")
 					(unit 1)
 				)
 			)
@@ -7388,7 +7354,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0402"
 			(at 132.334 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7408,7 +7374,7 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
+		(property "Wattage" "1/16W"
 			(at 131.826 85.598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7592,7 +7558,7 @@
 	)
 	(symbol
 		(lib_id "Diode:BAT54S")
-		(at 135.89 128.27 270)
+		(at 135.89 129.54 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7603,7 +7569,7 @@
 		(dnp no)
 		(uuid "707a94f6-9a0e-424a-9318-e47cf075a7c6")
 		(property "Reference" "D?"
-			(at 130.81 125.73 0)
+			(at 130.81 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7614,7 +7580,7 @@
 			)
 		)
 		(property "Value" "BAT54S"
-			(at 139.065 134.62 0)
+			(at 139.065 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7625,7 +7591,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 139.065 126.365 0)
+			(at 139.065 127.635 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7637,7 +7603,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds11005.pdf"
-			(at 135.89 131.318 0)
+			(at 135.89 132.588 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7648,7 +7614,7 @@
 			)
 		)
 		(property "Description" "Vr 30V, If 200mA, Dual schottky barrier diode, in series, SOT-323"
-			(at 135.89 128.27 0)
+			(at 135.89 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7904,7 +7870,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:GND")
-		(at 191.77 153.67 0)
+		(at 191.77 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7914,7 +7880,7 @@
 		(dnp no)
 		(uuid "85cd866c-62ab-424d-88a3-a4abb963c034")
 		(property "Reference" "#PWR038"
-			(at 191.77 160.02 0)
+			(at 191.77 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7925,7 +7891,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 191.77 157.48 0)
+			(at 191.77 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7935,7 +7901,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 153.67 0)
+			(at 191.77 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7946,7 +7912,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 153.67 0)
+			(at 191.77 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7957,7 +7923,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 191.77 153.67 0)
+			(at 191.77 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7981,7 +7947,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:R_Custom")
-		(at 104.14 121.92 0)
+		(at 104.14 123.19 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7992,7 +7958,7 @@
 		(dnp no)
 		(uuid "86eb66ac-872b-4e85-ae13-d0a610903751")
 		(property "Reference" "R?"
-			(at 105.664 121.92 0)
+			(at 105.664 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8002,8 +7968,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 104.14 121.92 90)
+		(property "Value" "2k"
+			(at 104.14 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8013,7 +7979,7 @@
 			)
 		)
 		(property "Footprint" "project_lib:R_0402"
-			(at 104.14 121.92 0)
+			(at 104.14 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8024,7 +7990,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 121.92 0)
+			(at 104.14 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8035,7 +8001,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 121.92 0)
+			(at 104.14 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8044,8 +8010,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 99.314 119.888 0)
+		(property "display_footprint" "0402"
+			(at 99.314 121.158 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8055,7 +8021,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 99.568 121.92 0)
+			(at 99.568 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8064,8 +8030,8 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
-			(at 98.806 123.698 0)
+		(property "Wattage" "1/16W"
+			(at 98.806 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8075,7 +8041,7 @@
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 96.52 111.76 0)
+			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8086,7 +8052,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 104.14 121.92 0)
+			(at 104.14 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8132,7 +8098,7 @@
 				)
 			)
 		)
-		(property "Value" "L_Custom"
+		(property "Value" "47uH"
 			(at 181.61 37.465 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +8141,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "SRP1265A"
 			(at 181.61 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8185,7 +8151,7 @@
 				)
 			)
 		)
-		(property "Ampacity" "A"
+		(property "Ampacity" "6.5A"
 			(at 181.61 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8195,8 +8161,19 @@
 				)
 			)
 		)
-		(property "Tolerance" "Tol"
+		(property "Tolerance" "20%"
 			(at 181.61 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "SRP1265A-470MCT-ND"
+			(at 181.61 39.37 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8222,7 +8199,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:R_Custom")
-		(at 191.77 121.92 0)
+		(at 191.77 123.19 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8233,7 +8210,7 @@
 		(dnp no)
 		(uuid "954f77f3-1d33-4f1b-9325-4902d201f3c2")
 		(property "Reference" "R?"
-			(at 193.294 121.92 0)
+			(at 193.294 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8243,8 +8220,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 191.77 121.92 90)
+		(property "Value" "10k"
+			(at 191.77 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8254,7 +8231,7 @@
 			)
 		)
 		(property "Footprint" "project_lib:R_0402"
-			(at 191.77 121.92 0)
+			(at 191.77 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8265,7 +8242,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 121.92 0)
+			(at 191.77 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8276,7 +8253,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 121.92 0)
+			(at 191.77 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8285,8 +8262,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 186.944 119.888 0)
+		(property "display_footprint" "0402"
+			(at 186.944 121.158 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8296,7 +8273,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 187.198 121.92 0)
+			(at 187.198 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8305,8 +8282,8 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
-			(at 186.436 123.698 0)
+		(property "Wattage" "1/16W"
+			(at 186.436 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8316,7 +8293,7 @@
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 184.15 111.76 0)
+			(at 184.15 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8327,7 +8304,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 191.77 121.92 0)
+			(at 191.77 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8431,7 +8408,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:R_Custom")
-		(at 191.77 149.86 0)
+		(at 191.77 151.13 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8442,7 +8419,7 @@
 		(dnp no)
 		(uuid "984e17d5-00e4-482e-9d25-e635ffea8fb2")
 		(property "Reference" "R?"
-			(at 193.294 149.86 0)
+			(at 193.294 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8452,18 +8429,18 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 191.77 149.86 90)
+		(property "Value" "2.80k"
+			(at 191.77 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
 			)
 		)
 		(property "Footprint" "project_lib:R_0402"
-			(at 191.77 149.86 0)
+			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8474,7 +8451,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 149.86 0)
+			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8485,7 +8462,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 149.86 0)
+			(at 191.77 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8494,8 +8471,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 186.944 147.828 0)
+		(property "display_footprint" "0402"
+			(at 186.944 149.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8505,7 +8482,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 187.198 149.86 0)
+			(at 187.198 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8514,8 +8491,8 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
-			(at 186.436 151.638 0)
+		(property "Wattage" "1/16W"
+			(at 186.436 152.908 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8525,7 +8502,7 @@
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 184.15 139.7 0)
+			(at 184.15 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8536,7 +8513,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 191.77 149.86 0)
+			(at 191.77 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8640,7 +8617,7 @@
 	)
 	(symbol
 		(lib_id "Reference_Voltage:TL431DCK")
-		(at 135.89 149.86 270)
+		(at 135.89 151.13 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8652,7 +8629,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa1abb26-a99b-40b3-9f96-dc6730f7e8de")
 		(property "Reference" "U?"
-			(at 133.35 148.5899 90)
+			(at 133.35 149.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8663,7 +8640,7 @@
 			)
 		)
 		(property "Value" "TL431DCK"
-			(at 133.35 151.1299 90)
+			(at 133.35 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8674,7 +8651,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 131.318 149.86 0)
+			(at 131.318 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8686,7 +8663,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl431.pdf"
-			(at 127.508 148.59 0)
+			(at 127.508 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8698,7 +8675,7 @@
 			)
 		)
 		(property "Description" "Shunt Regulator, SC-70"
-			(at 129.54 150.368 0)
+			(at 129.54 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8971,6 +8948,141 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
 					(reference "Q?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 231.14 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c046e479-cd6c-4a84-bffb-88b7f4d3e7d9")
+		(property "Reference" "C?"
+			(at 231.775 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 231.775 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.1052 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.775 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 231.14 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "1206"
+			(at 227.33 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 227.33 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X6S"
+			(at 227.33 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Digi-Key PN" ""
+			(at 241.935 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d804f4f-2bd9-4dc8-a774-946afa08abf7")
+		)
+		(pin "2"
+			(uuid "ce6bb10d-7889-4f40-a111-da9fba50a7e5")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
+					(reference "C?")
 					(unit 1)
 				)
 			)
@@ -9281,7 +9393,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:R_Custom")
-		(at 83.82 132.08 0)
+		(at 83.82 133.35 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -9292,7 +9404,7 @@
 		(dnp no)
 		(uuid "cd85ecd7-b15a-4926-8d43-9bd964ab6422")
 		(property "Reference" "R?"
-			(at 85.344 132.08 0)
+			(at 85.344 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9302,8 +9414,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 83.82 132.08 90)
+		(property "Value" "511"
+			(at 83.82 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9313,7 +9425,7 @@
 			)
 		)
 		(property "Footprint" "project_lib:R_0402"
-			(at 83.82 132.08 0)
+			(at 83.82 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9324,7 +9436,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 132.08 0)
+			(at 83.82 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9335,7 +9447,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 132.08 0)
+			(at 83.82 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9345,7 +9457,7 @@
 			)
 		)
 		(property "display_footprint" "Foot"
-			(at 78.994 130.048 0)
+			(at 78.994 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9355,7 +9467,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 79.248 132.08 0)
+			(at 79.248 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9365,7 +9477,7 @@
 			)
 		)
 		(property "Wattage" "W"
-			(at 78.486 133.858 0)
+			(at 78.486 135.128 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9375,7 +9487,7 @@
 			)
 		)
 		(property "Digi-Key PN" ""
-			(at 76.2 121.92 0)
+			(at 76.2 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9386,7 +9498,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 83.82 132.08 0)
+			(at 83.82 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9553,7 +9665,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0402"
 			(at 246.634 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9573,7 +9685,7 @@
 				)
 			)
 		)
-		(property "Wattage" "W"
+		(property "Wattage" "1/16W"
 			(at 246.126 85.598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9622,7 +9734,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:C_Custom")
-		(at 83.82 121.92 0)
+		(at 83.82 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9632,7 +9744,7 @@
 		(dnp no)
 		(uuid "d96001a9-7781-473a-b1aa-4d78eae2e369")
 		(property "Reference" "C?"
-			(at 84.455 119.38 0)
+			(at 84.455 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9642,8 +9754,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Custom"
-			(at 84.455 124.46 0)
+		(property "Value" "10nF"
+			(at 84.455 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9654,7 +9766,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 84.7852 125.73 0)
+			(at 84.7852 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9665,7 +9777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 84.455 119.38 0)
+			(at 84.455 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9676,7 +9788,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 83.82 121.92 0)
+			(at 83.82 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9686,8 +9798,8 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
-			(at 80.01 119.38 0)
+		(property "display_footprint" "0402"
+			(at 80.01 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9698,7 +9810,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 80.01 121.92 0)
+			(at 80.01 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9708,8 +9820,8 @@
 				(justify right)
 			)
 		)
-		(property "Dielectric" "Er"
-			(at 80.01 124.46 0)
+		(property "Dielectric" "X7R"
+			(at 80.01 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9720,7 +9832,7 @@
 			)
 		)
 		(property "Digi-Key PN" "PN"
-			(at 94.615 109.22 0)
+			(at 94.615 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9923,7 +10035,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22uF"
 			(at 193.675 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9966,7 +10078,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "1206"
 			(at 189.23 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9977,7 +10089,7 @@
 				(justify right)
 			)
 		)
-		(property "Voltage" "V"
+		(property "Voltage" "25V"
 			(at 189.23 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9988,7 +10100,7 @@
 				(justify right)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" "X6S"
 			(at 189.23 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10195,7 +10307,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "Foot"
+		(property "display_footprint" "0603"
 			(at 107.95 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10206,7 +10318,7 @@
 				(justify right)
 			)
 		)
-		(property "Voltage" "V"
+		(property "Voltage" "25V"
 			(at 107.95 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10344,7 +10456,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:C_Custom")
-		(at 175.26 143.51 270)
+		(at 218.44 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -10352,29 +10464,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f3b31dea-6ecf-4eb8-8326-54261729052f")
+		(uuid "e71b028b-e86a-4981-8a70-86d7bae26f55")
 		(property "Reference" "C?"
-			(at 175.26 138.43 90)
+			(at 219.075 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 175.26 135.89 90)
+		(property "Value" "22uF"
+			(at 219.075 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "project_lib:C_0402"
-			(at 171.45 144.4752 0)
+		(property "Footprint" ""
+			(at 219.4052 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10385,7 +10499,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 144.145 0)
+			(at 219.075 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10396,7 +10510,140 @@
 			)
 		)
 		(property "Description" ""
-			(at 175.26 143.51 0)
+			(at 218.44 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "1206"
+			(at 214.63 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 214.63 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X6S"
+			(at 214.63 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Digi-Key PN" ""
+			(at 229.235 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 218.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35cac105-70a2-44d8-99dd-372270a5241f")
+		)
+		(pin "2"
+			(uuid "f203aeed-8fb0-47b0-ae91-8ccf20f6113d")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/f0bc6c07-b824-40df-9fed-36419027bddb"
+					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 175.26 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3b31dea-6ecf-4eb8-8326-54261729052f")
+		(property "Reference" "C?"
+			(at 175.26 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22nF"
+			(at 175.26 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:C_0402"
+			(at 171.45 145.7452 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 145.415 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10407,7 +10654,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 175.26 152.4 90)
+			(at 175.26 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10417,7 +10664,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 175.26 149.86 90)
+			(at 175.26 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10427,7 +10674,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 175.26 147.32 90)
+			(at 175.26 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10436,8 +10683,8 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 175.26 143.51 0)
+		(property "Digi-Key PN" ""
+			(at 175.26 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10448,7 +10695,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 175.26 143.51 0)
+			(at 175.26 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
