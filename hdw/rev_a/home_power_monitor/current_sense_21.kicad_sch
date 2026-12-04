@@ -1401,11 +1401,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Place RC filter near\nPIC32MZ ADC pin"
+		(exclude_from_sim no)
+		(at 209.55 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7bdd56cd-da01-49ed-a337-da271d9f7b84")
+	)
 	(junction
 		(at 105.41 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ff06759-017d-4e93-81a5-a5b933b09aff")
+	)
+	(junction
+		(at 224.79 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f6609a0-771d-4b31-a0ef-9849c03b66b9")
 	)
 	(junction
 		(at 179.07 110.49)
@@ -1701,6 +1718,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 88.9) (xy 238.76 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c2814ff-814f-41ad-be14-dbf5db1c6f8b")
+	)
+	(wire
+		(pts
 			(xy 166.37 85.09) (xy 166.37 87.63)
 		)
 		(stroke
@@ -1728,6 +1755,16 @@
 			(type default)
 		)
 		(uuid "abf67670-0dfc-471e-bdf3-3402b0933e8c")
+	)
+	(wire
+		(pts
+			(xy 219.71 88.9) (xy 224.79 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3b2cd96-e43e-4fa5-8fd0-76ba59a03446")
 	)
 	(wire
 		(pts
@@ -1761,7 +1798,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 88.9) (xy 223.52 88.9)
+			(xy 198.12 88.9) (xy 212.09 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1861,7 +1898,7 @@
 	)
 	(global_label "CURRENT_SENSE_21"
 		(shape output)
-		(at 223.52 88.9 0)
+		(at 238.76 88.9 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1871,7 +1908,7 @@
 		)
 		(uuid "859006cf-26ab-44df-938c-72c4ac52d1e4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 244.285 88.9 0)
+			(at 259.525 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1883,7 +1920,7 @@
 			)
 		)
 	)
-	(global_label "CURRENT_SENSE_ENABLE"
+	(global_label "Current_Sense_Enable"
 		(shape input)
 		(at 189.23 78.74 0)
 		(fields_autoplaced yes)
@@ -2066,6 +2103,83 @@
 	)
 	(symbol
 		(lib_id "project_lib:GND")
+		(at 224.79 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "084424f6-5b66-4422-ae9a-7fb3ff9715ea")
+		(property "Reference" "#PWR?"
+			(at 224.79 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 224.79 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 224.79 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1007fb2-3e00-44d9-8de6-6a13251a6c81")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/6b72878a-8506-4a72-bce0-2708016a718a"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:GND")
 		(at 176.53 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -2150,7 +2264,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "15706d80-a3fc-4410-8575-d43f7b39da2d")
 		(property "Reference" "D?"
@@ -2509,6 +2623,141 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:R_Custom")
+		(at 215.9 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f055505-4a5d-41d6-b6c6-0e75c4897d67")
+		(property "Reference" "R?"
+			(at 218.44 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 215.9 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:R_0402"
+			(at 215.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 215.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 215.9 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 215.9 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Wattage" "1/16W"
+			(at 215.9 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "311-1.00KLRCT-ND"
+			(at 226.06 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 215.9 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e94e32dd-3c01-4247-acce-6c3aff69a743")
+		)
+		(pin "2"
+			(uuid "0194f140-9cd0-43fc-9cd8-6ab0fab6d421")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/6b72878a-8506-4a72-bce0-2708016a718a"
+					(reference "R?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:BAT54J")
 		(at 153.67 96.52 270)
 		(unit 1)
@@ -2517,7 +2766,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4e9e132f-2c91-48fc-884d-4549a32dba49")
 		(property "Reference" "D?"
@@ -2723,6 +2972,143 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 224.79 92.71 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "767b8fc0-b8fc-4a3c-adad-4e0fe165656a")
+		(property "Reference" "C?"
+			(at 224.155 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 224.155 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "project_lib:C_0402"
+			(at 223.8248 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.155 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
+			(at 213.995 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 228.6 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 228.6 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 228.6 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 224.79 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bda8bc17-376a-459e-92f6-1f7d36982d36")
+		)
+		(pin "2"
+			(uuid "c8f98eba-9b46-427f-9f9d-029b6fc80a2e")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/6b72878a-8506-4a72-bce0-2708016a718a"
+					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:R_Custom")
 		(at 92.71 87.63 270)
 		(unit 1)
@@ -2867,7 +3253,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "80695834-9c02-41fa-8711-fca09d807fa4")
 		(property "Reference" "R?"
 			(at 199.644 104.14 0)
