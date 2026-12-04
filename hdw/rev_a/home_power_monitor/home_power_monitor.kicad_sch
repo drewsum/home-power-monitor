@@ -1897,6 +1897,52 @@
 			)
 		)
 	)
+	(sheet
+		(at 88.9 121.92)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6ecb7619-4221-4b88-b5bb-ba4569433aed")
+		(property "Sheetname" "Voltage Sense"
+			(at 88.9 121.2084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "voltage_sense.kicad_sch"
+			(at 88.9 126.3146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "43")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

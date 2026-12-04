@@ -605,6 +605,10 @@
     [
       "f0bc6c07-b824-40df-9fed-36419027bddb",
       "POE Secondary"
+    ],
+    [
+      "6ecb7619-4221-4b88-b5bb-ba4569433aed",
+      "Voltage Sense"
     ]
   ],
   "text_variables": {},

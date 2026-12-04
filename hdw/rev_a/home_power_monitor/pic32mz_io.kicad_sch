@@ -3099,7 +3099,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "ADC: VREFSEL = AVDD/AVSS (VREF+/VREF- pins used as AN27/AN28)\nCURRENT_SENSE_0-21 on shared ADC7 (Class 2/3, scanned)\nREF_1V6_ADC on dedicated ADC4 (AN4)\nJTAGEN = 0 required: AN24/AN29/AN30/AN31 are JTAG pins"
+	(text "ADC: VREFSEL = AVDD/AVSS (VREF+/VREF- pins used as AN27/AN28)\nCURRENT_SENSE_0-21 on shared ADC7 (Class 2/3, scanned)\nREF_1V6_ADC on dedicated ADC4 (AN4)\nVOLTAGE_SENSE on dedicated ADC0 (AN0): trigger with each ADC7 scan\nJTAGEN = 0 required: AN24/AN29/AN30/AN31 are JTAG pins"
 		(exclude_from_sim no)
 		(at 12.7 185.42 0)
 		(effects
@@ -10209,6 +10209,28 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
 					(reference "#PWR081")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "VOLTAGE_SENSE"
+		(shape input)
+		(at 100.33 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f74dcf2f-517c-475d-b6ce-9051a6e70f6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.33 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
