@@ -4772,6 +4772,28 @@
 			)
 		)
 	)
+	(global_label "VOLTAGE_SENSE"
+		(shape input)
+		(at 100.33 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f74dcf2f-517c-475d-b6ce-9051a6e70f6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.33 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "ETH_RMII_MDC"
 		(shape output)
 		(at 201.93 49.53 0)
@@ -10209,28 +10231,6 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
 					(reference "#PWR081")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "VOLTAGE_SENSE"
-		(shape input)
-		(at 100.33 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f74dcf2f-517c-475d-b6ce-9051a6e70f6e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.33 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
 				)
 			)
 		)
