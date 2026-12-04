@@ -5156,7 +5156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "project_lib:C_0402"
+		(property "Footprint" "project_lib:C_1206"
 			(at 193.04 53.6448 0)
 			(hide yes)
 			(show_name no)
@@ -5219,7 +5219,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "399-13211-1-ND"
 			(at 189.23 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6582,7 +6582,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "311-10.0KLRCT-ND"
+		(property "Digi-Key PN" ""
 			(at 248.92 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10054,7 +10054,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project_lib:C_1206"
 			(at 45.4152 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10119,7 +10119,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "399-13211-1-ND"
 			(at 55.245 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10852,7 +10852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project_lib:C_1206"
 			(at 45.4152 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -10917,7 +10917,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "399-13211-1-ND"
 			(at 55.245 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11756,7 +11756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
+		(property "Footprint" ""
 			(at 196.85 114.935 0)
 			(hide yes)
 			(show_name no)

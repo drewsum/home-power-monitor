@@ -3067,7 +3067,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_1210"
+		(property "Footprint" "project_lib:R_0402"
 			(at 181.61 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3099,7 +3099,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "1210"
+		(property "display_footprint" "0402"
 			(at 181.61 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3119,7 +3119,7 @@
 				)
 			)
 		)
-		(property "Wattage" "1W"
+		(property "Wattage" "1/16W"
 			(at 181.61 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3129,7 +3129,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "RMCF1210ZT0R00CT-ND"
+		(property "Digi-Key PN" "311-0.0LRCT-ND"
 			(at 191.77 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -3177,7 +3177,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.022uF"
+		(property "Value" "22nF"
 			(at 151.765 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3188,7 +3188,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0402"
+		(property "Footprint" "project_lib:C_0402"
 			(at 152.0952 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3231,7 +3231,7 @@
 				(justify right)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "50V"
 			(at 147.32 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3253,7 +3253,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "311-3793-1-ND"
+		(property "Digi-Key PN" "311-1722-1-ND"
 			(at 151.13 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3809,7 +3809,7 @@
 				)
 			)
 		)
-		(property "Value" "332"
+		(property "Value" "330"
 			(at 187.96 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3819,7 +3819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 187.96 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3887,7 +3887,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-332LCT-ND"
+		(property "Digi-Key PN" "311-330LRCT-ND"
 			(at 187.96 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4385,7 +4385,7 @@
 				)
 			)
 		)
-		(property "Value" "332"
+		(property "Value" "330"
 			(at 187.96 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4395,7 +4395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 187.96 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4463,7 +4463,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-332LCT-ND"
+		(property "Digi-Key PN" "311-330LRCT-ND"
 			(at 187.96 100.33 0)
 			(hide yes)
 			(show_name no)

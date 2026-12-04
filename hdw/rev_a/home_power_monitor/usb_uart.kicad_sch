@@ -5310,7 +5310,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Green"
 			(at 24.5618 111.8362 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5353,7 +5353,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "732-11993-1-ND"
+		(property "Digi-Key PN" "732-11992-1-ND"
 			(at 151.638 279.146 0)
 			(hide yes)
 			(show_name no)

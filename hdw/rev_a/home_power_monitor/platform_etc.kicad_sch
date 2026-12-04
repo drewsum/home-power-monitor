@@ -1762,7 +1762,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 74.6252 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1794,7 +1794,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1871-1-ND"
+		(property "Digi-Key PN" "1276-CL05A106MP6NUN8CT-ND"
 			(at 84.455 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1805,7 +1805,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 69.85 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2283,7 +2283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 58.1152 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2315,7 +2315,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1871-1-ND"
+		(property "Digi-Key PN" "1276-CL05A106MP6NUN8CT-ND"
 			(at 67.945 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2326,7 +2326,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 53.34 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3143,7 +3143,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 91.1352 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3175,7 +3175,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 86.36 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3208,7 +3208,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "1276-1935-1-ND"
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
 			(at 90.17 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3809,7 +3809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 41.6052 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3841,7 +3841,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1871-1-ND"
+		(property "Digi-Key PN" "1276-CL05A106MP6NUN8CT-ND"
 			(at 51.435 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3852,7 +3852,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 36.83 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)

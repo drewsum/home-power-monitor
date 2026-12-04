@@ -1502,7 +1502,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 165.1 59.055 0)
 			(hide yes)
 			(show_name no)
@@ -1534,7 +1534,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 163.322 57.023 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1556,7 +1556,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 163.322 60.833 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1567,7 +1567,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-1.00KHCT-ND"
+		(property "Digi-Key PN" "311-1.00KLRCT-ND"
 			(at 157.48 48.895 0)
 			(hide yes)
 			(show_name no)
@@ -1863,7 +1863,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 85.725 79.375 0)
 			(hide yes)
 			(show_name no)
@@ -1895,7 +1895,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 83.947 77.343 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1917,7 +1917,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 83.947 81.153 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1928,7 +1928,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-10.0KHCT-ND"
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 85.725 79.375 0)
 			(hide yes)
 			(show_name no)
@@ -2488,7 +2488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 136.525 130.175 0)
 			(hide yes)
 			(show_name no)
@@ -2520,7 +2520,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 134.747 128.143 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2542,7 +2542,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 134.747 131.953 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +2553,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-10.0KHCT-ND"
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 136.525 130.175 0)
 			(hide yes)
 			(show_name no)
@@ -2652,7 +2652,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 165.1 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -2684,7 +2684,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 163.322 107.823 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2706,7 +2706,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 163.322 111.633 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2717,7 +2717,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-1.00KHCT-ND"
+		(property "Digi-Key PN" "311-1.00KLRCT-ND"
 			(at 157.48 99.695 0)
 			(hide yes)
 			(show_name no)
@@ -2993,7 +2993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 96.1898 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3025,7 +3025,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1935-1-ND"
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
 			(at 86.36 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3036,7 +3036,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 100.965 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3522,7 +3522,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LEDs:LED_0603"
+		(property "Footprint" "project_lib:LED_0402"
 			(at 165.1 117.475 0)
 			(hide yes)
 			(show_name no)
@@ -3554,7 +3554,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "754-1117-1-ND"
+		(property "Digi-Key PN" "732-11991-1-ND"
 			(at 165.1 117.475 0)
 			(hide yes)
 			(show_name no)
@@ -3646,7 +3646,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 146.9898 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3678,7 +3678,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1935-1-ND"
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
 			(at 137.16 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3689,7 +3689,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 151.765 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3802,7 +3802,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LEDs:LED_0603"
+		(property "Footprint" "project_lib:LED_0402"
 			(at 114.3 117.475 0)
 			(hide yes)
 			(show_name no)
@@ -3834,7 +3834,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "754-1117-1-ND"
+		(property "Digi-Key PN" "732-11991-1-ND"
 			(at 114.3 117.475 0)
 			(hide yes)
 			(show_name no)
@@ -4102,7 +4102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 96.1898 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4134,7 +4134,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1935-1-ND"
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
 			(at 86.36 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -4145,7 +4145,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 100.965 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4258,7 +4258,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LEDs:LED_0603"
+		(property "Footprint" "project_lib:LED_0402"
 			(at 114.3 66.675 0)
 			(hide yes)
 			(show_name no)
@@ -4290,7 +4290,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "754-1121-1-ND"
+		(property "Digi-Key PN" "732-11992-1-ND"
 			(at 274.828 197.739 0)
 			(hide yes)
 			(show_name no)
@@ -4469,7 +4469,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 114.3 59.055 0)
 			(hide yes)
 			(show_name no)
@@ -4501,7 +4501,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 112.522 57.023 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4523,7 +4523,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 112.522 60.833 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4534,7 +4534,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-1.00KHCT-ND"
+		(property "Digi-Key PN" "311-1.00KLRCT-ND"
 			(at 106.68 48.895 0)
 			(hide yes)
 			(show_name no)
@@ -4809,7 +4809,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 136.525 67.945 0)
 			(hide yes)
 			(show_name no)
@@ -4841,7 +4841,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 134.747 65.913 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4863,7 +4863,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 134.747 69.723 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4874,7 +4874,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-10.0KHCT-ND"
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 136.525 67.945 0)
 			(hide yes)
 			(show_name no)
@@ -4974,7 +4974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 146.9898 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5006,7 +5006,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1935-1-ND"
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5017,7 +5017,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 151.765 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +5306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 85.725 130.175 0)
 			(hide yes)
 			(show_name no)
@@ -5338,7 +5338,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 83.947 128.143 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5360,7 +5360,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 83.947 131.953 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5371,7 +5371,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-10.0KHCT-ND"
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 85.725 130.175 0)
 			(hide yes)
 			(show_name no)
@@ -5558,7 +5558,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 114.3 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -5590,7 +5590,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 112.522 107.823 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5612,7 +5612,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 112.522 111.633 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5623,7 +5623,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-1.00KHCT-ND"
+		(property "Digi-Key PN" "311-1.00KLRCT-ND"
 			(at 106.68 99.695 0)
 			(hide yes)
 			(show_name no)
@@ -6095,7 +6095,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LEDs:LED_0603"
+		(property "Footprint" "project_lib:LED_0402"
 			(at 165.1 66.675 0)
 			(hide yes)
 			(show_name no)
@@ -6127,7 +6127,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "754-1117-1-ND"
+		(property "Digi-Key PN" "732-11991-1-ND"
 			(at 165.1 66.675 0)
 			(hide yes)
 			(show_name no)

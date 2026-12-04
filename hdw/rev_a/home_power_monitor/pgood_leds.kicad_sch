@@ -1423,7 +1423,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 97.79 62.865 0)
 			(hide yes)
 			(show_name no)
@@ -1455,7 +1455,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 96.012 60.833 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1477,7 +1477,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 96.012 64.643 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1488,7 +1488,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-1.00KHCT-ND"
+		(property "Digi-Key PN" "311-1.00KLRCT-ND"
 			(at 90.17 52.705 0)
 			(hide yes)
 			(show_name no)
@@ -1596,7 +1596,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0603"
+		(property "Footprint" "project_lib:R_0402"
 			(at 72.39 84.455 0)
 			(hide yes)
 			(show_name no)
@@ -1628,7 +1628,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 69.85 82.677 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1650,7 +1650,7 @@
 				(justify left)
 			)
 		)
-		(property "Wattage" "1/10W"
+		(property "Wattage" "1/16W"
 			(at 69.85 87.757 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1661,7 +1661,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "541-10.0KHCT-ND"
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 64.77 74.295 0)
 			(hide yes)
 			(show_name no)
@@ -1752,7 +1752,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LEDs:LED_0603"
+		(property "Footprint" "project_lib:LED_0402"
 			(at 97.79 70.485 0)
 			(hide yes)
 			(show_name no)
@@ -1784,7 +1784,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "754-1121-1-ND"
+		(property "Digi-Key PN" "732-11992-1-ND"
 			(at 258.318 201.549 0)
 			(hide yes)
 			(show_name no)
@@ -1884,7 +1884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0603"
+		(property "Footprint" "project_lib:C_0402"
 			(at 80.3148 62.865 0)
 			(hide yes)
 			(show_name no)
@@ -1916,7 +1916,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "1276-1935-1-ND"
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
 			(at 70.485 46.355 0)
 			(hide yes)
 			(show_name no)
@@ -1927,7 +1927,7 @@
 				)
 			)
 		)
-		(property "display_footprint" "0603"
+		(property "display_footprint" "0402"
 			(at 85.09 56.515 0)
 			(show_name no)
 			(do_not_autoplace no)

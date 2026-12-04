@@ -1511,7 +1511,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 115.57 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -1576,7 +1576,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "541-3964-1-ND"
+		(property "Digi-Key PN" "311-10.0LRCT-ND"
 			(at 115.57 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -1788,7 +1788,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 115.57 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1853,7 +1853,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "541-3964-1-ND"
+		(property "Digi-Key PN" "311-10.0LRCT-ND"
 			(at 115.57 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2065,7 +2065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2130,7 +2130,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "541-3964-1-ND"
+		(property "Digi-Key PN" "311-10.0LRCT-ND"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3221,7 +3221,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 115.57 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3286,7 +3286,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "541-3964-1-ND"
+		(property "Digi-Key PN" "311-10.0LRCT-ND"
 			(at 115.57 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3618,7 +3618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 115.57 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3683,7 +3683,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "541-3964-1-ND"
+		(property "Digi-Key PN" "311-10.0LRCT-ND"
 			(at 115.57 110.49 0)
 			(hide yes)
 			(show_name no)

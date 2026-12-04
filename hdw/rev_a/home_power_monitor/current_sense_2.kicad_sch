@@ -2005,7 +2005,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-330LRCT-ND"
 			(at 102.87 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2568,7 +2568,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "311-1.00KLRCT-ND"
+		(property "Digi-Key PN" ""
 			(at 190.5 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3208,7 +3208,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-330LRCT-ND"
 			(at 102.87 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3736,7 +3736,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-0.0LRCT-ND"
 			(at 190.5 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4594,7 +4594,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-0.0LRCT-ND"
 			(at 123.19 96.52 0)
 			(hide yes)
 			(show_name no)

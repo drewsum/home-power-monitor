@@ -1939,7 +1939,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-0.0LRCT-ND"
 			(at 173.99 90.17 0)
 			(hide yes)
 			(show_name no)
