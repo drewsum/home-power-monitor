@@ -4885,11 +4885,13 @@
 		)
 		(property "Digi-Key PN" "TCMT1107CT-ND"
 			(at 93.98 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -7632,11 +7634,13 @@
 		)
 		(property "Digi-Key PN" "BAT54SLT1GOSCT-ND"
 			(at 139.065 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "3"
@@ -8702,11 +8706,13 @@
 		)
 		(property "Digi-Key PN" "296-17864-1-ND"
 			(at 133.35 152.3999 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "6"
@@ -8955,11 +8961,13 @@
 		)
 		(property "Digi-Key PN" "296-43636-1-ND"
 			(at 58.42 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -10253,11 +10261,13 @@
 		)
 		(property "Digi-Key PN" "296-43636-1-ND"
 			(at 172.72 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"

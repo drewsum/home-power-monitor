@@ -2960,11 +2960,13 @@
 		)
 		(property "Digi-Key PN" "CP-3523SJCT-ND"
 			(at 58.42 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "T"

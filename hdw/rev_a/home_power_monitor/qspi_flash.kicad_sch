@@ -2650,11 +2650,13 @@
 		)
 		(property "Digi-Key PN" "256-W25Q128JVPIQ-TUBE-ND"
 			(at 143.51 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "6"

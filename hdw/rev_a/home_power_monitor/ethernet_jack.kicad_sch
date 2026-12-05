@@ -2984,11 +2984,13 @@
 		)
 		(property "Digi-Key PN" "ARJP11A-MASA-B-A-EMU2-ND"
 			(at 156.845 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
