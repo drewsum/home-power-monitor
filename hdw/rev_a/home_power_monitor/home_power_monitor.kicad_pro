@@ -459,8 +459,20 @@
       "+3.3V Telemetry"
     ],
     [
+      "081f2305-1fd6-4196-a3c3-0c50cffbf34c",
+      "+1.2V ETH PSU"
+    ],
+    [
+      "24f3958c-aa85-4e21-857b-803ea7050682",
+      "+1.2V ETH Telemetry"
+    ],
+    [
       "4a089e51-b5a6-48b4-aeda-7d0835bd932a",
       "POE Primary"
+    ],
+    [
+      "f0bc6c07-b824-40df-9fed-36419027bddb",
+      "POE Secondary"
     ],
     [
       "2f3c153b-2991-4a63-bb14-a5c9eb72c3dd",
@@ -489,6 +501,34 @@
     [
       "d2301792-68f9-48e9-ba77-5367db2855a1",
       "Ethernet PHY"
+    ],
+    [
+      "ebec7dcc-eda2-496e-abe6-2b411040292a",
+      "Platform ETC"
+    ],
+    [
+      "97dcffc6-85bd-44e8-9e27-ccabad89ed2e",
+      "PGOOD LEDs"
+    ],
+    [
+      "c8c73dc7-fbf5-4841-8ecf-f616f0c6f551",
+      "Status LEDs"
+    ],
+    [
+      "3789cb60-1449-45a2-8747-56c404386949",
+      "Mechanical"
+    ],
+    [
+      "c7f6620b-804f-4758-a932-e7cd1566609f",
+      "+1.6V Reference"
+    ],
+    [
+      "bb38f134-b54b-4aea-8b0a-8066e4ee1f50",
+      "QSPI Flash"
+    ],
+    [
+      "6ecb7619-4221-4b88-b5bb-ba4569433aed",
+      "Voltage Sense"
     ],
     [
       "5a3cb009-ea86-4c5a-b536-c7ecf7092979",
@@ -577,46 +617,6 @@
     [
       "6b72878a-8506-4a72-bce0-2708016a718a",
       "current_sense_21"
-    ],
-    [
-      "ebec7dcc-eda2-496e-abe6-2b411040292a",
-      "Platform ETC"
-    ],
-    [
-      "97dcffc6-85bd-44e8-9e27-ccabad89ed2e",
-      "PGOOD LEDs"
-    ],
-    [
-      "c8c73dc7-fbf5-4841-8ecf-f616f0c6f551",
-      "Status LEDs"
-    ],
-    [
-      "3789cb60-1449-45a2-8747-56c404386949",
-      "Mechanical"
-    ],
-    [
-      "c7f6620b-804f-4758-a932-e7cd1566609f",
-      "+1.6V Reference"
-    ],
-    [
-      "bb38f134-b54b-4aea-8b0a-8066e4ee1f50",
-      "QSPI Flash"
-    ],
-    [
-      "f0bc6c07-b824-40df-9fed-36419027bddb",
-      "POE Secondary"
-    ],
-    [
-      "6ecb7619-4221-4b88-b5bb-ba4569433aed",
-      "Voltage Sense"
-    ],
-    [
-      "081f2305-1fd6-4196-a3c3-0c50cffbf34c",
-      "+1.2V ETH PSU"
-    ],
-    [
-      "24f3958c-aa85-4e21-857b-803ea7050682",
-      "+1.2V ETH Telemetry"
     ]
   ],
   "text_variables": {},
