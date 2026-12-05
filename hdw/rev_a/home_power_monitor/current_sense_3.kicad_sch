@@ -2694,7 +2694,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT43WS"
+		(property "Value" "NSR0240P2T5G"
 			(at 156.21 97.4724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2705,7 +2705,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "project_lib:D_SOD-323F"
+		(property "Footprint" "project_lib:D_SOD-923"
 			(at 149.225 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2716,7 +2716,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/BAT42WS%20SERIES_J2606.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nsr0240p2-d.pdf"
 			(at 153.67 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2727,7 +2727,7 @@
 				)
 			)
 		)
-		(property "Description" "30V 200mA Schottky diode, SOD-323F (TSC BAT43WS)"
+		(property "Description" "40V 200mA Schottky diode, SOD-923 (onsemi NSR0240P2T5G)"
 			(at 153.67 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2738,7 +2738,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\drewm\\Documents\\KiCad Projects\\Projects\\audio_visualiser\\hdw\\DSP_board\\rev_a\\sim\\spice_models\\BAT43WS.lib"
+		(property "Sim.Library" "${KIPRJMOD}/../../project_lib/spice_models/NSR0240P2.lib"
 			(at 153.67 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2749,7 +2749,7 @@
 				)
 			)
 		)
-		(property "Sim.Name" "BAT43WS_SOD323F"
+		(property "Sim.Name" "NSR0240P2_SOD923"
 			(at 153.67 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2782,7 +2782,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "BAT43WSRRGCT-ND"
+		(property "Digi-Key PN" "NSR0240P2T5GOSCT-ND"
 			(at 153.67 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3001,7 +3001,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT43WS"
+		(property "Value" "NSR0240P2T5G"
 			(at 138.43 82.2324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3012,7 +3012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "project_lib:D_SOD-323F"
+		(property "Footprint" "project_lib:D_SOD-923"
 			(at 131.445 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3023,7 +3023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/BAT42WS%20SERIES_J2606.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nsr0240p2-d.pdf"
 			(at 135.89 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3034,7 +3034,7 @@
 				)
 			)
 		)
-		(property "Description" "30V 200mA Schottky diode, SOD-323F (TSC BAT43WS)"
+		(property "Description" "40V 200mA Schottky diode, SOD-923 (onsemi NSR0240P2T5G)"
 			(at 135.89 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3045,7 +3045,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\drewm\\Documents\\KiCad Projects\\Projects\\audio_visualiser\\hdw\\DSP_board\\rev_a\\sim\\spice_models\\BAT43WS.lib"
+		(property "Sim.Library" "${KIPRJMOD}/../../project_lib/spice_models/NSR0240P2.lib"
 			(at 135.89 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3056,7 +3056,7 @@
 				)
 			)
 		)
-		(property "Sim.Name" "BAT43WS_SOD323F"
+		(property "Sim.Name" "NSR0240P2_SOD923"
 			(at 135.89 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3089,7 +3089,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "BAT43WSRRGCT-ND"
+		(property "Digi-Key PN" "NSR0240P2T5GOSCT-ND"
 			(at 135.89 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3919,7 +3919,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT43WS"
+		(property "Value" "NSR0240P2T5G"
 			(at 138.43 97.4724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3930,7 +3930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "project_lib:D_SOD-323F"
+		(property "Footprint" "project_lib:D_SOD-923"
 			(at 131.445 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3941,7 +3941,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/BAT42WS%20SERIES_J2606.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nsr0240p2-d.pdf"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3952,7 +3952,7 @@
 				)
 			)
 		)
-		(property "Description" "30V 200mA Schottky diode, SOD-323F (TSC BAT43WS)"
+		(property "Description" "40V 200mA Schottky diode, SOD-923 (onsemi NSR0240P2T5G)"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3963,7 +3963,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\drewm\\Documents\\KiCad Projects\\Projects\\audio_visualiser\\hdw\\DSP_board\\rev_a\\sim\\spice_models\\BAT43WS.lib"
+		(property "Sim.Library" "${KIPRJMOD}/../../project_lib/spice_models/NSR0240P2.lib"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3974,7 +3974,7 @@
 				)
 			)
 		)
-		(property "Sim.Name" "BAT43WS_SOD323F"
+		(property "Sim.Name" "NSR0240P2_SOD923"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4007,7 +4007,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "BAT43WSRRGCT-ND"
+		(property "Digi-Key PN" "NSR0240P2T5GOSCT-ND"
 			(at 135.89 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4718,7 +4718,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAT43WS"
+		(property "Value" "NSR0240P2T5G"
 			(at 156.21 82.2324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4729,7 +4729,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "project_lib:D_SOD-323F"
+		(property "Footprint" "project_lib:D_SOD-923"
 			(at 149.225 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4740,7 +4740,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://services.taiwansemi.com/storage/resources/datasheet/BAT42WS%20SERIES_J2606.pdf"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nsr0240p2-d.pdf"
 			(at 153.67 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4751,7 +4751,7 @@
 				)
 			)
 		)
-		(property "Description" "30V 200mA Schottky diode, SOD-323F (TSC BAT43WS)"
+		(property "Description" "40V 200mA Schottky diode, SOD-923 (onsemi NSR0240P2T5G)"
 			(at 153.67 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4762,7 +4762,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\drewm\\Documents\\KiCad Projects\\Projects\\audio_visualiser\\hdw\\DSP_board\\rev_a\\sim\\spice_models\\BAT43WS.lib"
+		(property "Sim.Library" "${KIPRJMOD}/../../project_lib/spice_models/NSR0240P2.lib"
 			(at 153.67 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4773,7 +4773,7 @@
 				)
 			)
 		)
-		(property "Sim.Name" "BAT43WS_SOD323F"
+		(property "Sim.Name" "NSR0240P2_SOD923"
 			(at 153.67 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4806,7 +4806,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "BAT43WSRRGCT-ND"
+		(property "Digi-Key PN" "NSR0240P2T5GOSCT-ND"
 			(at 153.67 81.28 0)
 			(hide yes)
 			(show_name no)
