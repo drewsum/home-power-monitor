@@ -1545,6 +1545,30 @@
 			)
 		)
 	)
+	(global_label "I2C_SCL"
+		(shape bidirectional)
+		(at 142.24 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f65eb170-9523-4052-901f-4a3c67106feb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 153.88 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "POE_SNS-"
 		(shape passive)
 		(at 92.71 62.23 180)
@@ -2035,6 +2059,88 @@
 	)
 	(symbol
 		(lib_id "project_lib:+3.3V")
+		(at 142.24 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38094575-7337-4aec-a629-cc267842c79f")
+		(property "Reference" "#PWR01012"
+			(at 142.24 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 146.74 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 142.24 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "3f84e03d-b1cf-45fd-ac8c-caf96cae204f")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:+3.3V")
 		(at 132.08 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -2200,6 +2306,88 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 142.24 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4684b7b9-c182-471b-82df-2d399920851b")
+		(property "Reference" "#PWR01011"
+			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 146.74 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 142.24 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "a8d8f7cb-b63d-487a-a3ff-5df18883c89a")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:I2C_Address")
 		(at 154.686 76.962 0)
 		(unit 1)
@@ -2221,7 +2409,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "0x43"
 			(at 143.256 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2458,6 +2646,88 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:GND")
+		(at 142.24 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "550a7a24-7108-4283-a734-ea9105bc2cbd")
+		(property "Reference" "#PWR01010"
+			(at 142.24 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 145.84 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "6983e51f-fe5c-4526-a714-62f532ba5d90")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:+3.3V")
 		(at 132.08 106.68 0)
 		(unit 1)
@@ -2570,7 +2840,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD"
+		(property "Value" "0x1B"
 			(at 143.256 145.034 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3119,6 +3389,88 @@
 						(name "Development")
 						(dnp no)
 					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:GND")
+		(at 142.24 127 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6b5f988-2134-4c5b-bc1d-08d3808c77ed")
+		(property "Reference" "#PWR01013"
+			(at 142.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 145.84 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e6a440a4-64f7-48f3-8cb3-d6ac836cb61c")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01013")
+					(unit 1)
 				)
 			)
 		)
