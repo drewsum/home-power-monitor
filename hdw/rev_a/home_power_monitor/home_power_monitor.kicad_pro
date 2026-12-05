@@ -430,7 +430,7 @@
         "uuid": "011255fd-ec8d-4a71-97cb-a26809b169e1"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-109",
+    "used_designators": "#FLG1-2,#PWR1-120",
     "variants": [
       {
         "name": "Development"
@@ -609,6 +609,14 @@
     [
       "6ecb7619-4221-4b88-b5bb-ba4569433aed",
       "Voltage Sense"
+    ],
+    [
+      "081f2305-1fd6-4196-a3c3-0c50cffbf34c",
+      "+1.2V ETH PSU"
+    ],
+    [
+      "24f3958c-aa85-4e21-857b-803ea7050682",
+      "+1.2V ETH Telemetry"
     ]
   ],
   "text_variables": {},

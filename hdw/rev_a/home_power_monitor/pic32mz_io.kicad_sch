@@ -1025,7 +1025,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "project_lib:PIC32MZ2048EFG100_IPT"
+		(symbol "project_lib:PIC32MZ2048EFM100_IGJX"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1045,7 +1045,7 @@
 					(justify right)
 				)
 			)
-			(property "Value" "Custom_Library_PIC32MZ2048EFG100_IPT"
+			(property "Value" "PIC32MZ2048EFM100-I/GJX"
 				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1055,7 +1055,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Housings_QFP:TQFP-100_14x14mm_Pitch0.5mm"
+			(property "Footprint" "Package_BGA:VFBGA-100_7.0x7.0mm_Layout10x10_P0.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1066,7 +1066,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/PIC32MZ-Embedded-Connectivity-with-Floating-Point-Unit-Family-Data-Sheet-DS60001320H.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1077,7 +1077,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "PIC32MZ EF MCU, 200MHz MIPS32 M-Class w/ FPU, 2MB Flash, 512KB RAM, CAN + Crypto, 100-ball TFBGA 7x7mm 0.65mm pitch (GJX)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1099,7 +1099,7 @@
 					)
 				)
 			)
-			(property "Digi-Key PN" "PIC32MZ2048EFG100-I/PT-ND"
+			(property "Digi-Key PN" "PIC32MZ2048EFM100-I/GJX-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1110,7 +1110,40 @@
 					)
 				)
 			)
-			(symbol "PIC32MZ2048EFG100_IPT_0_1"
+			(property "Manufacturer" "Microchip Technology"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "PIC32MZ2048EFM100-I/GJX"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PIC32 PIC32MZ MCU BGA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PIC32MZ2048EFM100_IGJX_0_1"
 				(rectangle
 					(start -46.99 62.23)
 					(end 46.99 -62.23)
@@ -1123,414 +1156,18 @@
 					)
 				)
 			)
-			(symbol "PIC32MZ2048EFG100_IPT_1_1"
+			(symbol "PIC32MZ2048EFM100_IGJX_1_1"
 				(pin bidirectional line
-					(at 50.8 -59.69 180)
+					(at -50.8 25.4 0)
 					(length 3.81)
-					(name "RG15/AN23/AERXERR"
+					(name "RB0/PGED1/AN0/RPB0"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 46.99 0)
-					(length 3.81)
-					(name "RA5/EBIA5/AN34/PMA5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 8.89 180)
-					(length 3.81)
-					(name "RE5/EBID5/AN17/RPE5/PMD5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 6.35 180)
-					(length 3.81)
-					(name "RE6/EBID6/AN16/PMD6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 3.81 180)
-					(length 3.81)
-					(name "RE7/EBID7/AN15/PMD7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -19.05 0)
-					(length 3.81)
-					(name "RC1/EBIA6/AN22/RPC1/PMA6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -21.59 0)
-					(length 3.81)
-					(name "RC2/EBIA12/AN21/RPC2/PMA12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -24.13 0)
-					(length 3.81)
-					(name "RC3/~{EBIWE}/AN20/RPC3/PMWR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -26.67 0)
-					(length 3.81)
-					(name "RC4/~{EBIOE}/AN19/RPC4/PMRD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -41.91 180)
-					(length 3.81)
-					(name "RG6/AN14/C1IND/ECOL/RPG6/SCK2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -44.45 180)
-					(length 3.81)
-					(name "RG7/EBIA4/AN13/C1INC/ECRS/RPG7/SDA4/PMA4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -46.99 180)
-					(length 3.81)
-					(name "RG8/EBIA3/AN12/C2IND/ERXDV/ECRSDV/AERXDV/AECRSDV/RPG8/SCL4/PMA3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -11.43 66.04 270)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -59.69 0)
-					(length 3.81)
-					(name "~{MCLR}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -49.53 180)
-					(length 3.81)
-					(name "RG9/EBIA2/AN11/C2INC/ERXCLK/EREFCLK/AERXCLK/AEREFCLK/RPG9/PMA2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 59.69 0)
-					(length 3.81)
-					(name "RA0/TMS/EBIA16/AN24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 1.27 180)
-					(length 3.81)
-					(name "RE8/AN25/AERXD0/RPE8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -1.27 180)
-					(length 3.81)
-					(name "RE9/AN26/AERXD1/RPE9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 12.7 0)
-					(length 3.81)
-					(name "RB5/AN45/C1INA/RPB5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 15.24 0)
-					(length 3.81)
-					(name "RB4/AN4/C1INB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 17.78 0)
-					(length 3.81)
-					(name "RB3/AN3/C2INA/RPB3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 20.32 0)
-					(length 3.81)
-					(name "RB2/AN2/C2INB/RPB2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
+					(number "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1548,7 +1185,7 @@
 							)
 						)
 					)
-					(number "24"
+					(number "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1557,16 +1194,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at -50.8 25.4 0)
+					(at 50.8 1.27 180)
 					(length 3.81)
-					(name "RB0/PGED1/AN0/RPB0"
+					(name "RE8/AN25/AERXD0/RPE8"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "25"
+					(number "A3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1575,70 +1212,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at -50.8 10.16 0)
+					(at 50.8 -1.27 180)
 					(length 3.81)
-					(name "RB6/PGEC2/AN46/RPB6"
+					(name "RE9/AN26/AERXD1/RPE9"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 7.62 0)
-					(length 3.81)
-					(name "RB7/PGED2/AN47/RPB7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 39.37 0)
-					(length 3.81)
-					(name "RA9/VREF-/CVREF-/AN27/AERXD2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 36.83 0)
-					(length 3.81)
-					(name "RA10/VREF+/CVREF+/AN28/AERXD3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "29"
+					(number "A4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1647,133 +1230,7 @@
 					)
 				)
 				(pin power_in line
-					(at -16.51 66.04 270)
-					(length 3.81)
-					(name "AVDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -16.51 -66.04 90)
-					(length 3.81)
-					(name "AVSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 5.08 0)
-					(length 3.81)
-					(name "RB8/EBIA10/AN48/RPB8/PMA10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 2.54 0)
-					(length 3.81)
-					(name "RB9/EBIA7/AN49/RPB9/PMA7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 0 0)
-					(length 3.81)
-					(name "RB10/EBIA13/CVREFOUT/AN5/RPB10/PMA13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -2.54 0)
-					(length 3.81)
-					(name "RB11/AN6/ERXERR/AETXERR"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -6.35 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -8.89 66.04 270)
+					(at -11.43 66.04 270)
 					(length 3.81)
 					(name "VDD"
 						(effects
@@ -1782,7 +1239,7 @@
 							)
 						)
 					)
-					(number "37"
+					(number "A5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1791,16 +1248,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at -50.8 57.15 0)
+					(at -50.8 -24.13 0)
 					(length 3.81)
-					(name "RA1/TCK/EBIA19/AN29"
+					(name "RC3/~{EBIWE}/AN20/RPC3/PMWR"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "38"
+					(number "A6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1809,16 +1266,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 50.8 -29.21 180)
+					(at -50.8 -21.59 0)
 					(length 3.81)
-					(name "RF13/TDI/EBIA18/AN30/RPF13/SCK5"
+					(name "RC2/EBIA12/AN21/RPC2/PMA12"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "39"
+					(number "A7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1827,16 +1284,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at 50.8 -26.67 180)
+					(at -50.8 46.99 0)
 					(length 3.81)
-					(name "RF12/TDO/EBIA17/AN31/RPF12"
+					(name "RA5/EBIA5/AN34/PMA5"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "40"
+					(number "A8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1845,1042 +1302,16 @@
 					)
 				)
 				(pin bidirectional line
-					(at -50.8 -5.08 0)
+					(at 50.8 -59.69 180)
 					(length 3.81)
-					(name "RB12/EBIA11/AN7/ERXD0/AECRS/PMA11"
+					(name "RG15/AN23/AERXERR"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -7.62 0)
-					(length 3.81)
-					(name "RB13/AN8/ERXD1/AECOL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -10.16 0)
-					(length 3.81)
-					(name "RB14/EBIA1/AN9/ERXD2/AETXD3/RPB14/SCK3/PMA1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -12.7 0)
-					(length 3.81)
-					(name "RB15/EBIA0/AN10/ERXD3/AETXD2/RPB15/OCFB/PMA0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -3.81 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "45"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -6.35 66.04 270)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 31.75 180)
-					(length 3.81)
-					(name "RD14/AN32/AETXD0/RPD14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 29.21 180)
-					(length 3.81)
-					(name "RD15/AN33/AETXD1/RPD15/SCK6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "48"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -29.21 0)
-					(length 3.81)
-					(name "RC12/OSC1/CLKI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "49"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -36.83 0)
-					(length 3.81)
-					(name "RC15/OSC2/CLKO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "50"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -50.8 -44.45 0)
-					(length 3.81)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "51"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -50.8 -46.99 0)
-					(length 3.81)
-					(name "VBUS3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "52"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -1.27 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "53"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -50.8 -49.53 0)
-					(length 3.81)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "54"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -50.8 -52.07 0)
-					(length 3.81)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "55"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 50.8 -16.51 180)
-					(length 3.81)
-					(name "RF3/RPF3/USBID"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "56"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -13.97 180)
-					(length 3.81)
-					(name "RF2/EBIRDY3/RPF2/SDA3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "57"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -24.13 180)
-					(length 3.81)
-					(name "RF8/EBIRDY2/RPF8/SCL3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "58"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 54.61 0)
-					(length 3.81)
-					(name "RA2/~{EBICS0}/SCL2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "59"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 52.07 0)
-					(length 3.81)
-					(name "RA3/EBIRDY1/SDA2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "60"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 49.53 0)
-					(length 3.81)
-					(name "RA4/EBIA14/PMCS1/PMA14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "61"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -3.81 66.04 270)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "62"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 1.27 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "63"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -19.05 180)
-					(length 3.81)
-					(name "RF4/EBIA9/RPF4/SDA5/PMA9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "64"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -21.59 180)
-					(length 3.81)
-					(name "RF5/EBIA8/RPF5/SCL5/PMA8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "65"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 34.29 0)
-					(length 3.81)
-					(name "RA14/AETXCLK/RPA14/SCL1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "66"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 31.75 0)
-					(length 3.81)
-					(name "RA15/AETXEN/RPA15/SDA1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "67"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 44.45 180)
-					(length 3.81)
-					(name "RD9/EBIA15/RPD9/PMCS2/PMA15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "68"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 41.91 180)
-					(length 3.81)
-					(name "RD10/RPD10/SCK4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "69"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 39.37 180)
-					(length 3.81)
-					(name "RD11/EMDC/AEMDC/RPD11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "70"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 59.69 180)
-					(length 3.81)
-					(name "RD0/EMDIO/AEMDIO/RPD0/RTCC/INT0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "71"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -31.75 0)
-					(length 3.81)
-					(name "RC13/SOSCI/RPC13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "72"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 -34.29 0)
-					(length 3.81)
-					(name "RC14/SOSCO/RPC14/T1CK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "73"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -1.27 66.04 270)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "74"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 3.81 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "75"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 57.15 180)
-					(length 3.81)
-					(name "RD1/RPD1/SCK1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "76"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 54.61 180)
-					(length 3.81)
-					(name "RD2/EBID14/ETXEN/RPD2/PMD14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "77"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 52.07 180)
-					(length 3.81)
-					(name "RD3/EBID15/ETXCLK/RPD3/PMD15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "78"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 36.83 180)
-					(length 3.81)
-					(name "RD12/EBID12/ETXD2/RPD12/PMD12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "79"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 34.29 180)
-					(length 3.81)
-					(name "RD13/EBID13/ETXD3/PMD13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "80"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 49.53 180)
-					(length 3.81)
-					(name "RD4/~{SQICS0}/RPD4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "81"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 46.99 180)
-					(length 3.81)
-					(name "RD5/~{SQICS1}/RPD5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "82"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 1.27 66.04 270)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "83"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 6.35 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "84"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -8.89 180)
-					(length 3.81)
-					(name "RF0/EBID11/ETXD1/RPF0/PMD11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "85"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -11.43 180)
-					(length 3.81)
-					(name "RF1/EBID10/ETXD0/RPF1/PMD10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "86"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -39.37 180)
-					(length 3.81)
-					(name "RG1/EBID9/ETXERR/RPG1/PMD9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "87"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -36.83 180)
-					(length 3.81)
-					(name "RG0/EBID8/RPG0/PMD8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "88"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 44.45 0)
-					(length 3.81)
-					(name "RA6/TRCLK/SQICLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "89"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -50.8 41.91 0)
-					(length 3.81)
-					(name "RA7/TRD3/SQID3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "90"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 21.59 180)
-					(length 3.81)
-					(name "RE0/EBID0/PMD0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "91"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 8.89 -66.04 90)
-					(length 3.81)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "92"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 3.81 66.04 270)
-					(length 3.81)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "93"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 19.05 180)
-					(length 3.81)
-					(name "RE1/EBID1/PMD1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "94"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -57.15 180)
-					(length 3.81)
-					(name "RG14/TRD2/SQID2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "95"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -52.07 180)
-					(length 3.81)
-					(name "RG12/TRD1/SQID1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "96"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 -54.61 180)
-					(length 3.81)
-					(name "RG13/TRD0/SQID0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "97"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 50.8 16.51 180)
-					(length 3.81)
-					(name "RE2/EBID2/PMD2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "98"
+					(number "A9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2898,7 +1329,151 @@
 							)
 						)
 					)
-					(number "99"
+					(number "A10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 10.16 0)
+					(length 3.81)
+					(name "RB6/PGEC2/AN46/RPB6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 20.32 0)
+					(length 3.81)
+					(name "RB2/AN2/C2INB/RPB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 15.24 0)
+					(length 3.81)
+					(name "RB4/AN4/C1INB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 12.7 0)
+					(length 3.81)
+					(name "RB5/AN45/C1INA/RPB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -59.69 0)
+					(length 3.81)
+					(name "~{MCLR}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -26.67 0)
+					(length 3.81)
+					(name "RC4/~{EBIOE}/AN19/RPC4/PMRD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -19.05 0)
+					(length 3.81)
+					(name "RC1/EBIA6/AN22/RPC1/PMA6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 8.89 180)
+					(length 3.81)
+					(name "RE5/EBID5/AN17/RPE5/PMD5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2916,7 +1491,1465 @@
 							)
 						)
 					)
-					(number "100"
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 16.51 180)
+					(length 3.81)
+					(name "RE2/EBID2/PMD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 7.62 0)
+					(length 3.81)
+					(name "RB7/PGED2/AN47/RPB7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 39.37 0)
+					(length 3.81)
+					(name "RA9/VREF-/CVREF-/AN27/AERXD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 17.78 0)
+					(length 3.81)
+					(name "RB3/AN3/C2INA/RPB3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 59.69 0)
+					(length 3.81)
+					(name "RA0/TMS/EBIA16/AN24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -46.99 180)
+					(length 3.81)
+					(name "RG8/EBIA3/AN12/C2IND/ERXDV/ECRSDV/AERXDV/AECRSDV/RPG8/SCL4/PMA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -41.91 180)
+					(length 3.81)
+					(name "RG6/AN14/C1IND/ECOL/RPG6/SCK2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 3.81 180)
+					(length 3.81)
+					(name "RE7/EBID7/AN15/PMD7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 6.35 180)
+					(length 3.81)
+					(name "RE6/EBID6/AN16/PMD6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -52.07 180)
+					(length 3.81)
+					(name "RG12/TRD1/SQID1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -54.61 180)
+					(length 3.81)
+					(name "RG13/TRD0/SQID0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -16.51 66.04 270)
+					(length 3.81)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 36.83 0)
+					(length 3.81)
+					(name "RA10/VREF+/CVREF+/AN28/AERXD3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -16.51 -66.04 90)
+					(length 3.81)
+					(name "AVSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -49.53 180)
+					(length 3.81)
+					(name "RG9/EBIA2/AN11/C2INC/ERXCLK/EREFCLK/AERXCLK/AEREFCLK/RPG9/PMA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -44.45 180)
+					(length 3.81)
+					(name "RG7/EBIA4/AN13/C1INC/ECRS/RPG7/SDA4/PMA4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -6.35 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 19.05 180)
+					(length 3.81)
+					(name "RE1/EBID1/PMD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -57.15 180)
+					(length 3.81)
+					(name "RG14/TRD2/SQID2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 66.04 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "D10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 0 0)
+					(length 3.81)
+					(name "RB10/EBIA13/CVREFOUT/AN5/RPB10/PMA13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 2.54 0)
+					(length 3.81)
+					(name "RB9/EBIA7/AN49/RPB9/PMA7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 5.08 0)
+					(length 3.81)
+					(name "RB8/EBIA10/AN48/RPB8/PMA10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -3.81 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 57.15 0)
+					(length 3.81)
+					(name "RA1/TCK/EBIA19/AN29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -1.27 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 21.59 180)
+					(length 3.81)
+					(name "RE0/EBID0/PMD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -36.83 180)
+					(length 3.81)
+					(name "RG0/EBID8/RPG0/PMD8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 44.45 0)
+					(length 3.81)
+					(name "RA6/TRCLK/SQICLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 41.91 0)
+					(length 3.81)
+					(name "RA7/TRD3/SQID3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "E10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -6.35 66.04 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -29.21 180)
+					(length 3.81)
+					(name "RF13/TDI/EBIA18/AN30/RPF13/SCK5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -2.54 0)
+					(length 3.81)
+					(name "RB11/AN6/ERXERR/AETXERR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -12.7 0)
+					(length 3.81)
+					(name "RB15/EBIA0/AN10/ERXD3/AETXD2/RPB15/OCFB/PMA0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -13.97 180)
+					(length 3.81)
+					(name "RF2/EBIRDY3/RPF2/SDA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -19.05 180)
+					(length 3.81)
+					(name "RF4/EBIA9/RPF4/SDA5/PMA9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 1.27 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -8.89 180)
+					(length 3.81)
+					(name "RF0/EBID11/ETXD1/RPF0/PMD11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -11.43 180)
+					(length 3.81)
+					(name "RF1/EBID10/ETXD0/RPF1/PMD10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -39.37 180)
+					(length 3.81)
+					(name "RG1/EBID9/ETXERR/RPG1/PMD9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "F10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -26.67 180)
+					(length 3.81)
+					(name "RF12/TDO/EBIA17/AN31/RPF12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -5.08 0)
+					(length 3.81)
+					(name "RB12/EBIA11/AN7/ERXD0/AECRS/PMA11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -10.16 0)
+					(length 3.81)
+					(name "RB14/EBIA1/AN9/ERXD2/AETXD3/RPB14/SCK3/PMA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 3.81 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -24.13 180)
+					(length 3.81)
+					(name "RF8/EBIRDY2/RPF8/SCL3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 -21.59 180)
+					(length 3.81)
+					(name "RF5/EBIA8/RPF5/SCL5/PMA8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 34.29 180)
+					(length 3.81)
+					(name "RD13/EBID13/ETXD3/PMD13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 49.53 180)
+					(length 3.81)
+					(name "RD4/~{SQICS0}/RPD4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 46.99 180)
+					(length 3.81)
+					(name "RD5/~{SQICS1}/RPD5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -3.81 66.04 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -1.27 66.04 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -7.62 0)
+					(length 3.81)
+					(name "RB13/AN8/ERXD1/AECOL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -50.8 -44.45 0)
+					(length 3.81)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 6.35 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 54.61 0)
+					(length 3.81)
+					(name "RA2/~{EBICS0}/SCL2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 49.53 0)
+					(length 3.81)
+					(name "RA4/EBIA14/PMCS1/PMA14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 36.83 180)
+					(length 3.81)
+					(name "RD12/EBID12/ETXD2/RPD12/PMD12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 52.07 180)
+					(length 3.81)
+					(name "RD3/EBID15/ETXCLK/RPD3/PMD15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 54.61 180)
+					(length 3.81)
+					(name "RD2/EBID14/ETXEN/RPD2/PMD14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 57.15 180)
+					(length 3.81)
+					(name "RD1/RPD1/SCK1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "H10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 29.21 180)
+					(length 3.81)
+					(name "RD15/AN33/AETXD1/RPD15/SCK6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 31.75 180)
+					(length 3.81)
+					(name "RD14/AN32/AETXD0/RPD14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -50.8 -46.99 0)
+					(length 3.81)
+					(name "VBUS3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 50.8 -16.51 180)
+					(length 3.81)
+					(name "RF3/RPF3/USBID"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 52.07 0)
+					(length 3.81)
+					(name "RA3/EBIRDY1/SDA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 31.75 0)
+					(length 3.81)
+					(name "RA15/AETXEN/RPA15/SDA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 41.91 180)
+					(length 3.81)
+					(name "RD10/RPD10/SCK4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 59.69 180)
+					(length 3.81)
+					(name "RD0/EMDIO/AEMDIO/RPD0/RTCC/INT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 8.89 -66.04 90)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 1.27 66.04 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -29.21 0)
+					(length 3.81)
+					(name "RC12/OSC1/CLKI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -36.83 0)
+					(length 3.81)
+					(name "RC15/OSC2/CLKO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -50.8 -49.53 0)
+					(length 3.81)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -50.8 -52.07 0)
+					(length 3.81)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 3.81 66.04 270)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 34.29 0)
+					(length 3.81)
+					(name "RA14/AETXCLK/RPA14/SCL1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 44.45 180)
+					(length 3.81)
+					(name "RD9/EBIA15/RPD9/PMCS2/PMA15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 50.8 39.37 180)
+					(length 3.81)
+					(name "RD11/EMDC/AEMDC/RPD11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -31.75 0)
+					(length 3.81)
+					(name "RC13/SOSCI/RPC13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -50.8 -34.29 0)
+					(length 3.81)
+					(name "RC14/SOSCO/RPC14/T1CK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "K10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3236,6 +3269,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 166.37) (xy 256.54 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "142fe2e4-1cf3-4a7e-8c7b-81a5be9cb308")
+	)
+	(wire
+		(pts
 			(xy 152.4 156.21) (xy 154.94 156.21)
 		)
 		(stroke
@@ -3243,6 +3286,16 @@
 			(type default)
 		)
 		(uuid "150b5c96-9623-4ad3-ac1c-ac48f2ede7c3")
+	)
+	(wire
+		(pts
+			(xy 243.84 163.83) (xy 243.84 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "218f92a3-06d1-47c9-a7fe-a19a35f183a9")
 	)
 	(wire
 		(pts
@@ -3356,6 +3409,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 166.37) (xy 256.54 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b2f9afa-bfe2-4bb3-85eb-42e242124d59")
+	)
+	(wire
+		(pts
 			(xy 151.13 156.21) (xy 149.86 156.21)
 		)
 		(stroke
@@ -3383,6 +3446,16 @@
 			(type default)
 		)
 		(uuid "696f220d-e7ad-4424-9717-7c4beee2101b")
+	)
+	(wire
+		(pts
+			(xy 231.14 163.83) (xy 243.84 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a6eefe3-6085-4460-8b15-5f51210c72d3")
 	)
 	(wire
 		(pts
@@ -3604,6 +3677,30 @@
 		)
 		(uuid "faf98ab5-b413-4b1d-9071-c8a322637be6")
 	)
+	(global_label "I2C_SDA"
+		(shape bidirectional)
+		(at 100.33 57.15 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0819611f-5f6c-4846-9a29-b70e61a30e83")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.6929 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SQI_D0"
 		(shape bidirectional)
 		(at 201.93 143.51 0)
@@ -3739,6 +3836,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "PIC32MZ_REFCLK1"
+		(shape output)
+		(at 100.33 66.04 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "22b1526d-5f73-4a4d-8e70-a603d5fbb15b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 79.8673 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -3963,6 +4084,30 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape passive)
+		(at 231.14 166.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "488dc5d4-ec70-4d47-adb3-29ee94b29a41")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 221.6461 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -4394,6 +4539,30 @@
 			)
 		)
 	)
+	(global_label "POS1P2_PGOOD"
+		(shape input)
+		(at 201.93 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d56f6ab-2156-4dc5-b4ef-0a6a884a4dbf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 219.8528 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "CURRENT_SENSE_20"
 		(shape input)
 		(at 201.93 115.57 0)
@@ -4592,6 +4761,30 @@
 			)
 		)
 	)
+	(global_label "POS1P2_RUN"
+		(shape output)
+		(at 201.93 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d3832807-488a-4292-848a-1260cf3f5102")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 217.3128 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "CURRENT_SENSE_1"
 		(shape input)
 		(at 100.33 99.06 180)
@@ -4655,6 +4848,30 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape output)
+		(at 100.33 54.61 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e1bd7753-e63c-45b6-bef4-555bfe63c737")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 89.7853 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -4838,6 +5055,54 @@
 			)
 		)
 	)
+	(global_label "I2C_SCL"
+		(shape passive)
+		(at 231.14 163.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fc754341-4a33-4b03-bd4e-620bfe830eb4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 221.7066 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "~{PIC32MZ_MCLR}"
+		(shape input)
+		(at 100.33 148.59 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fe6a15a7-a41b-4eb0-a5e4-0bf62b73489a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.133 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "ETH_RMII_TXEN"
 		(shape output)
 		(at 201.93 34.29 0)
@@ -5013,7 +5278,7 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:PIC32MZ2048EFG100_IPT")
+		(lib_id "project_lib:PIC32MZ2048EFM100_IGJX")
 		(at 151.13 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -5034,7 +5299,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PIC32MZ2048EFG100_IPT"
+		(property "Value" "PIC32MZ2048EFM100-I/GJX"
 			(at 151.13 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5044,7 +5309,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Housings_QFP:TQFP-100_14x14mm_Pitch0.5mm"
+		(property "Footprint" "Package_BGA:VFBGA-100_7.0x7.0mm_Layout10x10_P0.65mm"
 			(at 151.13 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5055,7 +5320,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/60001320E.pdf"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/PIC32MZ-Embedded-Connectivity-with-Floating-Point-Unit-Family-Data-Sheet-DS60001320H.pdf"
 			(at 151.13 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5066,8 +5331,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "PIC32MZ EF MCU, 200MHz MIPS32 M-Class w/ FPU, 2MB Flash, 512KB RAM, CAN + Crypto, 100-ball TFBGA 7x7mm 0.65mm pitch (GJX)"
 			(at 151.13 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5087,7 +5353,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "PIC32MZ2048EFG100-I/PT-ND"
+		(property "Digi-Key PN" "PIC32MZ2048EFM100-I/GJX-ND"
 			(at 151.13 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5098,304 +5364,304 @@
 				)
 			)
 		)
-		(pin "2"
+		(pin "A8"
 			(uuid "cc1308ce-1303-45c0-b52a-4a129af83cf0")
 		)
-		(pin "8"
+		(pin "A6"
 			(uuid "09f28278-3e14-4ec7-afa2-4ba73ab83536")
 		)
-		(pin "6"
+		(pin "B7"
 			(uuid "aa94af9b-94ac-429e-b86b-42a5d2c84ac1")
 		)
-		(pin "12"
+		(pin "C5"
 			(uuid "7edb5499-7506-4f7c-9430-2c0899c2ffd2")
 		)
-		(pin "10"
+		(pin "C6"
 			(uuid "0a9fab7b-d831-4ef1-8432-f08c1959ed4b")
 		)
-		(pin "16"
+		(pin "D4"
 			(uuid "79a89a53-2da5-4cf3-ab27-1112a033043c")
 		)
-		(pin "5"
+		(pin "C7"
 			(uuid "0d934c1b-a5e9-42c8-8421-67f59162c273")
 		)
-		(pin "13"
+		(pin "D5"
 			(uuid "06ddaceb-5626-4ea2-9844-0a7793e913c0")
 		)
-		(pin "3"
+		(pin "B8"
 			(uuid "160d92cf-231f-40d3-92de-29824955aab9")
 		)
-		(pin "15"
+		(pin "B5"
 			(uuid "f99df1d6-e0c5-412b-a7e1-eba17a2a79d8")
 		)
-		(pin "1"
+		(pin "A9"
 			(uuid "6f09d9a4-7543-4469-aba7-eb75710f3a7d")
 		)
-		(pin "9"
+		(pin "B6"
 			(uuid "3107da57-d9d3-4773-b9cc-3d1fda82149b")
 		)
-		(pin "4"
+		(pin "C8"
 			(uuid "d665dde8-dadf-4665-9eff-77b87fb500ff")
 		)
-		(pin "7"
+		(pin "A7"
 			(uuid "d2f9809f-d0e8-4746-9f99-1df0c120e99a")
 		)
-		(pin "11"
+		(pin "D6"
 			(uuid "6a95c262-1c00-482c-9092-d458bedf0ef6")
 		)
-		(pin "14"
+		(pin "A5"
 			(uuid "99885dfd-8dda-4976-9cdf-1a554275b8ce")
 		)
-		(pin "42"
+		(pin "H2"
 			(uuid "937934e2-d9a6-4316-be56-6d11536963a9")
 		)
-		(pin "37"
+		(pin "D10"
 			(uuid "2482f34f-c6af-4247-8ec0-ef5291b4fadb")
 		)
-		(pin "30"
+		(pin "D1"
 			(uuid "631a5991-c2c3-4c76-907e-6b5c6533a6e4")
 		)
-		(pin "41"
+		(pin "G2"
 			(uuid "7c271314-8816-4a2e-ac71-4263eb0a3c83")
 		)
-		(pin "19"
+		(pin "A4"
 			(uuid "ae780742-2d47-462b-b1ae-fec3d2a4b82c")
 		)
-		(pin "17"
+		(pin "C4"
 			(uuid "b9c7191f-38e7-4b58-8f62-59c9f7b19156")
 		)
-		(pin "18"
+		(pin "A3"
 			(uuid "fbab4a4f-ddb3-47ec-bad5-1289d32d3a4c")
 		)
-		(pin "24"
+		(pin "A2"
 			(uuid "47000614-d9d2-42a4-8cc8-8ae70deb5478")
 		)
-		(pin "38"
+		(pin "E5"
 			(uuid "3512660e-8fe0-44bd-a37b-5ff44d54a0ec")
 		)
-		(pin "39"
+		(pin "F2"
 			(uuid "2da2ddd8-b5d5-47e0-816e-2c1fcfc66dc7")
 		)
-		(pin "44"
+		(pin "F4"
 			(uuid "b1ad3643-17b7-4fed-aff1-cc44e7bc4d46")
 		)
-		(pin "31"
+		(pin "D3"
 			(uuid "4e902ee2-4d7f-4f35-96f8-23fb75feac05")
 		)
-		(pin "20"
+		(pin "B4"
 			(uuid "246af900-b860-4e0d-8912-63ace7c14a09")
 		)
-		(pin "23"
+		(pin "B2"
 			(uuid "37454a97-d811-49dc-88e3-ce4529f221c0")
 		)
-		(pin "34"
+		(pin "E1"
 			(uuid "d8ea835c-04a7-48dd-8f2f-daa39672092b")
 		)
-		(pin "26"
+		(pin "B1"
 			(uuid "3886706c-5958-436d-87d5-bcdabe0685ad")
 		)
-		(pin "22"
+		(pin "C3"
 			(uuid "e9964dc6-c13a-4e8c-986a-d4b05c33b6b7")
 		)
-		(pin "48"
+		(pin "J1"
 			(uuid "c5d99d45-9c6a-41db-a2a4-43934adec881")
 		)
-		(pin "45"
+		(pin "E4"
 			(uuid "cc67af6b-50bd-46b3-916d-85575d6d8868")
 		)
-		(pin "32"
+		(pin "E3"
 			(uuid "a3e74178-e69b-4739-bd96-b336a8994ce1")
 		)
-		(pin "21"
+		(pin "B3"
 			(uuid "b5f2ed4c-937f-4511-bea3-21cca08f52c3")
 		)
-		(pin "28"
+		(pin "C2"
 			(uuid "b1740b01-b650-45c2-a7f0-43a06b9d9917")
 		)
-		(pin "25"
+		(pin "A1"
 			(uuid "d2824c47-f58b-4dec-b101-d788ef152586")
 		)
-		(pin "27"
+		(pin "C1"
 			(uuid "f8b5f69e-adde-4c2d-9edf-3984f7d0ea54")
 		)
-		(pin "43"
+		(pin "G3"
 			(uuid "2fcee76c-957d-433e-825d-a04ca85508bd")
 		)
-		(pin "29"
+		(pin "D2"
 			(uuid "95120458-2cb8-4409-949a-9ebdbd290e88")
 		)
-		(pin "46"
+		(pin "F1"
 			(uuid "401d283b-75e3-4aa8-9ffc-46a7095d1edd")
 		)
-		(pin "47"
+		(pin "J2"
 			(uuid "37d7e275-6aa5-4055-9ac9-29bb4f1756f8")
 		)
-		(pin "36"
+		(pin "D7"
 			(uuid "00ba7081-5d6e-469c-ba10-cc2cfd85308b")
 		)
-		(pin "40"
+		(pin "G1"
 			(uuid "8fce6dbe-6032-4693-8224-78c7e775172e")
 		)
-		(pin "33"
+		(pin "E2"
 			(uuid "bf523b8d-4866-4092-8e92-87ade5380e98")
 		)
-		(pin "35"
+		(pin "F3"
 			(uuid "eaf0a580-7b90-4244-897f-19761e8bec7d")
 		)
-		(pin "54"
+		(pin "K3"
 			(uuid "e2dd9fc4-26ab-43c3-8555-76d1b907c390")
 		)
-		(pin "63"
+		(pin "F7"
 			(uuid "df093537-2738-47f5-abf3-6245df8107a7")
 		)
-		(pin "73"
+		(pin "K10"
 			(uuid "0d9f5b1f-c251-4a91-90d4-34f9fc84a166")
 		)
-		(pin "59"
+		(pin "H5"
 			(uuid "34e3c4f0-da25-428a-8dbe-67d6d0292f40")
 		)
-		(pin "75"
+		(pin "G4"
 			(uuid "c6f9a006-e24d-4f80-9e85-7867248f45e8")
 		)
-		(pin "49"
+		(pin "K1"
 			(uuid "a088b35a-ecd4-405d-b50f-2e501ad2623a")
 		)
-		(pin "50"
+		(pin "K2"
 			(uuid "df314f81-e6a7-4a2b-a309-cb76e8c79c16")
 		)
-		(pin "52"
+		(pin "J3"
 			(uuid "6fdb3b02-35b8-432d-a95a-effcb3ce0d60")
 		)
-		(pin "80"
+		(pin "G7"
 			(uuid "82e07379-2fff-4f7c-ab64-823cfb6bc9e9")
 		)
-		(pin "66"
+		(pin "K6"
 			(uuid "20885cc9-6262-4ec6-b9a3-de20d1b42ac1")
 		)
-		(pin "58"
+		(pin "G5"
 			(uuid "9c76dd9d-c11c-4f04-8d39-6e0505aa1c5f")
 		)
-		(pin "76"
+		(pin "H10"
 			(uuid "b402455a-80c4-4c34-af80-ff3bd55dc209")
 		)
-		(pin "79"
+		(pin "H7"
 			(uuid "84286117-8c10-4aff-9c1a-fc1d2f2777d6")
 		)
-		(pin "56"
+		(pin "J4"
 			(uuid "3c22e746-9d14-40bc-9dee-eaa9fed5ddd6")
 		)
-		(pin "68"
+		(pin "K7"
 			(uuid "e53ac2f1-f590-4777-a0e9-c9add00404f0")
 		)
-		(pin "51"
+		(pin "H3"
 			(uuid "3c0451e9-eb20-4c02-bcce-f05ab2aa25c3")
 		)
-		(pin "62"
+		(pin "G10"
 			(uuid "781a79ff-9bae-4cb9-b425-311f9709186b")
 		)
-		(pin "70"
+		(pin "K8"
 			(uuid "8350bb3a-a45f-47ca-8602-5b9a12f71e80")
 		)
-		(pin "72"
+		(pin "K9"
 			(uuid "dba824af-e639-4799-9d55-450a742fc6ed")
 		)
-		(pin "64"
+		(pin "F6"
 			(uuid "51babfa8-a30b-47ac-8ae9-13069014c4a4")
 		)
-		(pin "77"
+		(pin "H9"
 			(uuid "59549f83-cc83-499c-a34a-e81cb90aa002")
 		)
-		(pin "74"
+		(pin "H1"
 			(uuid "ed4e282a-1681-44e9-846a-a8fb8eb8ea6f")
 		)
-		(pin "67"
+		(pin "J6"
 			(uuid "ba5551d7-22ec-4f3b-818b-4184cb873e32")
 		)
-		(pin "69"
+		(pin "J7"
 			(uuid "d28f4b45-b309-4ea0-8bf4-2c043e6bf674")
 		)
-		(pin "61"
+		(pin "H6"
 			(uuid "951cf492-3739-4d07-a5a7-f80e34d030fd")
 		)
-		(pin "53"
+		(pin "E6"
 			(uuid "6a3d2726-89d5-44ae-8938-129956cd4ded")
 		)
-		(pin "78"
+		(pin "H8"
 			(uuid "c1095804-7070-47b3-9d0e-ea9c1dac64de")
 		)
-		(pin "57"
+		(pin "F5"
 			(uuid "579aaded-860a-4140-8ce9-5228406e8d2c")
 		)
-		(pin "55"
+		(pin "K4"
 			(uuid "b73651e4-b96e-4a4c-876c-c33c98811d39")
 		)
-		(pin "60"
+		(pin "J5"
 			(uuid "9fbb44b3-ff20-44a1-9156-46c8d0ffb327")
 		)
-		(pin "65"
+		(pin "G6"
 			(uuid "71b80fdd-ef48-4da4-8c9f-7c6439538e71")
 		)
-		(pin "71"
+		(pin "J8"
 			(uuid "d160d5ac-a651-488c-88ad-2cac9559b88a")
 		)
-		(pin "90"
+		(pin "E10"
 			(uuid "e36d439f-b4e8-4777-b5fe-3fcebb34df9a")
 		)
-		(pin "89"
+		(pin "E9"
 			(uuid "9b15c40b-aaa1-4944-8f0e-ed4f8aa0a5bb")
 		)
-		(pin "88"
+		(pin "E8"
 			(uuid "af53e4eb-715a-4f52-998c-89a891fe814b")
 		)
-		(pin "97"
+		(pin "C10"
 			(uuid "76e20705-b0e0-40c7-833e-7603c83e73f4")
 		)
-		(pin "83"
+		(pin "J10"
 			(uuid "5a260cf6-e726-4e29-9994-749902c79b83")
 		)
-		(pin "100"
+		(pin "B9"
 			(uuid "01482842-443f-490e-85fb-bf0b343bc91a")
 		)
-		(pin "87"
+		(pin "F10"
 			(uuid "da413d41-e0e5-4512-978f-3761779b8f85")
 		)
-		(pin "93"
+		(pin "K5"
 			(uuid "1b48abad-c44e-44c3-8c6c-7da36341111c")
 		)
-		(pin "84"
+		(pin "H4"
 			(uuid "3b41b1ae-e578-48ab-b1e4-8227bc84096a")
 		)
-		(pin "92"
+		(pin "J9"
 			(uuid "e8364279-41f8-4ab7-b563-93b33648a568")
 		)
-		(pin "98"
+		(pin "B10"
 			(uuid "4461ac9a-5ac5-4dd0-9caf-d35a9d0ac6cf")
 		)
-		(pin "96"
+		(pin "C9"
 			(uuid "b6e39a1b-65e5-4b76-8362-9b8446ce7822")
 		)
-		(pin "99"
+		(pin "A10"
 			(uuid "800276bd-a53a-4d85-9820-035c77c820fb")
 		)
-		(pin "82"
+		(pin "G9"
 			(uuid "2cc7db6f-b2c1-4438-be81-c2f609f14d22")
 		)
-		(pin "95"
+		(pin "D9"
 			(uuid "1364c243-a4ac-48aa-a3aa-26d92038c8b4")
 		)
-		(pin "86"
+		(pin "F9"
 			(uuid "c7ee988b-ff5c-480d-ae33-776c6993e574")
 		)
-		(pin "94"
+		(pin "D8"
 			(uuid "3f2598ce-ee73-4375-a4d6-a284896d7b3f")
 		)
-		(pin "85"
+		(pin "F8"
 			(uuid "7e36cbb8-dc24-41c7-86da-81bab3a12369")
 		)
-		(pin "81"
+		(pin "G8"
 			(uuid "a5afa799-ef19-4c30-bb85-3911991003d6")
 		)
-		(pin "91"
+		(pin "E7"
 			(uuid "db7634e9-3d53-4d8e-87e2-bacbf1ee4cce")
 		)
 		(instances
@@ -5709,6 +5975,130 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
 					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:R_Custom")
+		(at 256.54 157.48 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "082d3f18-c69c-480a-91d4-69c9ab84eff3")
+		(property "Reference" "R?"
+			(at 258.064 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 256.54 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:R_0402"
+			(at 256.54 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 254.762 155.448 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 254.762 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Wattage" "1/16W"
+			(at 254.762 159.258 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
+			(at 256.54 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6865fba6-cf09-401b-8cd8-9ec795e476b9")
+		)
+		(pin "2"
+			(uuid "a2fccb2c-0ccf-4dfe-ad10-91825cddc5da")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
+					(reference "R?")
 					(unit 1)
 				)
 			)
@@ -7069,6 +7459,82 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 256.54 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4de5aa63-49d4-4d6f-8b22-11797434f55e")
+		(property "Reference" "#PWR0113"
+			(at 256.54 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 256.54 150.114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bf40706-c64f-4fb1-a9a2-6d7fbbdaea5c")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:C_Custom")
 		(at 52.07 29.21 0)
 		(unit 1)
@@ -7198,6 +7664,130 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
 					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:R_Custom")
+		(at 243.84 157.48 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64c9265b-c595-4207-9965-ebec462ade86")
+		(property "Reference" "R?"
+			(at 245.364 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 243.84 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:R_0402"
+			(at 243.84 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 242.062 155.448 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 242.062 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Wattage" "1/16W"
+			(at 242.062 159.258 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
+			(at 243.84 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc0d4eab-cd8f-4daa-a97e-1d1693bf2c1e")
+		)
+		(pin "2"
+			(uuid "876fca84-e485-43df-a7fe-a2e98c840d6d")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
+					(reference "R?")
 					(unit 1)
 				)
 			)
@@ -9531,6 +10121,82 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
 					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 243.84 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d075a808-fb33-4b26-a83d-8d0656075703")
+		(property "Reference" "#PWR0112"
+			(at 243.84 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 243.84 150.114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dad258e0-298d-4de1-a217-70d40757a4ae")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ef1f24f2-aae5-46ef-857c-0e30f4ae5609"
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)

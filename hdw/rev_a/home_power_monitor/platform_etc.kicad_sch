@@ -3341,8 +3341,7 @@
 			)
 		)
 		(property "Configuration" "ETC"
-			(at 90.17 77.47 0)
-			(hide yes)
+			(at 90.17 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

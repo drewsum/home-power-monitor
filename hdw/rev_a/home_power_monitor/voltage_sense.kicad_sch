@@ -2012,7 +2012,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 90.17) (xy 86.36 95.25)
+			(xy 86.36 90.17) (xy 86.36 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2092,7 +2092,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 95.25) (xy 63.5 95.25)
+			(xy 86.36 92.71) (xy 63.5 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2199,16 +2199,6 @@
 			(type default)
 		)
 		(uuid "aa87ffa2-28d6-47bc-a01e-7757cef8f552")
-	)
-	(wire
-		(pts
-			(xy 63.5 92.71) (xy 63.5 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aae4489c-0aa7-4e0f-adc7-d6186d43caa9")
 	)
 	(wire
 		(pts
@@ -2361,7 +2351,7 @@
 		(uuid "9ea99476-2362-4463-85be-08135c59476a")
 	)
 	(label "VT_IN-"
-		(at 72.39 95.25 0)
+		(at 72.39 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2954,7 +2944,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31dab25d-6150-4971-8fd0-04ec6f57f444")
 		(property "Reference" "D?"
@@ -4710,7 +4700,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cac50cef-03ac-4f7c-b3a3-cf838f0c1d0d")
 		(property "Reference" "D?"
