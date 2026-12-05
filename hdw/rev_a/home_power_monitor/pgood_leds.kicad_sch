@@ -1104,6 +1104,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 77.47) (xy 224.79 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a148db-d6e8-4666-b21d-52944b127ef9")
+	)
+	(wire
+		(pts
 			(xy 76.2 78.74) (xy 72.39 78.74)
 		)
 		(stroke
@@ -1111,6 +1121,16 @@
 			(type default)
 		)
 		(uuid "a985d60f-3428-4a68-b33f-9e755a971f1d")
+	)
+	(wire
+		(pts
+			(xy 224.79 77.47) (xy 224.79 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abdad803-7d3e-4afe-a1f7-24ce55e437a9")
 	)
 	(wire
 		(pts
@@ -1234,6 +1254,54 @@
 			)
 		)
 	)
+	(global_label "POS1P2_ETH_PGOOD"
+		(shape input)
+		(at 203.2 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2b44c6c3-0e8b-45b0-be5c-f4f1fbdec4d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.8625 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PGOOD_LED_SHDN"
+		(shape input)
+		(at 203.2 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f7f5a5f-a241-4b61-9cdc-e63f8806332b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.3004 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "PGOOD_LED_SHDN"
 		(shape input)
 		(at 139.7 78.74 180)
@@ -1269,7 +1337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c200314-0c19-4701-b364-6d46658459c5")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR01803"
 			(at 81.28 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1328,7 +1396,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR?")
+					(reference "#PWR01803")
 					(unit 1)
 				)
 			)
@@ -1369,7 +1437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ee4cb81-2654-403a-8f3d-0de8a24f7c7a")
-		(property "Reference" "D?"
+		(property "Reference" "D1802"
 			(at 164.2618 70.1294 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1443,7 +1511,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "D?")
+					(reference "D1802")
 					(unit 1)
 				)
 			)
@@ -1460,7 +1528,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23019fb7-d0b0-47b8-b987-e5e1b98e660c")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR01808"
 			(at 144.78 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1519,7 +1587,83 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR0116")
+					(reference "#PWR01808")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:GND")
+		(at 210.82 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "426ebdf6-39d5-4778-868e-3cee83b73eff")
+		(property "Reference" "#PWR01815"
+			(at 210.82 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 210.82 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b3781f6-7794-4425-a919-54d4ab348ad5")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "#PWR01815")
 					(unit 1)
 				)
 			)
@@ -1536,7 +1680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b58b184-5a8a-46de-aea0-bd1f84e93d36")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR01804"
 			(at 83.82 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1595,7 +1739,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR?")
+					(reference "#PWR01804")
 					(unit 1)
 				)
 			)
@@ -1637,7 +1781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fe79ed1-ab79-490a-828b-eafbd8594090")
-		(property "Reference" "R?"
+		(property "Reference" "R1802"
 			(at 99.314 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1743,7 +1887,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "R?")
+					(reference "R1802")
 					(unit 1)
 				)
 			)
@@ -1809,7 +1953,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62e0fc05-2073-496d-b905-d0e8e87b82a7")
-		(property "Reference" "R?"
+		(property "Reference" "R1801"
 			(at 74.676 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1916,7 +2060,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "R?")
+					(reference "R1801")
 					(unit 1)
 				)
 			)
@@ -1955,6 +2099,82 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 224.79 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6afd64b9-c318-4729-920e-1cf4e8bdcccf")
+		(property "Reference" "#PWR01816"
+			(at 224.79 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 224.79 56.134 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b50da60b-f328-4030-84bc-c139c334a377")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "#PWR01816")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:R_Custom")
 		(at 161.29 63.5 0)
 		(mirror y)
@@ -1966,7 +2186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c2c65c8-4835-4f00-b6bc-24b0770498b0")
-		(property "Reference" "R?"
+		(property "Reference" "R1803"
 			(at 162.814 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2072,7 +2292,174 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "R?")
+					(reference "R1803")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 210.82 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6df4c154-e8da-4215-9829-2b11cb81d7eb")
+		(property "Reference" "#PWR01814"
+			(at 210.82 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 210.82 71.374 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cd82077-2722-479c-a53d-c6b2afcfef1a")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "#PWR01814")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:LED")
+		(at 224.79 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f3827df-4066-4869-a466-bbf7605efb77")
+		(property "Reference" "D1803"
+			(at 227.7618 70.1294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Green"
+			(at 227.7618 72.4408 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "project_lib:LED_0402"
+			(at 224.79 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "732-11992-1-ND"
+			(at 385.318 202.184 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "567fa52b-f1bd-4db1-b03b-f6b0dc1b5f69")
+		)
+		(pin "2"
+			(uuid "2f97d9d3-21e8-40e6-add2-c02c0defcd1a")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "D1803")
 					(unit 1)
 				)
 			)
@@ -2089,7 +2476,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "758bd563-9148-4ef5-88a7-8d8b5600ffff")
-		(property "Reference" "D?"
+		(property "Reference" "D1801"
 			(at 100.7618 70.1294 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2163,7 +2550,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "D?")
+					(reference "D1801")
 					(unit 1)
 				)
 			)
@@ -2220,7 +2607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76ead27c-f88c-48ba-a339-dac0f9e55fd2")
-		(property "Reference" "U?"
+		(property "Reference" "U1802"
 			(at 148.844 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2306,7 +2693,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "U?")
+					(reference "U1802")
 					(unit 1)
 				)
 			)
@@ -2323,7 +2710,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a197790-86ff-4679-a5e9-8685033ae4c1")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR01811"
 			(at 161.29 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2382,7 +2769,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR0119")
+					(reference "#PWR01811")
 					(unit 1)
 				)
 			)
@@ -2399,7 +2786,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84c44259-c4fb-48c8-8dab-e0545aafbda4")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR01807"
 			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2458,7 +2845,208 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR0115")
+					(reference "#PWR01807")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 208.28 59.69 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ad423b4-9ac8-4827-8baf-e8379e206eb6")
+		(property "Reference" "C1803"
+			(at 207.645 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 207.645 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "project_lib:C_0402"
+			(at 207.3148 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.645 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
+			(at 197.485 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 212.09 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 212.09 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 212.09 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "1"
+			(uuid "2d3b0205-8365-4ba8-b97f-164da0830821")
+		)
+		(pin "2"
+			(uuid "7708fed4-3510-4f26-8757-c12e18a53616")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "C1803")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:GND")
+		(at 208.28 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91d35310-e4bd-4b50-a46d-11690a3868e2")
+		(property "Reference" "#PWR01813"
+			(at 208.28 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "337c8aeb-c889-457b-8227-410c674db9cc")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "#PWR01813")
 					(unit 1)
 				)
 			)
@@ -2476,7 +3064,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93642e4e-b4a9-4bd1-ba6c-c6692ed5544c")
-		(property "Reference" "C?"
+		(property "Reference" "C1801"
 			(at 80.645 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2583,7 +3171,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "C?")
+					(reference "C1801")
 					(unit 1)
 				)
 			)
@@ -2640,7 +3228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a161fcad-d716-4f1f-9c0f-ad2b43ce502d")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR01806"
 			(at 97.79 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2699,7 +3287,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR?")
+					(reference "#PWR01806")
 					(unit 1)
 				)
 			)
@@ -2740,7 +3328,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abf9126e-3bea-448d-884e-f35063d1e4f3")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR01809"
 			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2799,7 +3387,131 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR0117")
+					(reference "#PWR01809")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:R_Custom")
+		(at 224.79 63.5 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ace64f1c-ce3a-4887-a5b7-6b72afc515dc")
+		(property "Reference" "R1804"
+			(at 226.314 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 224.79 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:R_0402"
+			(at 224.79 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 223.012 61.468 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 223.012 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Wattage" "1/16W"
+			(at 223.012 65.278 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Digi-Key PN" "311-1.00KLRCT-ND"
+			(at 217.17 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ba65e79-77dc-4feb-b1a8-1cf3d784de09")
+		)
+		(pin "2"
+			(uuid "5a865242-8aa7-4ec6-98d6-8887631dfec0")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "R1804")
 					(unit 1)
 				)
 			)
@@ -2816,7 +3528,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cad49716-b14e-487f-bd32-f11d2dce247e")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR01801"
 			(at 72.39 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2875,7 +3587,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR?")
+					(reference "#PWR01801")
 					(unit 1)
 				)
 			)
@@ -2916,7 +3628,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cea92192-1b89-4fd9-ac5a-f57b1b96b9ac")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR01805"
 			(at 83.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2975,7 +3687,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR?")
+					(reference "#PWR01805")
 					(unit 1)
 				)
 			)
@@ -3007,6 +3719,109 @@
 	)
 	(symbol
 		(lib_id "project_lib:74LVC1G97_Power_NAND_INV")
+		(at 210.82 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7ef66cb-5e44-4dda-944c-7cb6cb9c7faf")
+		(property "Reference" "U1803"
+			(at 212.344 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LVC1G97"
+			(at 212.344 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 212.09 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf"
+			(at 212.09 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "296-15582-1-ND"
+			(at 210.82 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7aa1d4ae-0dab-4b4e-a17f-8add985bde94")
+		)
+		(pin "2"
+			(uuid "362f0158-ff16-4be9-b2e3-37e81cc8c1c0")
+		)
+		(pin "3"
+			(uuid "e26d0549-6c50-43d0-8525-39dfdf2b93c4")
+		)
+		(pin "4"
+			(uuid "c2e0cb37-058b-401f-98e3-6eb307bfe6ee")
+		)
+		(pin "5"
+			(uuid "be258c2c-d204-4ffe-a877-0dd7367c6285")
+		)
+		(pin "6"
+			(uuid "cf4acca8-3380-4036-a1d8-fd03e18a6181")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "U1803")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:74LVC1G97_Power_NAND_INV")
 		(at 83.82 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -3016,7 +3831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "daa55339-c614-4e53-8198-68d46c643df5")
-		(property "Reference" "U?"
+		(property "Reference" "U1801"
 			(at 85.344 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3102,7 +3917,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "U?")
+					(reference "U1801")
 					(unit 1)
 				)
 			)
@@ -3131,7 +3946,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc9674d1-1477-494b-80f2-dfac46d3b8ff")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR01802"
 			(at 81.28 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3190,7 +4005,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR?")
+					(reference "#PWR01802")
 					(unit 1)
 				)
 			)
@@ -3232,7 +4047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3decccc-829b-4174-bc05-8b6eef4cc555")
-		(property "Reference" "C?"
+		(property "Reference" "C1802"
 			(at 144.145 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3339,7 +4154,83 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "C?")
+					(reference "C1802")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 208.28 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e593961a-5c90-46dc-88f4-ed100a0847e3")
+		(property "Reference" "#PWR01812"
+			(at 208.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 208.28 52.324 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1518b7e0-e8dd-4405-8601-2cf93378b0bc")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "#PWR01812")
 					(unit 1)
 				)
 			)
@@ -3356,7 +4247,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8fd5994-63e5-4221-95c3-a882905f8a9f")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR01810"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3415,7 +4306,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR0118")
+					(reference "#PWR01810")
 					(unit 1)
 				)
 			)

@@ -1267,53 +1267,33 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8839a5ec-db16-4ee9-8aef-d5b989bd2b03")
-	)
-	(junction
-		(at 109.22 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "359a3ca4-d636-41e4-aee5-5b9a8212ff59")
+		(uuid "441ae9fd-1bfc-423e-a255-b2fd64447902")
 	)
 	(junction
 		(at 109.22 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c3a7d11e-e079-452b-a01e-3fdec4a08aa1")
+		(uuid "48287546-7a3e-4052-b3e4-a2cf249523b9")
 	)
 	(junction
 		(at 132.08 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dc32e268-4fc8-4cb5-b696-785827c0ccdb")
+		(uuid "7eb2970a-b70b-4345-aeca-629e60e6ad9b")
 	)
-	(no_connect
-		(at 121.92 119.38)
-		(uuid "a8e0e1cf-4d4f-4eb3-bf81-f5362f430466")
+	(junction
+		(at 109.22 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90ea4d7a-ae3f-4823-9e1b-7a18be433cfd")
 	)
 	(no_connect
 		(at 142.24 53.34)
-		(uuid "c636ec3f-3036-440e-90bf-1490284d9e4b")
+		(uuid "735d159a-ad6e-443a-a8b7-842eeef5f7b9")
 	)
-	(wire
-		(pts
-			(xy 92.71 62.23) (xy 109.22 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "02837576-e7e6-40cb-b0b2-06ea7a98e781")
-	)
-	(wire
-		(pts
-			(xy 92.71 49.53) (xy 109.22 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13807727-8882-4bfb-a1a2-02348dbbb4f9")
+	(no_connect
+		(at 121.92 119.38)
+		(uuid "e30ab024-dd28-4cf1-9d4b-a733d1489f06")
 	)
 	(wire
 		(pts
@@ -1323,57 +1303,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "17093e75-75d3-4441-b8d4-fe7992a0a652")
-	)
-	(wire
-		(pts
-			(xy 109.22 59.69) (xy 109.22 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4de97e19-5caf-4cc0-82e4-1389a159f6d7")
-	)
-	(wire
-		(pts
-			(xy 116.84 62.23) (xy 109.22 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "663942c0-31c3-4106-a4c6-806a2ddcf9be")
-	)
-	(wire
-		(pts
-			(xy 116.84 58.42) (xy 121.92 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f1572f7-55cd-4b65-9306-ed88ab4598bd")
-	)
-	(wire
-		(pts
-			(xy 132.08 133.35) (xy 129.54 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9aa277c3-c892-4a12-8154-9fae97d52fda")
-	)
-	(wire
-		(pts
-			(xy 116.84 55.88) (xy 116.84 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a90d00b7-f543-4304-a23d-c5601ae05e34")
+		(uuid "1048b79d-e755-402d-9df4-f8523d02bc5a")
 	)
 	(wire
 		(pts
@@ -1383,7 +1313,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b549c2f1-46af-4bd9-bfbc-265d00a8c844")
+		(uuid "1d62611e-e26c-40e4-97d7-900358bf6e33")
 	)
 	(wire
 		(pts
@@ -1393,27 +1323,47 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c1575699-e977-4c49-8fef-adef66964036")
+		(uuid "32b43cd2-23ed-45d3-87e8-3ff91a80086e")
 	)
 	(wire
 		(pts
-			(xy 116.84 49.53) (xy 109.22 49.53)
+			(xy 116.84 58.42) (xy 121.92 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "db245c29-f027-4927-9864-15693548c2c0")
+		(uuid "3cd0fbe5-809d-4bc8-a651-980f010d43b2")
 	)
 	(wire
 		(pts
-			(xy 121.92 55.88) (xy 116.84 55.88)
+			(xy 132.08 133.35) (xy 129.54 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ddbf321f-0ed9-45c5-8e29-9d1e01f3d487")
+		(uuid "641b2c81-dd39-4ba0-ae6f-1f724e1d6fd6")
+	)
+	(wire
+		(pts
+			(xy 116.84 62.23) (xy 109.22 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64a16307-c0a6-4cb9-84d5-3a2f7ed4982b")
+	)
+	(wire
+		(pts
+			(xy 116.84 55.88) (xy 116.84 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7db7f978-893e-43d3-b3ac-de5e240368ac")
 	)
 	(wire
 		(pts
@@ -1423,7 +1373,105 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f311f682-6b7f-489f-b716-f8f5127b8a26")
+		(uuid "80da6bbe-29cc-4708-bf02-af1b524e4554")
+	)
+	(wire
+		(pts
+			(xy 92.71 49.53) (xy 109.22 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7435856-4856-49a9-a544-3bbca17a8319")
+	)
+	(wire
+		(pts
+			(xy 121.92 55.88) (xy 116.84 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2b036a9-d285-4b09-b132-6f246e83c429")
+	)
+	(wire
+		(pts
+			(xy 109.22 59.69) (xy 109.22 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b649d165-ee12-4f20-b3d2-9e8f4bdd5e76")
+	)
+	(wire
+		(pts
+			(xy 116.84 49.53) (xy 109.22 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cffcbdd4-4293-483d-9038-668ad695def8")
+	)
+	(wire
+		(pts
+			(xy 92.71 62.23) (xy 109.22 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e78296d5-ce51-4f3e-bc79-b685cf6241f1")
+	)
+	(global_label "I2C_SDA"
+		(shape bidirectional)
+		(at 142.24 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3b07f041-846b-48f4-b27b-3e784582746f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 153.8771 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "POE_SNS+"
+		(shape passive)
+		(at 92.71 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7ff047a6-7a22-498d-958d-4d14915aef36")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 80.7971 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "I2C_SDA"
 		(shape bidirectional)
@@ -1435,7 +1483,7 @@
 			)
 			(justify left)
 		)
-		(uuid "0afbd8f0-5f96-46f3-82b1-6feef149c69b")
+		(uuid "873c4914-5c1c-4ce5-a10c-9427368c48dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 153.8771 45.72 0)
 			(hide yes)
@@ -1459,7 +1507,7 @@
 			)
 			(justify left)
 		)
-		(uuid "35fbc297-d0dd-4ab1-80fd-7a493b55d32c")
+		(uuid "90676e42-ee74-4946-a5e8-f33cea831ff9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 152.7053 48.26 0)
 			(hide yes)
@@ -1473,30 +1521,6 @@
 			)
 		)
 	)
-	(global_label "POE_SNS+"
-		(shape passive)
-		(at 92.71 49.53 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6d90d89f-f632-43d7-b664-ba25c997e22d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 80.7971 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "I2C_SCL"
 		(shape input)
 		(at 142.24 114.3 0)
@@ -1507,7 +1531,7 @@
 			)
 			(justify left)
 		)
-		(uuid "6da497f7-92e4-40c6-aaf1-54f9108db11a")
+		(uuid "de8ce089-5220-4fcc-be79-8f891605afaf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 152.7053 114.3 0)
 			(hide yes)
@@ -1531,7 +1555,7 @@
 			)
 			(justify right)
 		)
-		(uuid "7f20d6a2-564a-4c16-adab-8909a88b31cb")
+		(uuid "f89ec809-fc64-4247-bf38-77ea449f20c0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 80.7971 62.23 0)
 			(hide yes)
@@ -1542,30 +1566,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "I2C_SDA"
-		(shape bidirectional)
-		(at 142.24 111.76 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cb144870-d49e-4948-bb21-0dc811adecd0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 153.8771 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -1581,7 +1581,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0152f9d3-17d1-47b1-869f-abca712c8ef2")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR01001"
 			(at 125.73 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1642,7 +1642,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR0111")
+					(reference "#PWR01001")
 					(unit 1)
 				)
 			)
@@ -1650,7 +1650,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:+3.3V")
-		(at 132.08 144.78 0)
+		(at 132.08 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -1658,9 +1658,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0ed8b792-761a-4b63-8226-9b4c69e936ba")
-		(property "Reference" "#PWR?"
-			(at 132.08 148.59 0)
+		(uuid "02ea5baa-287e-475b-aa7f-ebf5c500710d")
+		(property "Reference" "#PWR01004"
+			(at 132.08 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1671,7 +1671,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 132.08 141.224 0)
+			(at 132.08 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1681,7 +1681,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 144.78 0)
+			(at 132.08 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1692,7 +1692,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 144.78 0)
+			(at 132.08 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1703,7 +1703,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 132.08 144.78 0)
+			(at 132.08 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1714,26 +1714,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "19597db1-994f-45f9-964b-09a7774edc1b")
+			(uuid "70109726-0a3d-4015-9109-61ec819b9730")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
+					(reference "#PWR01004")
 					(unit 1)
 				)
 			)
 			(project "Audio_Visualiser_DSP"
 				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0508")
+					(reference "#PWR0504")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "project_lib:+3.3V")
-		(at 132.08 106.68 0)
+		(lib_id "project_lib:MCP9804_DFN")
+		(at 132.08 119.38 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -1741,9 +1742,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "1f10d74f-8cfe-47da-8f1e-2b92e6a1f7e0")
-		(property "Reference" "#PWR?"
-			(at 132.08 110.49 0)
+		(uuid "1149df33-57a3-4acc-9d38-8dbfd97de4fe")
+		(property "Reference" "U1002"
+			(at 138.43 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP9804"
+			(at 121.92 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "project_lib:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
+			(at 160.02 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1753,18 +1774,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 132.08 103.124 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 106.68 0)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/22203b.pdf"
+			(at 138.43 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1774,8 +1785,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 132.08 106.68 0)
+		(property "Description" ""
+			(at 132.08 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1785,8 +1796,29 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 132.08 106.68 0)
+		(property "Digi-Key PN" "MCP9804T-E/MCCT-ND"
+			(at 132.08 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Configuration" "Telemetry"
+			(at 121.92 105.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 132.08 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1797,12 +1829,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "c31f4abf-73e8-4a4f-986f-772ae58ae4e2")
+			(uuid "0de0431d-8dc3-4922-b6f3-99708cd752d3")
+		)
+		(pin "2"
+			(uuid "70c97c61-819f-425e-ae18-0295043badbe")
+		)
+		(pin "3"
+			(uuid "cbc88238-05f7-49f2-9d76-1bbc45b97698")
+		)
+		(pin "4"
+			(uuid "4fa4b3b8-b5ba-4b03-a762-3f4f12261fe6")
+		)
+		(pin "5"
+			(uuid "b993a81f-2bd6-4594-9484-f3c380a75adc")
+		)
+		(pin "6"
+			(uuid "7f6511ad-20c1-4d75-8811-0cd200d84fc4")
+		)
+		(pin "7"
+			(uuid "0abf009d-bdfa-4aed-9596-75b7cd7af40d")
+		)
+		(pin "8"
+			(uuid "c5ffbe2a-33be-47a5-a83c-d0100ff6d7b9")
+		)
+		(pin "9"
+			(uuid "de4916b3-3c21-4d38-925f-536258164343")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
+					(reference "U1002")
 					(unit 1)
 					(variant
 						(name "Development")
@@ -1812,7 +1868,7 @@
 			)
 			(project "Audio_Visualiser_DSP"
 				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0506")
+					(reference "U502")
 					(unit 1)
 					(variant
 						(name "Development")
@@ -1832,8 +1888,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "46fde3fa-82e8-4314-ac0f-2b8952bb01fa")
-		(property "Reference" "U?"
+		(uuid "2f40ba94-8ba6-4c22-8cda-4d861bad9339")
+		(property "Reference" "U1001"
 			(at 125.73 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1957,7 +2013,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "U?")
+					(reference "U1001")
 					(unit 1)
 					(variant
 						(name "Development")
@@ -1978,6 +2034,172 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 132.08 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e568fa2-6838-4acd-bb24-4f2e4f1670a0")
+		(property "Reference" "#PWR01002"
+			(at 132.08 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 132.08 37.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 132.08 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c71fd40-d4ed-4da1-8c37-5c2e46e9ac0b")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01002")
+					(unit 1)
+				)
+			)
+			(project "Audio_Visualiser_DSP"
+				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
+					(reference "#PWR0502")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 132.08 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "446ddec6-f43e-4174-a130-ab53b48cddd1")
+		(property "Reference" "#PWR01008"
+			(at 132.08 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 132.08 141.224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 132.08 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19597db1-994f-45f9-964b-09a7774edc1b")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01008")
+					(unit 1)
+				)
+			)
+			(project "Audio_Visualiser_DSP"
+				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
+					(reference "#PWR0508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:I2C_Address")
 		(at 154.686 76.962 0)
 		(unit 1)
@@ -1987,8 +2209,8 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5ede759b-472d-44eb-a877-67480dce310d")
-		(property "Reference" "DOC?"
+		(uuid "4ba9a17f-6e05-4473-a1d4-5f554d05646d")
+		(property "Reference" "DOC1001"
 			(at 154.686 70.612 0)
 			(hide yes)
 			(show_name no)
@@ -2057,7 +2279,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "DOC?")
+					(reference "DOC1001")
 					(unit 1)
 				)
 			)
@@ -2071,7 +2293,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:GND")
-		(at 132.08 66.04 0)
+		(at 132.08 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2079,9 +2301,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "66b1d4a3-9f63-412e-af72-c4cf3db0a84f")
-		(property "Reference" "#PWR?"
-			(at 132.08 72.39 0)
+		(uuid "4e55913f-ebc4-42e6-af91-da8129d1155d")
+		(property "Reference" "#PWR01009"
+			(at 132.08 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2092,7 +2314,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.08 69.85 0)
+			(at 132.08 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2102,7 +2324,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 66.04 0)
+			(at 132.08 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2113,7 +2335,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 66.04 0)
+			(at 132.08 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2124,7 +2346,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 132.08 66.04 0)
+			(at 132.08 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2135,26 +2357,26 @@
 			)
 		)
 		(pin "1"
-			(uuid "cd5dad3b-8e7f-4f49-9cc1-d8ad2ca550b3")
+			(uuid "8a6c5dab-7afc-4743-8392-a151d3313f62")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
+					(reference "#PWR01009")
 					(unit 1)
 				)
 			)
 			(project "Audio_Visualiser_DSP"
 				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0503")
+					(reference "#PWR0509")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "project_lib:+3.3V")
-		(at 132.08 40.64 0)
+		(lib_id "project_lib:GND")
+		(at 132.08 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2162,9 +2384,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "684fdcba-b334-49b2-991f-2028402cd031")
-		(property "Reference" "#PWR?"
-			(at 132.08 44.45 0)
+		(uuid "4e59c27b-64d8-4b53-a9c7-e41666bc82de")
+		(property "Reference" "#PWR01005"
+			(at 132.08 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2174,8 +2396,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 132.08 37.084 0)
+		(property "Value" "GND"
+			(at 132.08 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2185,7 +2407,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 40.64 0)
+			(at 132.08 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2196,7 +2418,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 40.64 0)
+			(at 132.08 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2206,8 +2428,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 132.08 40.64 0)
+		(property "Description" ""
+			(at 132.08 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2218,19 +2440,110 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c71fd40-d4ed-4da1-8c37-5c2e46e9ac0b")
+			(uuid "45bb08ff-07af-4056-9409-755a864c7352")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
+					(reference "#PWR01005")
 					(unit 1)
 				)
 			)
 			(project "Audio_Visualiser_DSP"
 				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0502")
+					(reference "#PWR0505")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:+3.3V")
+		(at 132.08 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "57bc0816-c2f0-4bbd-af8e-f32e8650a96e")
+		(property "Reference" "#PWR01006"
+			(at 132.08 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 132.08 103.124 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c31f4abf-73e8-4a4f-986f-772ae58ae4e2")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01006")
+					(unit 1)
+					(variant
+						(name "Development")
+						(dnp no)
+					)
+				)
+			)
+			(project "Audio_Visualiser_DSP"
+				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
+					(reference "#PWR0506")
+					(unit 1)
+					(variant
+						(name "Development")
+						(dnp no)
+					)
 				)
 			)
 		)
@@ -2245,8 +2558,8 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6dc25569-1f39-47ff-b68d-97c5e14862bd")
-		(property "Reference" "DOC?"
+		(uuid "8426ca8c-716e-4256-929c-01c0dfc2db4d")
+		(property "Reference" "DOC1002"
 			(at 154.686 138.684 0)
 			(hide yes)
 			(show_name no)
@@ -2315,7 +2628,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "DOC?")
+					(reference "DOC1002")
 					(unit 1)
 				)
 			)
@@ -2323,808 +2636,6 @@
 				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
 					(reference "DOC502")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:GND")
-		(at 132.08 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "88223848-f9ef-469f-b24c-295bd27e4502")
-		(property "Reference" "#PWR?"
-			(at 132.08 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45bb08ff-07af-4056-9409-755a864c7352")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-			(project "Audio_Visualiser_DSP"
-				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0505")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:C_Custom")
-		(at 132.08 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "aa13b50d-f5ca-4d8b-9469-35b783afc45d")
-		(property "Reference" "C?"
-			(at 132.715 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 132.715 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "project_lib:C_0402"
-			(at 133.0452 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.715 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "display_footprint" "0402"
-			(at 128.27 78.486 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 128.27 81.026 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 128.27 83.566 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Configuration" "Telemetry"
-			(at 128.27 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 132.08 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 132.08 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "85f2fc97-90ac-4e78-8299-dc4dad234529")
-		)
-		(pin "2"
-			(uuid "cdbe3197-71cd-44ac-831d-2fba9f43272f")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "C?")
-					(unit 1)
-					(variant
-						(name "Development")
-						(dnp no)
-					)
-				)
-			)
-			(project "Audio_Visualiser_DSP"
-				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "C502")
-					(unit 1)
-					(variant
-						(name "Development")
-						(dnp no)
-					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:C_Custom")
-		(at 132.08 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "af276476-0a64-4965-952c-a52ec676e3d2")
-		(property "Reference" "C?"
-			(at 132.715 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 132.715 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "project_lib:C_0402"
-			(at 133.0452 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.715 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "display_footprint" "0402"
-			(at 128.27 147.066 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 128.27 149.606 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 128.27 152.146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Configuration" "Telemetry"
-			(at 128.27 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 132.08 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 132.08 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8fcc7878-3249-4f48-855a-4367a254a495")
-		)
-		(pin "2"
-			(uuid "30392702-2600-4e06-a0ed-6f492d26bf36")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "C?")
-					(unit 1)
-					(variant
-						(name "Development")
-						(dnp no)
-					)
-				)
-			)
-			(project "Audio_Visualiser_DSP"
-				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "C503")
-					(unit 1)
-					(variant
-						(name "Development")
-						(dnp no)
-					)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:GND")
-		(at 132.08 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ceb86453-36ff-49ac-8688-805bd96104a1")
-		(property "Reference" "#PWR?"
-			(at 132.08 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8a6c5dab-7afc-4743-8392-a151d3313f62")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-			(project "Audio_Visualiser_DSP"
-				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0509")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:+3.3V")
-		(at 132.08 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dce7e738-8634-49d7-a662-f6cc2318edb1")
-		(property "Reference" "#PWR?"
-			(at 132.08 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 132.08 72.644 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 132.08 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70109726-0a3d-4015-9109-61ec819b9730")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-			(project "Audio_Visualiser_DSP"
-				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0504")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:GND")
-		(at 132.08 133.35 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e2901042-e8cf-4015-9c48-439eea1a8e86")
-		(property "Reference" "#PWR?"
-			(at 132.08 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66182d25-ed3d-4571-9f4f-0d25007891e9")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-			(project "Audio_Visualiser_DSP"
-				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "#PWR0507")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:MCP9804_DFN")
-		(at 132.08 119.38 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim yes)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "fbc1a8a9-8b92-490a-8433-f6b0fc7627d5")
-		(property "Reference" "U?"
-			(at 138.43 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP9804"
-			(at 121.92 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "project_lib:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm"
-			(at 160.02 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/22203b.pdf"
-			(at 138.43 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi-Key PN" "MCP9804T-E/MCCT-ND"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Configuration" "Telemetry"
-			(at 121.92 105.918 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0de0431d-8dc3-4922-b6f3-99708cd752d3")
-		)
-		(pin "2"
-			(uuid "70c97c61-819f-425e-ae18-0295043badbe")
-		)
-		(pin "3"
-			(uuid "cbc88238-05f7-49f2-9d76-1bbc45b97698")
-		)
-		(pin "4"
-			(uuid "4fa4b3b8-b5ba-4b03-a762-3f4f12261fe6")
-		)
-		(pin "5"
-			(uuid "b993a81f-2bd6-4594-9484-f3c380a75adc")
-		)
-		(pin "6"
-			(uuid "7f6511ad-20c1-4d75-8811-0cd200d84fc4")
-		)
-		(pin "7"
-			(uuid "0abf009d-bdfa-4aed-9596-75b7cd7af40d")
-		)
-		(pin "8"
-			(uuid "c5ffbe2a-33be-47a5-a83c-d0100ff6d7b9")
-		)
-		(pin "9"
-			(uuid "de4916b3-3c21-4d38-925f-536258164343")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "U?")
-					(unit 1)
-					(variant
-						(name "Development")
-						(dnp no)
-					)
-				)
-			)
-			(project "Audio_Visualiser_DSP"
-				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
-					(reference "U502")
-					(unit 1)
-					(variant
-						(name "Development")
-						(dnp no)
-					)
 				)
 			)
 		)
@@ -3139,8 +2650,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "fc3fd6d9-ad55-4e70-9682-6d9731a6d9aa")
-		(property "Reference" "C?"
+		(uuid "91b9f6a2-86e6-4c78-abd5-68a1f754c450")
+		(property "Reference" "C1001"
 			(at 109.855 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3270,7 +2781,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
-					(reference "C?")
+					(reference "C1001")
 					(unit 1)
 					(variant
 						(name "Development")
@@ -3286,6 +2797,495 @@
 						(name "Development")
 						(dnp no)
 					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 132.08 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "a2414029-8969-438b-8826-b817cd4d890f")
+		(property "Reference" "C1002"
+			(at 132.715 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 132.715 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "project_lib:C_0402"
+			(at 133.0452 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.715 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 128.27 78.486 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 128.27 81.026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 128.27 83.566 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Configuration" "Telemetry"
+			(at 128.27 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
+			(at 132.08 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 132.08 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85f2fc97-90ac-4e78-8299-dc4dad234529")
+		)
+		(pin "2"
+			(uuid "cdbe3197-71cd-44ac-831d-2fba9f43272f")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "C1002")
+					(unit 1)
+					(variant
+						(name "Development")
+						(dnp no)
+					)
+				)
+			)
+			(project "Audio_Visualiser_DSP"
+				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
+					(reference "C502")
+					(unit 1)
+					(variant
+						(name "Development")
+						(dnp no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 132.08 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "c7936fee-eafa-449e-a6b8-efcc294d3f21")
+		(property "Reference" "C1003"
+			(at 132.715 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 132.715 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "project_lib:C_0402"
+			(at 133.0452 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.715 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0402"
+			(at 128.27 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 128.27 149.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 128.27 152.146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Configuration" "Telemetry"
+			(at 128.27 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
+			(at 132.08 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 132.08 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8fcc7878-3249-4f48-855a-4367a254a495")
+		)
+		(pin "2"
+			(uuid "30392702-2600-4e06-a0ed-6f492d26bf36")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "C1003")
+					(unit 1)
+					(variant
+						(name "Development")
+						(dnp no)
+					)
+				)
+			)
+			(project "Audio_Visualiser_DSP"
+				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
+					(reference "C503")
+					(unit 1)
+					(variant
+						(name "Development")
+						(dnp no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:GND")
+		(at 132.08 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d87169f8-37da-4d5a-9e65-84b8a7122e00")
+		(property "Reference" "#PWR01003"
+			(at 132.08 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd5dad3b-8e7f-4f49-9cc1-d8ad2ca550b3")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01003")
+					(unit 1)
+				)
+			)
+			(project "Audio_Visualiser_DSP"
+				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
+					(reference "#PWR0503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:GND")
+		(at 132.08 133.35 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc2252c8-de37-4cde-b7ef-f92d96e0b2b2")
+		(property "Reference" "#PWR01007"
+			(at 132.08 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66182d25-ed3d-4571-9f4f-0d25007891e9")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/2f3c153b-2991-4a63-bb14-a5c9eb72c3dd"
+					(reference "#PWR01007")
+					(unit 1)
+				)
+			)
+			(project "Audio_Visualiser_DSP"
+				(path "/97a4dfb8-0e16-46f1-9709-8d2007dd0cd3/591fe591-cb36-4c0a-afd1-91c877291a0e"
+					(reference "#PWR0507")
+					(unit 1)
 				)
 			)
 		)
