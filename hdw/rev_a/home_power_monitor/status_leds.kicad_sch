@@ -1666,7 +1666,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "project_lib:SOT-363_SC-70-6"
 			(at 101.6 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2291,7 +2291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "project_lib:SOT-363_SC-70-6"
 			(at 152.4 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3325,7 +3325,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "project_lib:SOT-363_SC-70-6"
 			(at 152.4 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5722,7 +5722,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "project_lib:SOT-363_SC-70-6"
 			(at 101.6 124.46 0)
 			(hide yes)
 			(show_name no)

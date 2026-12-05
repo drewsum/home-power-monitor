@@ -476,7 +476,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_RJ:RJ45_Abracon_ARJP11A-MA_Horizontal"
+			(property "Footprint" "project_lib:RJ45_Abracon_ARJP11A-MA_Horizontal"
 				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2949,7 +2949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_RJ:RJ45_Abracon_ARJP11A-MA_Horizontal"
+		(property "Footprint" "project_lib:RJ45_Abracon_ARJP11A-MA_Horizontal"
 			(at 161.29 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3541,7 +3541,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 127 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4020,7 +4020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 116.84 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4145,7 +4145,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4270,7 +4270,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 121.92 72.39 0)
 			(hide yes)
 			(show_name no)

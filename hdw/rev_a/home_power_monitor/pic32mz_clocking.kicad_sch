@@ -182,7 +182,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(property "Footprint" "project_lib:SOT-363_SC-70-6"
 				(at 1.27 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -405,7 +405,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+			(property "Footprint" "project_lib:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
 				(at 17.78 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -792,7 +792,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Custom Footprints Library:ECS-327KE"
+			(property "Footprint" "project_lib:ECS-327KE"
 				(at 17.78 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2387,7 +2387,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "project_lib:SOT-363_SC-70-6"
 			(at 67.31 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3241,7 +3241,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Custom Footprints Library:Test_Point"
+		(property "Footprint" "project_lib:Test_Point"
 			(at 87.63 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3828,7 +3828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+		(property "Footprint" "project_lib:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
 			(at 173.355 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4336,7 +4336,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Custom Footprints Library:ECS-327KE"
+		(property "Footprint" "project_lib:ECS-327KE"
 			(at 173.355 129.54 0)
 			(hide yes)
 			(show_name no)

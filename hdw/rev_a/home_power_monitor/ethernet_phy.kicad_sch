@@ -429,7 +429,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+			(property "Footprint" "project_lib:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
 				(at 17.78 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1440,7 +1440,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+			(property "Footprint" "project_lib:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 				(at 2.54 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3642,7 +3642,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 170.18 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3842,7 +3842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+		(property "Footprint" "project_lib:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
 			(at 146.05 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4079,7 +4079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+		(property "Footprint" "project_lib:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
 			(at 96.52 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5234,7 +5234,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 106.68 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5509,7 +5509,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Custom Footprints Library:Test_Point"
+		(property "Footprint" "project_lib:Test_Point"
 			(at 195.58 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -8117,7 +8117,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+		(property "Footprint" "project_lib:SOT-323_SC-70"
 			(at 68.58 113.665 0)
 			(hide yes)
 			(show_name no)
@@ -8214,7 +8214,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 93.98 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -9105,7 +9105,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistors_SMD:R_0402"
+		(property "Footprint" "project_lib:R_0402"
 			(at 120.65 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10252,7 +10252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitors_SMD:C_0402"
+		(property "Footprint" "project_lib:C_0402"
 			(at 244.8052 48.26 0)
 			(hide yes)
 			(show_name no)

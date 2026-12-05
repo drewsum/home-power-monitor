@@ -2364,7 +2364,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SON:WSON-6_1.5x1.5mm_P0.5mm"
+			(property "Footprint" "project_lib:WSON-6_1.5x1.5mm_P0.5mm"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8059,7 +8059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-6_1.5x1.5mm_P0.5mm"
+		(property "Footprint" "project_lib:WSON-6_1.5x1.5mm_P0.5mm"
 			(at 88.9 186.69 0)
 			(hide yes)
 			(show_name no)

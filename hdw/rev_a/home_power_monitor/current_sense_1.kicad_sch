@@ -285,7 +285,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "project_lib:AudioJack2_Ground"
+		(symbol "project_lib:AudioJack3_CT"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -301,7 +301,7 @@
 					)
 				)
 			)
-			(property "Value" "AudioJack2_Ground"
+			(property "Value" "AudioJack3_CT"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -311,7 +311,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "project_lib:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -333,7 +333,7 @@
 					)
 				)
 			)
-			(property "Description" "Audio Jack, 2 Poles (Mono / TS), Grounded Sleeve"
+			(property "Description" "3.5mm TRS jack for SCT-013 current transformer: tip = CT+, sleeve = CT- (bottom pin), ring unused. Pin numbers match SJ-3523 pads T/R/S."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -344,7 +344,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "audio jack receptacle mono phone headphone TS connector"
+			(property "ki_keywords" "audio jack TRS current transformer CT SCT-013"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -366,7 +366,7 @@
 					)
 				)
 			)
-			(symbol "AudioJack2_Ground_0_1"
+			(symbol "AudioJack3_CT_0_1"
 				(rectangle
 					(start -2.54 -2.54)
 					(end -3.81 0)
@@ -381,6 +381,18 @@
 				(polyline
 					(pts
 						(xy 0 0) (xy 0.635 -0.635) (xy 1.27 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.27) (xy -2.54 -1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -414,9 +426,9 @@
 					)
 				)
 			)
-			(symbol "AudioJack2_Ground_1_1"
+			(symbol "AudioJack3_CT_1_1"
 				(pin passive line
-					(at 0 -5.08 90)
+					(at 5.08 2.54 180)
 					(length 2.54)
 					(name ""
 						(effects
@@ -425,7 +437,7 @@
 							)
 						)
 					)
-					(number "G"
+					(number "R"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -434,7 +446,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
+					(at 0 -5.08 90)
 					(length 2.54)
 					(name ""
 						(effects
@@ -4086,7 +4098,7 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:AudioJack2_Ground")
+		(lib_id "project_lib:AudioJack3_CT")
 		(at 58.42 87.63 0)
 		(unit 1)
 		(body_style 1)
@@ -4116,7 +4128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
+		(property "Footprint" "project_lib:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
 			(at 58.42 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4155,7 +4167,7 @@
 		(pin "S"
 			(uuid "d913bbf7-2484-4e8c-ab19-ec1f49cb4f03")
 		)
-		(pin "G"
+		(pin "R"
 			(uuid "ba2aeaed-b920-418a-887b-aa2e2f3055ed")
 		)
 		(instances

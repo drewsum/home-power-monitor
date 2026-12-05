@@ -544,7 +544,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm"
+			(property "Footprint" "project_lib:SOIC-8_3.9x4.9mm_Pitch1.27mm"
 				(at -2.54 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2752,9 +2752,9 @@
 		(at 95.504 102.616 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f07e7e3-d1c2-4427-ba80-06df8c462741")
@@ -3451,7 +3451,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm"
+		(property "Footprint" "project_lib:SOIC-8_3.9x4.9mm_Pitch1.27mm"
 			(at 87.63 69.85 0)
 			(hide yes)
 			(show_name no)

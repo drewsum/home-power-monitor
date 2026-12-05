@@ -1294,7 +1294,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:Texas_S-PDSO-N10_EP1.2x2mm_ThermalVias"
+			(property "Footprint" "project_lib:Texas_S-PDSO-N10_EP1.2x2mm_ThermalVias"
 				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4223,7 +4223,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Texas_S-PDSO-N10_EP1.2x2mm_ThermalVias"
+		(property "Footprint" "project_lib:Texas_S-PDSO-N10_EP1.2x2mm_ThermalVias"
 			(at 114.3 68.58 0)
 			(hide yes)
 			(show_name no)
