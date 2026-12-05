@@ -5813,7 +5813,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "1276-3138-1-ND"
 			(at 139.065 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6137,6 +6137,15 @@
 				)
 			)
 		)
+		(property "Digi-Key PN" "SMAJ58ALFCT-ND"
+			(at 29.21 97.7899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "78075de1-c662-4daf-8928-806b0aabe297")
 		)
@@ -6372,6 +6381,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Digi-Key PN" "1727-6174-1-ND"
+			(at 214.63 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -6697,7 +6715,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-4.70KLRCT-ND"
 			(at 248.92 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6906,7 +6924,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "YAG3108CT-ND"
 			(at 19.05 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7037,7 +7055,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-4.70LRCT-ND"
 			(at 159.7199 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7327,7 +7345,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "1276-3138-1-ND"
 			(at 93.345 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -7525,7 +7543,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "YAG3070CT-ND"
 			(at 49.53 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -8206,7 +8224,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "YAG3076CT-ND"
 			(at 62.23 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8342,7 +8360,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "1276-3138-1-ND"
 			(at 156.845 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8467,7 +8485,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "1276-3138-1-ND"
 			(at 108.585 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -8588,7 +8606,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "P.13AKCT-ND"
 			(at 186.69 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9263,7 +9281,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-60.4KLRCT-ND"
 			(at 36.83 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9667,7 +9685,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "399-C0603C683K5RACTUCT-ND"
 			(at 80.645 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9791,7 +9809,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "1276-1184-1-ND"
 			(at 241.935 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9923,7 +9941,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-49.9KLRCT-ND"
 			(at 143.51 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -10044,6 +10062,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Digi-Key PN" "1727-6174-1-ND"
+			(at 203.2 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "1"
@@ -10580,7 +10607,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "1276-3138-1-ND"
 			(at 123.825 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10705,7 +10732,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "1276-3138-1-ND"
 			(at 172.085 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -10994,6 +11021,15 @@
 				)
 			)
 		)
+		(property "Digi-Key PN" "742-SQ2325CES-T1_GE3CT-ND"
+			(at 185.42 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a112e216-b7e9-430c-8e5c-c8096b63c307")
 		)
@@ -11107,7 +11143,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-49.9KLRCT-ND"
 			(at 36.83 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11422,6 +11458,15 @@
 				)
 			)
 		)
+		(property "Digi-Key PN" "296-TPS23734RMCT-ND"
+			(at 110.49 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "c55d4afb-b3d5-4016-be5d-92c2c32b5efa")
 		)
@@ -11671,7 +11716,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" "PN"
+		(property "Digi-Key PN" "490-GRM1555C1H222JA01DCT-ND"
 			(at 37.465 149.86 0)
 			(hide yes)
 			(show_name no)

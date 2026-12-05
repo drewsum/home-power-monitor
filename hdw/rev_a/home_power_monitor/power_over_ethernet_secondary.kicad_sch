@@ -4571,7 +4571,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "490-5922-1-ND"
 			(at 165.1 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4883,6 +4883,15 @@
 				)
 			)
 		)
+		(property "Digi-Key PN" "TCMT1107CT-ND"
+			(at 93.98 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "72f1898e-42ab-4e52-b5b0-5b895a80b810")
 		)
@@ -4999,7 +5008,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-7.50KLRCT-ND"
 			(at 116.84 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5331,7 +5340,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "490-16314-1-ND"
 			(at 267.335 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -6024,7 +6033,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "1276-1184-1-ND"
 			(at 127.635 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -6159,7 +6168,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "1276-1184-1-ND"
 			(at 236.855 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6655,7 +6664,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-7.50KLRCT-ND"
 			(at 231.14 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -7114,7 +7123,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-2.00KLRCT-ND"
 			(at 63.5 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7249,7 +7258,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "490-16314-1-ND"
 			(at 216.535 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7619,6 +7628,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Digi-Key PN" "BAT54SLT1GOSCT-ND"
+			(at 139.065 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "3"
@@ -8037,7 +8055,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-2.00KLRCT-ND"
 			(at 96.52 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -8498,7 +8516,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "YAG3106CT-ND"
 			(at 184.15 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8680,6 +8698,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Digi-Key PN" "296-17864-1-ND"
+			(at 133.35 152.3999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "6"
@@ -8926,6 +8953,15 @@
 				)
 			)
 		)
+		(property "Digi-Key PN" "296-43636-1-ND"
+			(at 58.42 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "72b09228-86ee-4ecc-8381-aabf4c4c28b0")
 		)
@@ -9048,7 +9084,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "490-16314-1-ND"
 			(at 241.935 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9483,7 +9519,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-511LRCT-ND"
 			(at 76.2 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10108,7 +10144,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "490-16314-1-ND"
 			(at 203.835 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10213,6 +10249,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Digi-Key PN" "296-43636-1-ND"
+			(at 172.72 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "2"
@@ -10337,7 +10382,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "1276-1184-1-ND"
 			(at 122.555 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -10549,7 +10594,7 @@
 				(justify right)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "490-16314-1-ND"
 			(at 229.235 33.02 0)
 			(hide yes)
 			(show_name no)

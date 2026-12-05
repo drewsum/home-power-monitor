@@ -2982,6 +2982,15 @@
 				)
 			)
 		)
+		(property "Digi-Key PN" "ARJP11A-MASA-B-A-EMU2-ND"
+			(at 156.845 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7f5cfa3b-4725-46d5-a81e-658e532bfabc")
 		)

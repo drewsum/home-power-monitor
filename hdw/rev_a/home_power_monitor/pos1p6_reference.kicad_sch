@@ -2183,7 +2183,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 73.66 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -3870,7 +3870,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 73.66 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4219,7 +4219,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 173.99 100.33 0)
 			(hide yes)
 			(show_name no)

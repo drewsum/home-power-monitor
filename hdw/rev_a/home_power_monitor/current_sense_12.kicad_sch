@@ -2157,6 +2157,15 @@
 				)
 			)
 		)
+		(property "Digi-Key PN" "CP-3523SJCT-ND"
+			(at 58.42 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "T"
 			(uuid "80a3d5cf-ce38-4cb3-8bf2-314e5b300434")
 		)
@@ -2930,7 +2939,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 190.5 93.98 0)
 			(hide yes)
 			(show_name no)

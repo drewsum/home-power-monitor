@@ -1442,7 +1442,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 96.52 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2547,7 +2547,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 76.2 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2646,6 +2646,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Digi-Key PN" "256-W25Q128JVPIQ-TUBE-ND"
+			(at 143.51 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(pin "6"
@@ -2784,7 +2793,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 86.36 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2998,7 +3007,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 81.28 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3412,7 +3421,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3549,7 +3558,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" ""
+		(property "Digi-Key PN" "311-10.0KLRCT-ND"
 			(at 71.12 83.82 0)
 			(hide yes)
 			(show_name no)
