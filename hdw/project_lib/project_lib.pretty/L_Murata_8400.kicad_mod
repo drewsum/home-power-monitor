@@ -1,20 +1,124 @@
 (footprint "L_Murata_8400"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Murata Power Solutions 8400 series SMD power inductor (e.g. 84225C), 4.5x3.3mm body. Pads 2.0x3.5mm, 1.2mm gap. https://www.murata.com (KMP_8400C)")
 	(tags "inductor Murata 8400")
-	(property "Reference" "REF**" (at 0 -2.9 0) (layer "F.SilkS") (uuid "c0a931f7-9830-46e2-9544-4131203bc7b0") (effects (font (size 1 1) (thickness 0.15))))
-	(property "Value" "L_Murata_8400" (at 0 2.9 0) (layer "F.Fab") (uuid "3804c52f-4f0f-4283-8333-80116b3a597b") (effects (font (size 1 1) (thickness 0.15))))
-	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ae812497-21f5-44b0-99e9-6802259ff808") (effects (font (size 1.27 1.27) (thickness 0.15))))
-	(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "9332b9a4-611a-4bdf-ac30-2b3b1c16c19d") (effects (font (size 1.27 1.27) (thickness 0.15))))
+	(property "Reference" "REF**"
+		(at 0 -2.9 0)
+		(layer "F.SilkS")
+		(uuid "c0a931f7-9830-46e2-9544-4131203bc7b0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Murata_8400"
+		(at 0 2.9 0)
+		(layer "F.Fab")
+		(uuid "3804c52f-4f0f-4283-8333-80116b3a597b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae812497-21f5-44b0-99e9-6802259ff808")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9332b9a4-611a-4bdf-ac30-2b3b1c16c19d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
 	(attr smd)
-	(fp_text user "${REFERENCE}" (at 0 0 0) (layer "F.Fab") (uuid "c65f719e-32e1-4a33-ac11-1c02eddccae4") (effects (font (size 0.8 0.8) (thickness 0.12))))
-	(pad "1" smd roundrect (at -1.6 0) (size 2 3.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.12) (uuid "4562714c-23fc-432b-bbce-b26a8e292f3a"))
-	(pad "2" smd roundrect (at 1.6 0) (size 2 3.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.12) (uuid "dcfad996-f478-483a-9c9a-561bcb38f65b"))
-	(fp_rect (start -2.25 -1.65) (end 2.25 1.65) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab") (uuid "ab71dff6-aefe-48bc-8d12-c7cd8e53228b"))
-	(fp_line (start -0.4 -1.9) (end 0.4 -1.9) (stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "4e425bcc-04d6-4612-a8a0-3f5e912c4ce6"))
-	(fp_line (start -0.4 1.9) (end 0.4 1.9) (stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "4b247ecc-c5aa-4fcc-905e-064b01c59073"))
-	(fp_rect (start -2.85 -2) (end 2.85 2) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "a19db359-2b0d-4b07-b49e-a593866f0c6f"))
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.4 -1.9)
+		(end 0.4 -1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e425bcc-04d6-4612-a8a0-3f5e912c4ce6")
+	)
+	(fp_line
+		(start -0.4 1.9)
+		(end 0.4 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b247ecc-c5aa-4fcc-905e-064b01c59073")
+	)
+	(fp_rect
+		(start -2.85 -2)
+		(end 2.85 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a19db359-2b0d-4b07-b49e-a593866f0c6f")
+	)
+	(fp_rect
+		(start -2.25 -1.65)
+		(end 2.25 1.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ab71dff6-aefe-48bc-8d12-c7cd8e53228b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c65f719e-32e1-4a33-ac11-1c02eddccae4")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.6 0)
+		(size 2 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(uuid "4562714c-23fc-432b-bbce-b26a8e292f3a")
+	)
+	(pad "2" smd roundrect
+		(at 1.6 0)
+		(size 2 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(uuid "dcfad996-f478-483a-9c9a-561bcb38f65b")
+	)
+	(embedded_fonts no)
 )
