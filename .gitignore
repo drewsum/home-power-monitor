@@ -7,3 +7,4 @@ __pycache__/
 
 # Render tool's temporary copies of the KiCad project
 *.spinrender-src.*
+_claude_tmp/ 
