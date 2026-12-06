@@ -7118,7 +7118,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24V"
+		(property "Value" "15V"
 			(at 68.0466 63.373 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7162,7 +7162,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "SMAJ24CALFCT-ND"
+		(property "Digi-Key PN" "SMAJ15CALFCT-ND"
 			(at 66.04 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10161,7 +10161,7 @@
 				(justify left)
 			)
 		)
-		(property "Digi-Key PN" "311-549LRCT-ND"
+		(property "Digi-Key PN" "RMCF0402FT3K32CT-ND"
 			(at 161.29 109.22 0)
 			(hide yes)
 			(show_name no)

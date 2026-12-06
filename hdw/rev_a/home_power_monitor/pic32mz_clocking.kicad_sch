@@ -3860,7 +3860,7 @@
 				)
 			)
 		)
-		(property "Digi-Key PN" "	535-9558-1-ND"
+		(property "Digi-Key PN" "535-9558-1-ND"
 			(at 156.21 68.58 0)
 			(hide yes)
 			(show_name no)

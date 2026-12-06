@@ -1265,17 +1265,6 @@
 		)
 		(uuid "a62fae04-889f-4d8f-9060-00edd7d5dcf6")
 	)
-	(text "Power budget rev A (2026-12-06). Typ = datasheet typical; Max = datasheet max or worst-case mode. mA values are totals\nfor the Qty shown. * = engineering design target (no explicit datasheet limit).\nAbsolute value is measured on AN4 (ADC4); REF35 ±0.05% initial, 12 ppm/°C, 3.8 ppm pp (0.1-10 Hz).\n0.4 mVpp = 1/2 LSB at 12 bit, 3.3 V. CT loop currents enter and leave the +1.6V_REF copper (R2403 -> R2404), so keep\nthat trace low impedance.\nU2101/U2102 supply current is counted in the +3.3V budget."
-		(exclude_from_sim no)
-		(at 139.7 29.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "b328e408-e542-4a33-92e0-e72d01fe6cdc")
-	)
 	(text "+1.6V_REF LOAD BUDGET"
 		(exclude_from_sim no)
 		(at 12.7 28.57 0)
