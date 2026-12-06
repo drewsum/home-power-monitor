@@ -2484,6 +2484,12 @@
 		(uuid "dcfc0d98-1ed5-422e-808c-138cb90a80c3")
 	)
 	(junction
+		(at 233.68 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e358e40c-f0f3-4326-bedb-875108f3f40d")
+	)
+	(junction
 		(at 71.12 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2500,6 +2506,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6df39c1-2e43-428c-ade7-cae5fc9c0ebf")
+	)
+	(wire
+		(pts
+			(xy 233.68 53.34) (xy 233.68 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "022f2ffa-9499-4b5a-85af-e1f03b82604c")
 	)
 	(wire
 		(pts
@@ -7587,7 +7603,7 @@
 	)
 	(symbol
 		(lib_id "project_lib:+3.3V")
-		(at 242.57 48.26 180)
+		(at 255.27 48.26 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -7597,7 +7613,7 @@
 		(dnp no)
 		(uuid "66c76692-94ba-409b-a8c6-75e440be973e")
 		(property "Reference" "#PWR0425"
-			(at 242.57 44.45 0)
+			(at 255.27 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +7624,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 242.57 51.816 0)
+			(at 255.27 51.816 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7618,7 +7634,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 48.26 0)
+			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7629,7 +7645,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 48.26 0)
+			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7640,7 +7656,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 242.57 48.26 0)
+			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10346,6 +10362,142 @@
 		)
 	)
 	(symbol
+		(lib_id "project_lib:C_Custom")
+		(at 233.68 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9bfb21f-0a00-45ab-aa70-0cf394ecdbb9")
+		(property "Reference" "C409"
+			(at 234.315 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 234.315 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "project_lib:C_0805"
+			(at 234.6452 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.315 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 233.68 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "display_footprint" "0805"
+			(at 229.87 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 229.87 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 229.87 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Digi-Key PN" "478-KGM21AR71A106KUCT-ND"
+			(at 244.475 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 233.68 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b5e4b42c-6529-4fb1-b511-25801946d3c5")
+		)
+		(pin "1"
+			(uuid "8b6f5ea0-7bc5-4552-968a-1555e9a99523")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/e6faa2f5-9357-4614-ad16-11f5a44df1a3"
+					(reference "C409")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "project_lib:BAT54J")
 		(at 199.39 124.46 270)
 		(mirror x)
@@ -11214,8 +11366,8 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:PWR_FLAG")
-		(at 242.57 48.26 0)
+		(lib_id "project_lib:GND")
+		(at 233.68 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -11223,9 +11375,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e5825e97-8a5a-46f2-bca2-4034624cfa6f")
-		(property "Reference" "#FLG0401"
-			(at 242.57 46.355 0)
+		(uuid "e2eeb962-3f8b-4849-8244-1d1d17af5ee7")
+		(property "Reference" "#PWR0426"
+			(at 233.68 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11235,8 +11387,8 @@
 				)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 242.57 44.45 0)
+		(property "Value" "GND"
+			(at 233.68 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11246,7 +11398,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 242.57 48.26 0)
+			(at 233.68 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11257,7 +11409,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 48.26 0)
+			(at 233.68 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11268,7 +11420,84 @@
 			)
 		)
 		(property "Description" ""
-			(at 242.57 48.26 0)
+			(at 233.68 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae57ba4d-612c-4f93-ac8f-81330451ceb5")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/e6faa2f5-9357-4614-ad16-11f5a44df1a3"
+					(reference "#PWR0426")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:PWR_FLAG")
+		(at 255.27 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim yes)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5825e97-8a5a-46f2-bca2-4034624cfa6f")
+		(property "Reference" "#FLG0401"
+			(at 255.27 46.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 255.27 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

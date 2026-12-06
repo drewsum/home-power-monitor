@@ -150,7 +150,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "project_lib:74LVC1G97_Power_NAND_INV"
+		(symbol "project_lib:74LVC1G97_Power_NOT"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -171,7 +171,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Custom_Library_74LVC1G97_Power_NAND_INV"
+			(property "Value" "74LVC1G97_Power_NOT"
 				(at 1.524 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -193,7 +193,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf"
 				(at 1.27 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -204,7 +204,18 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Single AND Gate, Low-Voltage CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Single Gate AND LVC CMOS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -226,74 +237,38 @@
 					)
 				)
 			)
-			(symbol "74LVC1G97_Power_NAND_INV_1_1"
+			(symbol "74LVC1G97_Power_NOT_1_1"
 				(polyline
 					(pts
-						(xy -2.921 1.905) (xy -2.286 1.905) (xy -2.286 0.635) (xy -1.016 0.635)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.921 -0.635) (xy -2.286 -0.635) (xy -2.286 -1.905) (xy -1.016 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 1.905) (xy -1.651 1.905) (xy -1.651 0.635)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 -0.635) (xy -1.651 -0.635) (xy -1.651 -1.905)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.54)
-					(mid 2.529 0)
-					(end 0 -2.54)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy -3.81 -2.54) (xy -3.81 2.54) (xy 0 2.54)
+						(xy -3.81 2.54) (xy -3.81 -2.54) (xy 2.54 0) (xy -3.81 2.54)
 					)
 					(stroke
 						(width 0.254)
-						(type solid)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 0.635) (xy -2.54 0.635) (xy -2.54 -0.635) (xy -1.27 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0.635) (xy -1.905 0.635) (xy -1.905 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
 					)
 					(fill
 						(type none)
@@ -335,20 +310,20 @@
 						)
 					)
 				)
-				(pin input inverted
-					(at -7.62 -1.27 0)
-					(length 3.81)
-					(name ""
+				(pin power_in line
+					(at 0 -2.54 270)
+					(length 0)
+					(name "GND"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 0 0)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 0 0)
 							)
 						)
 					)
@@ -390,7 +365,7 @@
 					)
 				)
 				(pin input line
-					(at -7.62 1.27 0)
+					(at -7.62 0 0)
 					(length 3.81)
 					(name ""
 						(effects
@@ -1086,12 +1061,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 72.39 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e0335fa-ff38-46de-b535-210bfe6806da")
-	)
 	(wire
 		(pts
 			(xy 161.29 77.47) (xy 161.29 74.93)
@@ -1114,16 +1083,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 78.74) (xy 72.39 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a985d60f-3428-4a68-b33f-9e755a971f1d")
-	)
-	(wire
-		(pts
 			(xy 224.79 77.47) (xy 224.79 74.93)
 		)
 		(stroke
@@ -1131,16 +1090,6 @@
 			(type default)
 		)
 		(uuid "abdad803-7d3e-4afe-a1f7-24ce55e437a9")
-	)
-	(wire
-		(pts
-			(xy 69.85 78.74) (xy 72.39 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be6e7b24-3b44-4762-9216-51c28f62962b")
 	)
 	(wire
 		(pts
@@ -1164,16 +1113,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 78.74) (xy 72.39 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea2676e1-855b-407b-8e19-7c1743b47c10")
-	)
-	(wire
-		(pts
 			(xy 153.67 77.47) (xy 161.29 77.47)
 		)
 		(stroke
@@ -1184,7 +1123,7 @@
 	)
 	(global_label "POS3P3_PGOOD"
 		(shape input)
-		(at 139.7 76.2 180)
+		(at 139.7 77.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1194,7 +1133,7 @@
 		)
 		(uuid "00891f5a-f1d4-4b9b-aa69-9abc3a5fd453")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 121.7772 76.2 0)
+			(at 121.7772 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1208,7 +1147,7 @@
 	)
 	(global_label "POS12_PGOOD"
 		(shape input)
-		(at 76.2 76.2 180)
+		(at 76.2 77.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1218,31 +1157,7 @@
 		)
 		(uuid "0920dadc-49e6-44dc-b395-4a0d5701df00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.5472 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PGOOD_LED_SHDN"
-		(shape input)
-		(at 69.85 78.74 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "182c911c-e651-4e80-9c45-d4b8470a7baf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.9504 78.74 0)
+			(at 59.5472 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1256,7 +1171,7 @@
 	)
 	(global_label "POS1P2_ETH_PGOOD"
 		(shape input)
-		(at 203.2 76.2 180)
+		(at 203.2 77.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1266,55 +1181,7 @@
 		)
 		(uuid "2b44c6c3-0e8b-45b0-be5c-f4f1fbdec4d8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.8625 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PGOOD_LED_SHDN"
-		(shape input)
-		(at 203.2 78.74 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3f7f5a5f-a241-4b61-9cdc-e63f8806332b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 183.3004 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PGOOD_LED_SHDN"
-		(shape input)
-		(at 139.7 78.74 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b853656c-d315-41a5-9862-8865fd9385eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 119.8004 78.74 0)
+			(at 180.8625 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1337,7 +1204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c200314-0c19-4701-b364-6d46658459c5")
-		(property "Reference" "#PWR01803"
+		(property "Reference" "#PWR01702"
 			(at 81.28 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1396,7 +1263,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01803")
+					(reference "#PWR01702")
 					(unit 1)
 				)
 			)
@@ -1437,7 +1304,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ee4cb81-2654-403a-8f3d-0de8a24f7c7a")
-		(property "Reference" "D1802"
+		(property "Reference" "D1702"
 			(at 164.2618 70.1294 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1511,7 +1378,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "D1802")
+					(reference "D1702")
 					(unit 1)
 				)
 			)
@@ -1528,7 +1395,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23019fb7-d0b0-47b8-b987-e5e1b98e660c")
-		(property "Reference" "#PWR01808"
+		(property "Reference" "#PWR01707"
 			(at 144.78 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1587,7 +1454,110 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01808")
+					(reference "#PWR01707")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:74LVC1G97_Power_NOT")
+		(at 83.82 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34648526-42a9-4ee9-951a-e67774a029d6")
+		(property "Reference" "U1701"
+			(at 85.344 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LVC1G97"
+			(at 85.344 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "project_lib:SOT-363_SC-70-6"
+			(at 85.09 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf"
+			(at 85.09 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi-Key PN" "296-15582-1-ND"
+			(at 83.82 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50c152ab-7410-4f22-9cb6-304f6d58542b")
+		)
+		(pin "2"
+			(uuid "a1a89132-066b-45ed-baf3-ecfb5e675150")
+		)
+		(pin "3"
+			(uuid "8ff9a18e-bdcf-4cd5-827d-1686b17e0147")
+		)
+		(pin "4"
+			(uuid "ad146e76-3e4a-4f43-ab07-a729092683d4")
+		)
+		(pin "5"
+			(uuid "3e69b6f3-871f-48ff-867c-a6d46f76d666")
+		)
+		(pin "6"
+			(uuid "d050f8a1-37e0-4b4c-b51d-8be8519feaa3")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "U1701")
 					(unit 1)
 				)
 			)
@@ -1604,7 +1574,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "426ebdf6-39d5-4778-868e-3cee83b73eff")
-		(property "Reference" "#PWR01815"
+		(property "Reference" "#PWR01714"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1663,7 +1633,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01815")
+					(reference "#PWR01714")
 					(unit 1)
 				)
 			)
@@ -1680,7 +1650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b58b184-5a8a-46de-aea0-bd1f84e93d36")
-		(property "Reference" "#PWR01804"
+		(property "Reference" "#PWR01703"
 			(at 83.82 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -1739,7 +1709,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01804")
+					(reference "#PWR01703")
 					(unit 1)
 				)
 			)
@@ -1781,7 +1751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fe79ed1-ab79-490a-828b-eafbd8594090")
-		(property "Reference" "R1802"
+		(property "Reference" "R1701"
 			(at 99.314 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1887,7 +1857,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "R1802")
+					(reference "R1701")
 					(unit 1)
 				)
 			)
@@ -1942,163 +1912,6 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:R_Custom")
-		(at 72.39 85.09 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "62e0fc05-2073-496d-b905-d0e8e87b82a7")
-		(property "Reference" "R1801"
-			(at 74.676 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 72.39 86.868 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "project_lib:R_0402"
-			(at 72.39 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "display_footprint" "0402"
-			(at 69.85 83.312 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 69.85 85.852 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Wattage" "1/16W"
-			(at 69.85 88.392 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Digi-Key PN" "311-10.0KLRCT-ND"
-			(at 64.77 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "052ab272-6654-40f2-9ae1-0516435c8df3")
-		)
-		(pin "2"
-			(uuid "1f14c5d5-2199-43d5-ac39-0f5759df8f2b")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "R1801")
-					(unit 1)
-				)
-			)
-			(project "Nixie_Clock_Core"
-				(path "/16fdce21-b570-4d81-a458-e8839d611806/2cd2cc24-63f3-4ff7-b2ec-a0dfd71a27e5"
-					(reference "R1501")
-					(unit 1)
-				)
-			)
-			(project "LED_Panel_Controller"
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005d6b2673"
-					(reference "R?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005d6c0d23"
-					(reference "R?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005d77a516"
-					(reference "R?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e939cff"
-					(reference "R?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f581b41"
-					(reference "R?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f582e4a"
-					(reference "R?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "project_lib:+3.3V")
 		(at 224.79 59.69 0)
 		(unit 1)
@@ -2109,7 +1922,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6afd64b9-c318-4729-920e-1cf4e8bdcccf")
-		(property "Reference" "#PWR01816"
+		(property "Reference" "#PWR01715"
 			(at 224.79 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2168,7 +1981,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01816")
+					(reference "#PWR01715")
 					(unit 1)
 				)
 			)
@@ -2186,7 +1999,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c2c65c8-4835-4f00-b6bc-24b0770498b0")
-		(property "Reference" "R1803"
+		(property "Reference" "R1702"
 			(at 162.814 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2292,7 +2105,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "R1803")
+					(reference "R1702")
 					(unit 1)
 				)
 			)
@@ -2309,7 +2122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6df4c154-e8da-4215-9829-2b11cb81d7eb")
-		(property "Reference" "#PWR01814"
+		(property "Reference" "#PWR01713"
 			(at 210.82 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2368,7 +2181,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01814")
+					(reference "#PWR01713")
 					(unit 1)
 				)
 			)
@@ -2385,7 +2198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f3827df-4066-4869-a466-bbf7605efb77")
-		(property "Reference" "D1803"
+		(property "Reference" "D1703"
 			(at 227.7618 70.1294 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,7 +2272,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "D1803")
+					(reference "D1703")
 					(unit 1)
 				)
 			)
@@ -2476,7 +2289,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "758bd563-9148-4ef5-88a7-8d8b5600ffff")
-		(property "Reference" "D1801"
+		(property "Reference" "D1701"
 			(at 100.7618 70.1294 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2550,7 +2363,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "D1801")
+					(reference "D1701")
 					(unit 1)
 				)
 			)
@@ -2597,109 +2410,6 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:74LVC1G97_Power_NAND_INV")
-		(at 147.32 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "76ead27c-f88c-48ba-a339-dac0f9e55fd2")
-		(property "Reference" "U1802"
-			(at 148.844 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "74LVC1G97"
-			(at 148.844 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "project_lib:SOT-363_SC-70-6"
-			(at 148.59 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf"
-			(at 148.59 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 147.32 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi-Key PN" "296-15582-1-ND"
-			(at 147.32 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5230c2cf-5fb6-4d1f-be38-898571268674")
-		)
-		(pin "2"
-			(uuid "bc7ab910-5724-4bae-857c-4d12edf4ce33")
-		)
-		(pin "3"
-			(uuid "e31e602d-272c-411a-bdf5-7653b165511b")
-		)
-		(pin "4"
-			(uuid "3f9cbe0a-483f-4e3c-9375-4de7b199d951")
-		)
-		(pin "5"
-			(uuid "b794fac1-b427-41e9-a6a6-a829b2dd0a2a")
-		)
-		(pin "6"
-			(uuid "6df882b5-e210-4cfd-a33a-9254fcfdd98f")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "U1802")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "project_lib:+3.3V")
 		(at 161.29 59.69 0)
 		(unit 1)
@@ -2710,7 +2420,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a197790-86ff-4679-a5e9-8685033ae4c1")
-		(property "Reference" "#PWR01811"
+		(property "Reference" "#PWR01710"
 			(at 161.29 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2769,7 +2479,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01811")
+					(reference "#PWR01710")
 					(unit 1)
 				)
 			)
@@ -2786,7 +2496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84c44259-c4fb-48c8-8dab-e0545aafbda4")
-		(property "Reference" "#PWR01807"
+		(property "Reference" "#PWR01706"
 			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2845,7 +2555,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01807")
+					(reference "#PWR01706")
 					(unit 1)
 				)
 			)
@@ -2863,7 +2573,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ad423b4-9ac8-4827-8baf-e8379e206eb6")
-		(property "Reference" "C1803"
+		(property "Reference" "C1703"
 			(at 207.645 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2970,7 +2680,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "C1803")
+					(reference "C1703")
 					(unit 1)
 				)
 			)
@@ -2987,7 +2697,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91d35310-e4bd-4b50-a46d-11690a3868e2")
-		(property "Reference" "#PWR01813"
+		(property "Reference" "#PWR01712"
 			(at 208.28 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3046,7 +2756,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01813")
+					(reference "#PWR01712")
 					(unit 1)
 				)
 			)
@@ -3064,7 +2774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93642e4e-b4a9-4bd1-ba6c-c6692ed5544c")
-		(property "Reference" "C1801"
+		(property "Reference" "C1701"
 			(at 80.645 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3171,7 +2881,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "C1801")
+					(reference "C1701")
 					(unit 1)
 				)
 			)
@@ -3228,7 +2938,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a161fcad-d716-4f1f-9c0f-ad2b43ce502d")
-		(property "Reference" "#PWR01806"
+		(property "Reference" "#PWR01705"
 			(at 97.79 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3287,7 +2997,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01806")
+					(reference "#PWR01705")
 					(unit 1)
 				)
 			)
@@ -3328,7 +3038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abf9126e-3bea-448d-884e-f35063d1e4f3")
-		(property "Reference" "#PWR01809"
+		(property "Reference" "#PWR01708"
 			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3387,7 +3097,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01809")
+					(reference "#PWR01708")
 					(unit 1)
 				)
 			)
@@ -3405,7 +3115,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ace64f1c-ce3a-4887-a5b7-6b72afc515dc")
-		(property "Reference" "R1804"
+		(property "Reference" "R1703"
 			(at 226.314 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3511,107 +3221,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "R1804")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:GND")
-		(at 72.39 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cad49716-b14e-487f-bd32-f11d2dce247e")
-		(property "Reference" "#PWR01801"
-			(at 72.39 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 72.39 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 72.39 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9958a0e2-fa19-4e75-8f39-ab5bc767304f")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01801")
-					(unit 1)
-				)
-			)
-			(project "Nixie_Clock_Core"
-				(path "/16fdce21-b570-4d81-a458-e8839d611806/2cd2cc24-63f3-4ff7-b2ec-a0dfd71a27e5"
-					(reference "#PWR01506")
-					(unit 1)
-				)
-			)
-			(project "LED_Panel_Controller"
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cb7a8bc"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cb7a8c3"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e93cc4e"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f582e4a"
-					(reference "#PWR?")
+					(reference "R1703")
 					(unit 1)
 				)
 			)
@@ -3628,7 +3238,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cea92192-1b89-4fd9-ac5a-f57b1b96b9ac")
-		(property "Reference" "#PWR01805"
+		(property "Reference" "#PWR01704"
 			(at 83.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3687,7 +3297,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01805")
+					(reference "#PWR01704")
 					(unit 1)
 				)
 			)
@@ -3718,7 +3328,107 @@
 		)
 	)
 	(symbol
-		(lib_id "project_lib:74LVC1G97_Power_NAND_INV")
+		(lib_id "project_lib:+3.3V")
+		(at 81.28 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc9674d1-1477-494b-80f2-dfac46d3b8ff")
+		(property "Reference" "#PWR01701"
+			(at 81.28 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 81.28 52.324 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f27df707-020a-4673-a0ac-62f33da9121e")
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
+					(reference "#PWR01701")
+					(unit 1)
+				)
+			)
+			(project "Nixie_Clock_Core"
+				(path "/16fdce21-b570-4d81-a458-e8839d611806/2cd2cc24-63f3-4ff7-b2ec-a0dfd71a27e5"
+					(reference "#PWR01507")
+					(unit 1)
+				)
+			)
+			(project "LED_Panel_Controller"
+				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cb7a8bc"
+					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cb7a8c3"
+					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e93cc4e"
+					(reference "#PWR?")
+					(unit 1)
+				)
+				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f582e4a"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "project_lib:74LVC1G97_Power_NOT")
 		(at 210.82 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -3727,8 +3437,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d7ef66cb-5e44-4dda-944c-7cb6cb9c7faf")
-		(property "Reference" "U1803"
+		(uuid "dd6152a3-6aa6-4478-a5aa-77b5e57bda52")
+		(property "Reference" "U1703"
 			(at 212.344 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3794,35 +3504,35 @@
 			)
 		)
 		(pin "1"
-			(uuid "7aa1d4ae-0dab-4b4e-a17f-8add985bde94")
+			(uuid "7e965076-0088-4e02-86a1-ab5c439ae482")
 		)
 		(pin "2"
-			(uuid "362f0158-ff16-4be9-b2e3-37e81cc8c1c0")
+			(uuid "9d195192-bb22-4bac-9521-aa91b5b8cfa2")
 		)
 		(pin "3"
-			(uuid "e26d0549-6c50-43d0-8525-39dfdf2b93c4")
+			(uuid "720233aa-1771-4ecc-8593-3d98fa230538")
 		)
 		(pin "4"
-			(uuid "c2e0cb37-058b-401f-98e3-6eb307bfe6ee")
+			(uuid "4e2839ca-4109-46a5-9951-8b2654bdfa82")
 		)
 		(pin "5"
-			(uuid "be258c2c-d204-4ffe-a877-0dd7367c6285")
+			(uuid "b188ebb3-141a-41f1-8e90-aa4cba42c383")
 		)
 		(pin "6"
-			(uuid "cf4acca8-3380-4036-a1d8-fd03e18a6181")
+			(uuid "98652ae4-129e-49fe-88d2-6b8049bd046d")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "U1803")
+					(reference "U1703")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "project_lib:74LVC1G97_Power_NAND_INV")
-		(at 83.82 77.47 0)
+		(lib_id "project_lib:74LVC1G97_Power_NOT")
+		(at 147.32 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3830,9 +3540,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "daa55339-c614-4e53-8198-68d46c643df5")
-		(property "Reference" "U1801"
-			(at 85.344 73.66 0)
+		(uuid "de422114-e272-4010-81e3-dccbed55f9ca")
+		(property "Reference" "U1702"
+			(at 148.844 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3843,7 +3553,7 @@
 			)
 		)
 		(property "Value" "74LVC1G97"
-			(at 85.344 81.28 0)
+			(at 148.844 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3854,7 +3564,7 @@
 			)
 		)
 		(property "Footprint" "project_lib:SOT-363_SC-70-6"
-			(at 85.09 77.47 0)
+			(at 148.59 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3865,7 +3575,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn74lvc1g97.pdf"
-			(at 85.09 77.47 0)
+			(at 148.59 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3876,7 +3586,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 77.47 0)
+			(at 147.32 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3886,7 +3596,7 @@
 			)
 		)
 		(property "Digi-Key PN" "296-15582-1-ND"
-			(at 83.82 77.47 0)
+			(at 147.32 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3897,139 +3607,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "c643db91-4dcc-4221-8c4a-ebfb47b490c2")
+			(uuid "a045059d-643a-44be-9f56-445a5aa9416d")
 		)
 		(pin "2"
-			(uuid "db5a0e06-4b0e-4ccb-89d5-294091e558fc")
+			(uuid "4dc4731a-e411-4ceb-bb02-436a9823408d")
 		)
 		(pin "3"
-			(uuid "d73c2918-00c0-4028-8402-425d0b412ff3")
+			(uuid "40fa1484-af53-440d-b4c6-6ed25f39124c")
 		)
 		(pin "4"
-			(uuid "b3b60f1a-a55a-495a-a799-09a92d50c29a")
+			(uuid "f7e2b7e1-4553-46f0-93b1-78d4007d9841")
 		)
 		(pin "5"
-			(uuid "dd10b098-9a7a-438a-bd42-55f01fd61200")
+			(uuid "4ad905d1-4891-43d9-a765-d655d725f4ef")
 		)
 		(pin "6"
-			(uuid "5e9ebb03-3911-47d3-bd4e-3077c7baafe6")
+			(uuid "46fff44f-a16d-4f6c-bc04-eeb405e68858")
 		)
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "U1801")
-					(unit 1)
-				)
-			)
-			(project "Nixie_Clock_Core"
-				(path "/16fdce21-b570-4d81-a458-e8839d611806/2cd2cc24-63f3-4ff7-b2ec-a0dfd71a27e5"
-					(reference "U1501")
-					(unit 1)
-				)
-			)
-			(project "LED_Panel_Controller"
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f582e4a"
-					(reference "U?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "project_lib:+3.3V")
-		(at 81.28 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dc9674d1-1477-494b-80f2-dfac46d3b8ff")
-		(property "Reference" "#PWR01802"
-			(at 81.28 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 81.28 52.324 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 81.28 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f27df707-020a-4673-a0ac-62f33da9121e")
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01802")
-					(unit 1)
-				)
-			)
-			(project "Nixie_Clock_Core"
-				(path "/16fdce21-b570-4d81-a458-e8839d611806/2cd2cc24-63f3-4ff7-b2ec-a0dfd71a27e5"
-					(reference "#PWR01507")
-					(unit 1)
-				)
-			)
-			(project "LED_Panel_Controller"
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cb7a8bc"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005cb7a8c3"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005e93cc4e"
-					(reference "#PWR?")
-					(unit 1)
-				)
-				(path "/22e05ee1-b227-4be7-9418-94433f274720/00000000-0000-0000-0000-00005f582e4a"
-					(reference "#PWR?")
+					(reference "U1702")
 					(unit 1)
 				)
 			)
@@ -4047,7 +3645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3decccc-829b-4174-bc05-8b6eef4cc555")
-		(property "Reference" "C1802"
+		(property "Reference" "C1702"
 			(at 144.145 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4154,7 +3752,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "C1802")
+					(reference "C1702")
 					(unit 1)
 				)
 			)
@@ -4171,7 +3769,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e593961a-5c90-46dc-88f4-ed100a0847e3")
-		(property "Reference" "#PWR01812"
+		(property "Reference" "#PWR01711"
 			(at 208.28 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4230,7 +3828,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01812")
+					(reference "#PWR01711")
 					(unit 1)
 				)
 			)
@@ -4247,7 +3845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e8fd5994-63e5-4221-95c3-a882905f8a9f")
-		(property "Reference" "#PWR01810"
+		(property "Reference" "#PWR01709"
 			(at 147.32 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -4306,7 +3904,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/97dcffc6-85bd-44e8-9e27-ccabad89ed2e"
-					(reference "#PWR01810")
+					(reference "#PWR01709")
 					(unit 1)
 				)
 			)

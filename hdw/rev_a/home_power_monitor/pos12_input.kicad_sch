@@ -2714,7 +2714,7 @@
 		)
 		(uuid "5dc40597-6bc5-4621-8f01-69c94f8758f2")
 	)
-	(text "UVLO threshold set to 10.37V rising, 9.4V falling\nOVLO threshold set to 13.9V rising, 12.6V falling\n\nOutput ramp 60ms\n\nCurrent limit blanking time 0.84ms\n\nOutput Current Limit set to 6.07A\n\nPGOOD threshold 10.43V rising, 9.5V falling"
+	(text "UVLO threshold set to 10.37V rising, 9.4V falling\nOVLO threshold set to 13.9V rising, 12.6V falling\n\nOutput ramp 60ms\n\nCurrent limit blanking time 0.84ms\n\nOutput Current Limit set to 1.007A\n\nPGOOD threshold 10.43V rising, 9.5V falling"
 		(exclude_from_sim no)
 		(at 29.972 133.604 0)
 		(effects
@@ -10085,13 +10085,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "549"
+		(property "Value" "3.32k"
 			(at 168.91 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
 			)
 		)
