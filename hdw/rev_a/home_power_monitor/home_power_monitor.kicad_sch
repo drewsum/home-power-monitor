@@ -11,6 +11,48 @@
 		(company "Drew Maatman")
 	)
 	(lib_symbols)
+	(text "17. PGOOD LEDs"
+		(exclude_from_sim no)
+		(at 76.2 77.47 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "01eec4c9-9bd4-42e1-8b68-31b95eeab57a")
+	)
+	(text "43. Current Sense 20"
+		(exclude_from_sim no)
+		(at 189.23 97.79 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "051d1c4b-31ff-4fb4-ae98-4cd5dc3752b4")
+	)
+	(text "33. Current Sense 10"
+		(exclude_from_sim no)
+		(at 134.62 118.11 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e6b3897-4976-47f8-ba54-2e5895f5900a")
+	)
 	(text "Home Power Monitor"
 		(exclude_from_sim no)
 		(at 15.24 25.4 0)
@@ -23,7 +65,77 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "00fd9616-d60f-48d4-81af-29c868cb495d")
+		(uuid "20ccb9f5-7258-4ea6-97c4-8c6194dadd04")
+	)
+	(text "22. Voltage Sense"
+		(exclude_from_sim no)
+		(at 76.2 128.27 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "2110578f-7773-43bf-a980-5d5cb5ae9cff")
+	)
+	(text "36. Current Sense 13"
+		(exclude_from_sim no)
+		(at 134.62 148.59 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "2742ba1b-612c-4a05-ab56-fc4b31ace553")
+	)
+	(text "34. Current Sense 11"
+		(exclude_from_sim no)
+		(at 134.62 128.27 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cb29a23-97be-45ec-a14b-69a57938e138")
+	)
+	(text "28. Current Sense 5"
+		(exclude_from_sim no)
+		(at 134.62 67.31 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cd17150-b540-496d-936e-7740bb358fe9")
+	)
+	(text "27. Current Sense 4"
+		(exclude_from_sim no)
+		(at 134.62 57.15 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fa3e08c-414d-45e8-ac47-895ebeebe2de")
 	)
 	(text "02. +12V Input"
 		(exclude_from_sim no)
@@ -37,37 +149,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "10704b29-5a8d-468b-a720-79b8f519607a")
+		(uuid "50b88e28-0253-476a-bd9d-ce059237f0d5")
 	)
-	(text "28. Current Sense 4"
-		(exclude_from_sim no)
-		(at 134.62 67.31 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "10d01a03-68ec-411e-9cc3-e82765ef10f2")
-	)
-	(text "31. Current Sense 7"
-		(exclude_from_sim no)
-		(at 134.62 97.79 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "1b7bdad5-0536-4c13-9d11-bd89aa61bbdf")
-	)
-	(text "26. Current Sense 2"
+	(text "26. Current Sense 3"
 		(exclude_from_sim no)
 		(at 134.62 46.99 0)
 		(effects
@@ -79,35 +163,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2112a227-0b3c-44b9-94be-952e602a9a67")
-	)
-	(text "44. Current Sense 20"
-		(exclude_from_sim no)
-		(at 189.23 107.95 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "21b11457-6269-4dbd-ad5e-4cd6b3b61b51")
-	)
-	(text "19. Status LEDs"
-		(exclude_from_sim no)
-		(at 76.2 97.79 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "28d8f9f2-2d19-45f3-bd30-ee0281efd6db")
+		(uuid "50ef38e7-7236-4092-bd2e-e76a29d77976")
 	)
 	(text "04. +3.3V PSU"
 		(exclude_from_sim no)
@@ -121,219 +177,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "54bd064f-44d0-4eaf-b287-b01887e221d2")
+		(uuid "5350c6a5-fedd-4d4b-b556-e8d8133c5610")
 	)
-	(text "16. Ethernet PHY"
-		(exclude_from_sim no)
-		(at 76.2 67.31 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "5ea40bd2-71a5-4558-b705-1b92db9797d0")
-	)
-	(text "18. PGOOD LEDs"
-		(exclude_from_sim no)
-		(at 76.2 87.63 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "5f7cefd4-5fd5-482d-9ca8-5f6ed66d9fc2")
-	)
-	(text "14. PIC32MZ IO"
-		(exclude_from_sim no)
-		(at 76.2 46.99 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "649ccac4-57b5-4949-93d8-4de6ab23003e")
-	)
-	(text "10. POE Telemetry"
-		(exclude_from_sim no)
-		(at 15.24 128.27 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "6c9d6b77-c88e-400f-a185-2cb4784459a2")
-	)
-	(text "08. POE Primary"
-		(exclude_from_sim no)
-		(at 15.24 107.95 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "6e78f5a5-72df-493a-b871-80d7cdd6a59e")
-	)
-	(text "11. Ethernet Jack"
-		(exclude_from_sim no)
-		(at 15.24 138.43 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "6f91fead-3f39-4ad7-be75-40e8888e4106")
-	)
-	(text "22. QSPI Flash"
-		(exclude_from_sim no)
-		(at 76.2 128.27 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "79a21ea1-4aa8-42bd-ac71-387a2fd40a05")
-	)
-	(text "21. +1.6V Reference"
-		(exclude_from_sim no)
-		(at 76.2 118.11 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "7c219aa0-ab73-41b8-a1e4-09a2aa686042")
-	)
-	(text "15. USB UART"
-		(exclude_from_sim no)
-		(at 76.2 57.15 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "9638d16d-bebf-4c85-85d0-833b27eb0b81")
-	)
-	(text "27. Current Sense 3"
-		(exclude_from_sim no)
-		(at 134.62 57.15 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "9d489954-493c-47c1-994f-826eb22f6435")
-	)
-	(text "43. Current Sense 19"
-		(exclude_from_sim no)
-		(at 189.23 97.79 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "9ed754d0-dfba-4826-864c-34fec78e01c3")
-	)
-	(text "03. +12V Telemetry"
-		(exclude_from_sim no)
-		(at 15.24 57.15 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "9faf3ebf-f2cb-4168-8985-4943277492ba")
-	)
-	(text "17. Platform ETC"
-		(exclude_from_sim no)
-		(at 76.2 77.47 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "a002e61c-81c0-4003-99a1-4590b3759652")
-	)
-	(text "38. Current Sense 14"
-		(exclude_from_sim no)
-		(at 189.23 46.99 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "a09dee80-2a71-43ae-84b1-a66e337694f3")
-	)
-	(text "33. Current Sense 9"
-		(exclude_from_sim no)
-		(at 134.62 118.11 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "a1a658bb-8345-4e6d-b00c-9a1750562b9e")
-	)
-	(text "24. Current Sense 0"
+	(text "24. Current Sense 1"
 		(exclude_from_sim no)
 		(at 76.2 148.59 0)
 		(effects
@@ -345,11 +191,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a1baa9d4-b392-4660-91cd-b0d699d4bfd5")
+		(uuid "5a8c9ed2-a3ee-4f6f-9a48-85e39682a349")
 	)
-	(text "37. Current Sense 13"
+	(text "42. Current Sense 19"
 		(exclude_from_sim no)
-		(at 189.23 36.83 0)
+		(at 189.23 87.63 0)
 		(effects
 			(font
 				(face "Courier New")
@@ -359,147 +205,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a35dd71a-6e1b-46c2-86e4-7604faa322c0")
-	)
-	(text "45. Current Sense 21"
-		(exclude_from_sim no)
-		(at 189.23 118.11 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa6ea177-57f4-45d5-a72e-91fad6ad3b86")
-	)
-	(text "35. Current Sense 11"
-		(exclude_from_sim no)
-		(at 134.62 138.43 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "ac90abcd-20cf-4640-8e83-8921bfdb1b00")
-	)
-	(text "30. Current Sense 6"
-		(exclude_from_sim no)
-		(at 134.62 87.63 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "b1015b76-2a3d-4585-a603-820b10e1929e")
-	)
-	(text "32. Current Sense 8"
-		(exclude_from_sim no)
-		(at 134.62 107.95 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "b397c450-d570-4a07-9984-8b6f0375394b")
-	)
-	(text "20. Mechanical"
-		(exclude_from_sim no)
-		(at 76.2 107.95 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "b72d1d3f-f579-41b1-a668-4c09a7814990")
-	)
-	(text "36. Current Sense 12"
-		(exclude_from_sim no)
-		(at 134.62 148.59 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "b9d1916f-525c-4f85-8304-bc37bfd9139d")
-	)
-	(text "41. Current Sense 17"
-		(exclude_from_sim no)
-		(at 189.23 77.47 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf95b729-fdc1-41e2-a661-50c4ee61fcd6")
-	)
-	(text "40. Current Sense 16"
-		(exclude_from_sim no)
-		(at 189.23 67.31 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "c13b1c16-4cd6-4b5d-b4ce-b994f5cebee3")
-	)
-	(text "25. Current Sense 1"
-		(exclude_from_sim no)
-		(at 134.62 36.83 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "ccff73fc-9e57-4784-ab58-af4804634b08")
-	)
-	(text "29. Current Sense 5"
-		(exclude_from_sim no)
-		(at 134.62 77.47 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "cdf92931-18b0-4a24-8f81-44fbb92f418c")
+		(uuid "5dc21f0e-ba14-46e3-8661-a46c6e9e9024")
 	)
 	(text "06. +1.2V ETH PSU"
 		(exclude_from_sim no)
@@ -513,7 +219,119 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d15c4876-273a-4112-b0b7-a64b7035050f")
+		(uuid "5e54a249-2b72-4da0-8419-139bf7e86433")
+	)
+	(text "38. Current Sense 15"
+		(exclude_from_sim no)
+		(at 189.23 46.99 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "60b9d2eb-f043-4569-8216-0062a2c07369")
+	)
+	(text "35. Current Sense 12"
+		(exclude_from_sim no)
+		(at 134.62 138.43 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "66ce445f-cb15-40ef-83c4-53ee5de192c8")
+	)
+	(text "14. USB UART"
+		(exclude_from_sim no)
+		(at 76.2 46.99 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "672645bc-a617-4070-84f5-c318b3494813")
+	)
+	(text "15. Ethernet PHY"
+		(exclude_from_sim no)
+		(at 76.2 57.15 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "672ebeca-9cd6-4cc8-8c03-e3ba2bea75c5")
+	)
+	(text "37. Current Sense 14"
+		(exclude_from_sim no)
+		(at 189.23 36.83 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "67a34e85-949d-4331-8889-a4caf1fcbaa8")
+	)
+	(text "16. Platform ETC"
+		(exclude_from_sim no)
+		(at 76.2 67.31 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "69ffc1a4-e038-4532-b5f3-82abf65b7a54")
+	)
+	(text "13. PIC32MZ IO"
+		(exclude_from_sim no)
+		(at 76.2 36.83 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "73e20eef-d79a-4d0f-8b84-c001ea9895a0")
+	)
+	(text "11. PIC32MZ Programming"
+		(exclude_from_sim no)
+		(at 15.24 138.43 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "74180017-25b9-47b5-b90b-9d0028e6a7b5")
 	)
 	(text "01. Table of Contents"
 		(exclude_from_sim no)
@@ -527,25 +345,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "da0e60d8-706d-4835-bfbc-e5856ba44a28")
+		(uuid "7420b4db-ebcb-47f3-961e-96f00f7ca64b")
 	)
-	(text "https://github.com/drewsum/home-power-monitor"
+	(text "30. Current Sense 7"
 		(exclude_from_sim no)
-		(at 15.24 29.21 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "da913997-e474-4818-ab59-87037c04fb64")
-	)
-	(text "42. Current Sense 18"
-		(exclude_from_sim no)
-		(at 189.23 87.63 0)
+		(at 134.62 87.63 0)
 		(effects
 			(font
 				(face "Courier New")
@@ -555,9 +359,51 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "dac1c205-4af3-473b-9963-0ef697e81d3b")
+		(uuid "7b0076e9-e02c-43ad-a515-80723ac5ccde")
 	)
-	(text "12. PIC32MZ Programming"
+	(text "09. POE Telemetry"
+		(exclude_from_sim no)
+		(at 15.24 118.11 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "815841bc-921d-479b-b204-971c5a0f6afa")
+	)
+	(text "23. Current Sense 0"
+		(exclude_from_sim no)
+		(at 76.2 138.43 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "83b15593-2637-4790-9070-ccddc1109f61")
+	)
+	(text "32. Current Sense 9"
+		(exclude_from_sim no)
+		(at 134.62 107.95 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "891a0ffb-a80f-4205-bd9e-3b864d03d5e4")
+	)
+	(text "12. PIC32MZ Clocking"
 		(exclude_from_sim no)
 		(at 15.24 148.59 0)
 		(effects
@@ -569,7 +415,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e9492f8c-2b6a-48a6-9e68-381b1b467b3a")
+		(uuid "9061b67c-2d87-4045-a99d-86113582ff98")
 	)
 	(text "07. +1.2V ETH Telemetry"
 		(exclude_from_sim no)
@@ -583,11 +429,25 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f237725f-f7ae-437b-ab7c-35632cee59cb")
+		(uuid "911184fd-b040-4cbc-abc9-c7a02d6811c8")
 	)
-	(text "13. PIC32MZ Clocking"
+	(text "https://github.com/drewsum/home-power-monitor"
 		(exclude_from_sim no)
-		(at 76.2 36.83 0)
+		(at 15.24 29.21 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9497a499-9750-4914-8e02-428b78dcddba")
+	)
+	(text "31. Current Sense 8"
+		(exclude_from_sim no)
+		(at 134.62 97.79 0)
 		(effects
 			(font
 				(face "Courier New")
@@ -597,35 +457,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f32b4cf5-1e7f-4cc3-8adc-3fbec38b95b8")
-	)
-	(text "09. POE Secondary"
-		(exclude_from_sim no)
-		(at 15.24 118.11 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "f489a3be-bb77-4755-a09a-de25b22a38d1")
-	)
-	(text "39. Current Sense 15"
-		(exclude_from_sim no)
-		(at 189.23 57.15 0)
-		(effects
-			(font
-				(face "Courier New")
-				(size 2.032 2.032)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "f6206b42-a9d2-4b48-ab23-e62bc0852990")
+		(uuid "96bf5dca-bcd0-4f7c-a7bf-77c4b61e9fd1")
 	)
 	(text "05. +3.3V Telemetry"
 		(exclude_from_sim no)
@@ -639,11 +471,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f7f375be-66cb-49a8-9bb5-9ce66ecee08e")
+		(uuid "9af8cbae-b697-4d80-b11c-410376956779")
 	)
-	(text "34. Current Sense 10"
+	(text "08. Power Over Ethernet"
 		(exclude_from_sim no)
-		(at 134.62 128.27 0)
+		(at 15.24 107.95 0)
 		(effects
 			(font
 				(face "Courier New")
@@ -653,11 +485,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f8c58054-f4c9-495a-8637-502e254eb26e")
+		(uuid "a59a8188-071e-4911-a2b8-ab5c95ab52c2")
 	)
-	(text "23. Voltage Sense"
+	(text "44. Current Sense 21"
 		(exclude_from_sim no)
-		(at 76.2 138.43 0)
+		(at 189.23 107.95 0)
 		(effects
 			(font
 				(face "Courier New")
@@ -667,7 +499,161 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fb8f7261-d058-4280-ab0e-f337b51a16f2")
+		(uuid "ad958120-f63a-44af-8e7c-7a34c63390d4")
+	)
+	(text "25. Current Sense 2"
+		(exclude_from_sim no)
+		(at 134.62 36.83 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "af99287d-59aa-4abc-b54a-7a995f630800")
+	)
+	(text "29. Current Sense 6"
+		(exclude_from_sim no)
+		(at 134.62 77.47 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b102a6be-69e9-41d6-8c5b-d6576ac7eddf")
+	)
+	(text "21. QSPI Flash"
+		(exclude_from_sim no)
+		(at 76.2 118.11 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b26f56b5-d4bd-435d-b8a0-61a9e1f094a1")
+	)
+	(text "20. +1.6V Reference"
+		(exclude_from_sim no)
+		(at 76.2 107.95 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5388f2c-80b7-4218-9f07-60041f0fc311")
+	)
+	(text "03. +12V Telemetry"
+		(exclude_from_sim no)
+		(at 15.24 57.15 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b59d48d8-0ddb-4f96-9d48-67c88b7f7789")
+	)
+	(text "40. Current Sense 17"
+		(exclude_from_sim no)
+		(at 189.23 67.31 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6fb8d29-6412-409e-8a0b-1549f73a5252")
+	)
+	(text "41. Current Sense 18"
+		(exclude_from_sim no)
+		(at 189.23 77.47 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "bbf50713-0242-4f38-8488-fd388686c7c2")
+	)
+	(text "39. Current Sense 16"
+		(exclude_from_sim no)
+		(at 189.23 57.15 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9f28b74-a669-4c21-9da7-e111f0f0914c")
+	)
+	(text "18. Status LEDs"
+		(exclude_from_sim no)
+		(at 76.2 87.63 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d54218ad-d728-4ad2-96ca-ea89ea5747a2")
+	)
+	(text "19. Mechanical"
+		(exclude_from_sim no)
+		(at 76.2 97.79 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d824ba14-0b6e-4ead-8cd8-b7736684802c")
+	)
+	(text "10. Ethernet Jack"
+		(exclude_from_sim no)
+		(at 15.24 128.27 0)
+		(effects
+			(font
+				(face "Courier New")
+				(size 2.032 2.032)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f068f7dd-8a6a-4db5-8184-a738f26ccd10")
 	)
 	(sheet
 		(at 57.15 83.82)
@@ -716,7 +702,7 @@
 		)
 	)
 	(sheet
-		(at 171.45 63.5)
+		(at 171.45 53.34)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -732,7 +718,7 @@
 		)
 		(uuid "1189615c-26d2-4b72-9a3a-a3ea723e132d")
 		(property "Sheetname" "current_sense_4"
-			(at 171.45 62.7884 0)
+			(at 171.45 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -743,7 +729,7 @@
 			)
 		)
 		(property "Sheetfile" "current_sense_4.kicad_sch"
-			(at 171.45 67.8946 0)
+			(at 171.45 57.7346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -756,13 +742,13 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "28")
+					(page "27")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 57.15 144.78)
+		(at 57.15 134.62)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -778,7 +764,7 @@
 		)
 		(uuid "2255a18e-390d-4535-8bce-d05f458cebfe")
 		(property "Sheetname" "PIC32MZ Programming"
-			(at 57.15 144.0684 0)
+			(at 57.15 133.9084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -789,7 +775,7 @@
 			)
 		)
 		(property "Sheetfile" "pic32mz_programming.kicad_sch"
-			(at 57.15 149.1746 0)
+			(at 57.15 139.0146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -802,7 +788,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "12")
+					(page "11")
 				)
 			)
 		)
@@ -854,7 +840,7 @@
 		)
 	)
 	(sheet
-		(at 57.15 124.46)
+		(at 57.15 114.3)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -870,7 +856,7 @@
 		)
 		(uuid "2f3c153b-2991-4a63-bb14-a5c9eb72c3dd")
 		(property "Sheetname" "POE Telemetry"
-			(at 57.15 123.7484 0)
+			(at 57.15 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -881,7 +867,7 @@
 			)
 		)
 		(property "Sheetfile" "poe_telemetry.kicad_sch"
-			(at 57.15 128.8546 0)
+			(at 57.15 118.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -894,7 +880,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "10")
+					(page "9")
 				)
 			)
 		)
@@ -946,7 +932,7 @@
 		)
 	)
 	(sheet
-		(at 113.03 104.14)
+		(at 113.03 93.98)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -962,7 +948,7 @@
 		)
 		(uuid "3789cb60-1449-45a2-8747-56c404386949")
 		(property "Sheetname" "Mechanical"
-			(at 113.03 103.4284 0)
+			(at 113.03 93.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -973,7 +959,7 @@
 			)
 		)
 		(property "Sheetfile" "mechanical.kicad_sch"
-			(at 113.03 108.5346 0)
+			(at 113.03 98.3746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -986,7 +972,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "20")
+					(page "19")
 				)
 			)
 		)
@@ -1038,7 +1024,7 @@
 		)
 	)
 	(sheet
-		(at 226.06 33.02)
+		(at 171.45 144.78)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1054,7 +1040,7 @@
 		)
 		(uuid "495bdf9b-a4d9-4b11-8f63-fd61cf236da0")
 		(property "Sheetname" "current_sense_13"
-			(at 226.06 32.3084 0)
+			(at 171.45 144.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1065,7 +1051,7 @@
 			)
 		)
 		(property "Sheetfile" "current_sense_13.kicad_sch"
-			(at 226.06 37.4146 0)
+			(at 171.45 149.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1078,7 +1064,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "37")
+					(page "36")
 				)
 			)
 		)
@@ -1099,7 +1085,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "4a089e51-b5a6-48b4-aeda-7d0835bd932a")
-		(property "Sheetname" "POE Primary"
+		(property "Sheetname" "Power Over Ethernet"
 			(at 57.15 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1110,7 +1096,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power_over_ethernet_primary.kicad_sch"
+		(property "Sheetfile" "power_over_ethernet.kicad_sch"
 			(at 57.15 108.5346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1130,7 +1116,7 @@
 		)
 	)
 	(sheet
-		(at 171.45 83.82)
+		(at 171.45 73.66)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1146,144 +1132,6 @@
 		)
 		(uuid "4ee4da15-f472-401c-8cb4-bb0aee809f92")
 		(property "Sheetname" "current_sense_6"
-			(at 171.45 83.1084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_6.kicad_sch"
-			(at 171.45 88.2146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "30")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 171.45 53.34)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "53cb8786-d09e-4562-8f83-538ae002380a")
-		(property "Sheetname" "current_sense_3"
-			(at 171.45 52.6284 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_3.kicad_sch"
-			(at 171.45 57.7346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "27")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 113.03 144.78)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5a3cb009-ea86-4c5a-b536-c7ecf7092979")
-		(property "Sheetname" "current_sense_0"
-			(at 113.03 144.0684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_0.kicad_sch"
-			(at 113.03 149.1746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "24")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 171.45 73.66)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "5fc5435c-9458-4e59-8413-c621eba35dcc")
-		(property "Sheetname" "current_sense_5"
 			(at 171.45 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1294,7 +1142,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "current_sense_5.kicad_sch"
+		(property "Sheetfile" "current_sense_6.kicad_sch"
 			(at 171.45 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1314,236 +1162,6 @@
 		)
 	)
 	(sheet
-		(at 226.06 114.3)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "6b72878a-8506-4a72-bce0-2708016a718a")
-		(property "Sheetname" "current_sense_21"
-			(at 226.06 113.5884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_21.kicad_sch"
-			(at 226.06 118.6946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "45")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 113.03 134.62)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "6ecb7619-4221-4b88-b5bb-ba4569433aed")
-		(property "Sheetname" "Voltage Sense"
-			(at 113.03 133.9084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "voltage_sense.kicad_sch"
-			(at 113.03 139.0146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "23")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 226.06 104.14)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "79bcf58c-74ec-45c7-b1c2-d198e84e1eb1")
-		(property "Sheetname" "current_sense_20"
-			(at 226.06 103.4284 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_20.kicad_sch"
-			(at 226.06 108.5346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "44")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 226.06 53.34)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "7f0e5341-40a5-4e87-abbe-215bf6b06fa9")
-		(property "Sheetname" "current_sense_15"
-			(at 226.06 52.6284 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_15.kicad_sch"
-			(at 226.06 57.7346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "39")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 171.45 93.98)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "854776ed-73b4-4eb3-acc5-68e04051958a")
-		(property "Sheetname" "current_sense_7"
-			(at 171.45 93.2684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_7.kicad_sch"
-			(at 171.45 98.3746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "31")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 171.45 43.18)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
@@ -1558,8 +1176,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "94581a82-f3ee-49d1-8438-d9a70e1526b6")
-		(property "Sheetname" "current_sense_2"
+		(uuid "53cb8786-d09e-4562-8f83-538ae002380a")
+		(property "Sheetname" "current_sense_3"
 			(at 171.45 42.4684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1570,7 +1188,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "current_sense_2.kicad_sch"
+		(property "Sheetfile" "current_sense_3.kicad_sch"
 			(at 171.45 47.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1590,7 +1208,375 @@
 		)
 	)
 	(sheet
-		(at 113.03 83.82)
+		(at 113.03 134.62)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a3cb009-ea86-4c5a-b536-c7ecf7092979")
+		(property "Sheetname" "current_sense_0"
+			(at 113.03 133.9084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_0.kicad_sch"
+			(at 113.03 139.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 63.5)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5fc5435c-9458-4e59-8413-c621eba35dcc")
+		(property "Sheetname" "current_sense_5"
+			(at 171.45 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_5.kicad_sch"
+			(at 171.45 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "28")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 104.14)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6b72878a-8506-4a72-bce0-2708016a718a")
+		(property "Sheetname" "current_sense_21"
+			(at 226.06 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_21.kicad_sch"
+			(at 226.06 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "44")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 124.46)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6ecb7619-4221-4b88-b5bb-ba4569433aed")
+		(property "Sheetname" "Voltage Sense"
+			(at 113.03 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "voltage_sense.kicad_sch"
+			(at 113.03 128.8546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 93.98)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "79bcf58c-74ec-45c7-b1c2-d198e84e1eb1")
+		(property "Sheetname" "current_sense_20"
+			(at 226.06 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_20.kicad_sch"
+			(at 226.06 98.3746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "43")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 43.18)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7f0e5341-40a5-4e87-abbe-215bf6b06fa9")
+		(property "Sheetname" "current_sense_15"
+			(at 226.06 42.4684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_15.kicad_sch"
+			(at 226.06 47.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "38")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 83.82)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "854776ed-73b4-4eb3-acc5-68e04051958a")
+		(property "Sheetname" "current_sense_7"
+			(at 171.45 83.1084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_7.kicad_sch"
+			(at 171.45 88.2146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "30")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 33.02)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "94581a82-f3ee-49d1-8438-d9a70e1526b6")
+		(property "Sheetname" "current_sense_2"
+			(at 171.45 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_2.kicad_sch"
+			(at 171.45 37.4146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 73.66)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1606,7 +1592,7 @@
 		)
 		(uuid "97dcffc6-85bd-44e8-9e27-ccabad89ed2e")
 		(property "Sheetname" "PGOOD LEDs"
-			(at 113.03 83.1084 0)
+			(at 113.03 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1617,7 +1603,7 @@
 			)
 		)
 		(property "Sheetfile" "pgood_leds.kicad_sch"
-			(at 113.03 88.2146 0)
+			(at 113.03 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1630,53 +1616,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "18")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 226.06 83.82)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "980143a7-77dd-4832-8c8c-60436e89fbb9")
-		(property "Sheetname" "current_sense_18"
-			(at 226.06 83.1084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_18.kicad_sch"
-			(at 226.06 88.2146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "42")
+					(page "17")
 				)
 			)
 		)
@@ -1696,8 +1636,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "982abb4b-a131-4b83-968f-1cf3c8768e92")
-		(property "Sheetname" "current_sense_17"
+		(uuid "980143a7-77dd-4832-8c8c-60436e89fbb9")
+		(property "Sheetname" "current_sense_18"
 			(at 226.06 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1708,7 +1648,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "current_sense_17.kicad_sch"
+		(property "Sheetfile" "current_sense_18.kicad_sch"
 			(at 226.06 78.0546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1723,6 +1663,52 @@
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
 					(page "41")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 63.5)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "982abb4b-a131-4b83-968f-1cf3c8768e92")
+		(property "Sheetname" "current_sense_17"
+			(at 226.06 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_17.kicad_sch"
+			(at 226.06 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "40")
 				)
 			)
 		)
@@ -1774,7 +1760,7 @@
 		)
 	)
 	(sheet
-		(at 171.45 124.46)
+		(at 171.45 114.3)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1790,98 +1776,6 @@
 		)
 		(uuid "abf00b7b-166f-443a-bec4-107a909dd76b")
 		(property "Sheetname" "current_sense_10"
-			(at 171.45 123.7484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_10.kicad_sch"
-			(at 171.45 128.8546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "34")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 57.15 134.62)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "afd42714-3636-41a7-9d47-1ad61b6efbd3")
-		(property "Sheetname" "Ethernet Jack"
-			(at 57.15 133.9084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "ethernet_jack.kicad_sch"
-			(at 57.15 139.0146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "11")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 171.45 114.3)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "b213306f-7c3a-478c-af49-615b177fd43d")
-		(property "Sheetname" "current_sense_9"
 			(at 171.45 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1892,7 +1786,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "current_sense_9.kicad_sch"
+		(property "Sheetfile" "current_sense_10.kicad_sch"
 			(at 171.45 118.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1912,7 +1806,7 @@
 		)
 	)
 	(sheet
-		(at 113.03 33.02)
+		(at 57.15 124.46)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1926,9 +1820,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "b539ee9c-bcc7-47dc-bd16-1c6eca18a564")
-		(property "Sheetname" "PIC32MZ Clocking"
-			(at 113.03 32.3084 0)
+		(uuid "afd42714-3636-41a7-9d47-1ad61b6efbd3")
+		(property "Sheetname" "Ethernet Jack"
+			(at 57.15 123.7484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1938,8 +1832,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "pic32mz_clocking.kicad_sch"
-			(at 113.03 37.4146 0)
+		(property "Sheetfile" "ethernet_jack.kicad_sch"
+			(at 57.15 128.8546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1952,191 +1846,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "13")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 171.45 134.62)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "b5a24b06-34dc-4441-87c9-e2bbc1f7a27b")
-		(property "Sheetname" "current_sense_11"
-			(at 171.45 133.9084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_11.kicad_sch"
-			(at 171.45 139.0146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "35")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 171.45 144.78)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "b99fabd9-b16f-4292-bba0-c5819298cda0")
-		(property "Sheetname" "current_sense_12"
-			(at 171.45 144.0684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sense_12.kicad_sch"
-			(at 171.45 149.1746 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "36")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 113.03 124.46)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "bb38f134-b54b-4aea-8b0a-8066e4ee1f50")
-		(property "Sheetname" "QSPI Flash"
-			(at 113.03 123.7484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "qspi_flash.kicad_sch"
-			(at 113.03 128.8546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "22")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 113.03 53.34)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "c0d9f7b0-a74b-4926-9ed4-53af26aeaedd")
-		(property "Sheetname" "USB UART"
-			(at 113.03 52.6284 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "usb_uart.kicad_sch"
-			(at 113.03 57.7346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "15")
+					(page "10")
 				)
 			)
 		)
@@ -2156,8 +1866,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "c7bebb6c-60ca-434f-8764-90b2d9ffba16")
-		(property "Sheetname" "current_sense_8"
+		(uuid "b213306f-7c3a-478c-af49-615b177fd43d")
+		(property "Sheetname" "current_sense_9"
 			(at 171.45 103.4284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2168,7 +1878,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "current_sense_8.kicad_sch"
+		(property "Sheetfile" "current_sense_9.kicad_sch"
 			(at 171.45 108.5346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2188,6 +1898,144 @@
 		)
 	)
 	(sheet
+		(at 57.15 144.78)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b539ee9c-bcc7-47dc-bd16-1c6eca18a564")
+		(property "Sheetname" "PIC32MZ Clocking"
+			(at 57.15 144.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pic32mz_clocking.kicad_sch"
+			(at 57.15 149.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 124.46)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b5a24b06-34dc-4441-87c9-e2bbc1f7a27b")
+		(property "Sheetname" "current_sense_11"
+			(at 171.45 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_11.kicad_sch"
+			(at 171.45 128.8546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "34")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 134.62)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b99fabd9-b16f-4292-bba0-c5819298cda0")
+		(property "Sheetname" "current_sense_12"
+			(at 171.45 133.9084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_12.kicad_sch"
+			(at 171.45 139.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "35")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 113.03 114.3)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
@@ -2202,8 +2050,8 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "c7f6620b-804f-4758-a932-e7cd1566609f")
-		(property "Sheetname" "+1.6V Reference"
+		(uuid "bb38f134-b54b-4aea-8b0a-8066e4ee1f50")
+		(property "Sheetname" "QSPI Flash"
 			(at 113.03 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2214,7 +2062,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "pos1p6_reference.kicad_sch"
+		(property "Sheetfile" "qspi_flash.kicad_sch"
 			(at 113.03 118.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2234,7 +2082,145 @@
 		)
 	)
 	(sheet
-		(at 113.03 93.98)
+		(at 113.03 43.18)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c0d9f7b0-a74b-4926-9ed4-53af26aeaedd")
+		(property "Sheetname" "USB UART"
+			(at 113.03 42.4684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_uart.kicad_sch"
+			(at 113.03 47.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 171.45 93.98)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c7bebb6c-60ca-434f-8764-90b2d9ffba16")
+		(property "Sheetname" "current_sense_8"
+			(at 171.45 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sense_8.kicad_sch"
+			(at 171.45 98.3746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "31")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 104.14)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c7f6620b-804f-4758-a932-e7cd1566609f")
+		(property "Sheetname" "+1.6V Reference"
+			(at 113.03 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pos1p6_reference.kicad_sch"
+			(at 113.03 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "home_power_monitor"
+				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 83.82)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2250,7 +2236,7 @@
 		)
 		(uuid "c8c73dc7-fbf5-4841-8ecf-f616f0c6f551")
 		(property "Sheetname" "Status LEDs"
-			(at 113.03 93.2684 0)
+			(at 113.03 83.1084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2261,7 +2247,7 @@
 			)
 		)
 		(property "Sheetfile" "status_leds.kicad_sch"
-			(at 113.03 98.3746 0)
+			(at 113.03 88.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2274,13 +2260,13 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "19")
+					(page "18")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 226.06 93.98)
+		(at 226.06 83.82)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2296,7 +2282,7 @@
 		)
 		(uuid "cafb2a71-49cc-4e96-8edb-400279048318")
 		(property "Sheetname" "current_sense_19"
-			(at 226.06 93.2684 0)
+			(at 226.06 83.1084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2307,7 +2293,7 @@
 			)
 		)
 		(property "Sheetfile" "current_sense_19.kicad_sch"
-			(at 226.06 98.3746 0)
+			(at 226.06 88.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2320,13 +2306,13 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "43")
+					(page "42")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 113.03 63.5)
+		(at 113.03 53.34)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2342,7 +2328,7 @@
 		)
 		(uuid "d2301792-68f9-48e9-ba77-5367db2855a1")
 		(property "Sheetname" "Ethernet PHY"
-			(at 113.03 62.7884 0)
+			(at 113.03 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2353,7 +2339,7 @@
 			)
 		)
 		(property "Sheetfile" "ethernet_phy.kicad_sch"
-			(at 113.03 67.8946 0)
+			(at 113.03 57.7346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2366,13 +2352,13 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "16")
+					(page "15")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 171.45 33.02)
+		(at 113.03 144.78)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2388,7 +2374,7 @@
 		)
 		(uuid "d271558d-468b-45ab-a561-e2dc4c5ad638")
 		(property "Sheetname" "current_sense_1"
-			(at 171.45 32.3084 0)
+			(at 113.03 144.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2399,7 +2385,7 @@
 			)
 		)
 		(property "Sheetfile" "current_sense_1.kicad_sch"
-			(at 171.45 37.4146 0)
+			(at 113.03 149.1746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2412,13 +2398,13 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "25")
+					(page "24")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 226.06 63.5)
+		(at 226.06 53.34)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2434,7 +2420,7 @@
 		)
 		(uuid "e4473779-f02e-4822-99b4-6e4724e67f7f")
 		(property "Sheetname" "current_sense_16"
-			(at 226.06 62.7884 0)
+			(at 226.06 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2445,7 +2431,7 @@
 			)
 		)
 		(property "Sheetfile" "current_sense_16.kicad_sch"
-			(at 226.06 67.8946 0)
+			(at 226.06 57.7346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2458,7 +2444,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "40")
+					(page "39")
 				)
 			)
 		)
@@ -2510,7 +2496,7 @@
 		)
 	)
 	(sheet
-		(at 113.03 73.66)
+		(at 113.03 63.5)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2526,7 +2512,7 @@
 		)
 		(uuid "ebec7dcc-eda2-496e-abe6-2b411040292a")
 		(property "Sheetname" "Platform ETC"
-			(at 113.03 72.9484 0)
+			(at 113.03 62.7884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2537,7 +2523,7 @@
 			)
 		)
 		(property "Sheetfile" "platform_etc.kicad_sch"
-			(at 113.03 78.0546 0)
+			(at 113.03 67.8946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2550,13 +2536,13 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "17")
+					(page "16")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 113.03 43.18)
+		(at 113.03 33.02)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2572,7 +2558,7 @@
 		)
 		(uuid "ef1f24f2-aae5-46ef-857c-0e30f4ae5609")
 		(property "Sheetname" "PIC32MZ IO"
-			(at 113.03 42.4684 0)
+			(at 113.03 32.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2583,7 +2569,7 @@
 			)
 		)
 		(property "Sheetfile" "pic32mz_io.kicad_sch"
-			(at 113.03 47.5746 0)
+			(at 113.03 37.4146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2596,59 +2582,13 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "14")
+					(page "13")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 57.15 114.3)
-		(size 12.7 3.81)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f0bc6c07-b824-40df-9fed-36419027bddb")
-		(property "Sheetname" "POE Secondary"
-			(at 57.15 113.5884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power_over_ethernet_secondary.kicad_sch"
-			(at 57.15 118.6946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "home_power_monitor"
-				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "9")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 226.06 43.18)
+		(at 226.06 33.02)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2664,7 +2604,7 @@
 		)
 		(uuid "f41df0a1-a949-473f-816b-1ae87a67b7fc")
 		(property "Sheetname" "current_sense_14"
-			(at 226.06 42.4684 0)
+			(at 226.06 32.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2675,7 +2615,7 @@
 			)
 		)
 		(property "Sheetfile" "current_sense_14.kicad_sch"
-			(at 226.06 47.5746 0)
+			(at 226.06 37.4146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2688,7 +2628,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1"
-					(page "38")
+					(page "37")
 				)
 			)
 		)
