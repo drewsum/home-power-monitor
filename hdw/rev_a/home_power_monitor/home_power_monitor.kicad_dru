@@ -53,3 +53,40 @@
 (rule "JLC SMD pad to pad 0.15"
 	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'")
 	(constraint clearance (min 0.15mm)))
+
+# ---------- 100 ohm differential pairs (net class Diff_100R: 10/100 Ethernet ETH_MAG_TX/RX) ----------
+# Outer layers (L1/L8): microstrip -> 0.110 mm trace / 0.200 mm gap
+(rule "Diff100R width outer"
+	(layer "outer")
+	(condition "A.NetClass == 'Diff_100R'")
+	(constraint track_width (min 0.095mm) (opt 0.11mm) (max 0.125mm)))
+
+# Inner layers (L3/L6 only): stripline -> 0.157 mm trace / 0.200 mm gap
+(rule "Diff100R width inner"
+	(layer "inner")
+	(condition "A.NetClass == 'Diff_100R'")
+	(constraint track_width (min 0.135mm) (opt 0.157mm) (max 0.18mm)))
+
+(rule "Diff100R gap"
+	(condition "A.NetClass == 'Diff_100R'")
+	(constraint diff_pair_gap (min 0.17mm) (opt 0.20mm) (max 0.30mm)))
+
+# ---------- 50 ohm single-ended high-speed nets (net class SE_50R) ----------
+# RMII data/clock (MCU side and PHY side of the 10 ohm series resistors), 25 MHz PHY clock, QSPI flash bus.
+# Outer layers (L1/L8): microstrip -> 0.122 mm
+(rule "SE50R width outer"
+	(layer "outer")
+	(condition "A.NetClass == 'SE_50R'")
+	(constraint track_width (min 0.10mm) (opt 0.122mm) (max 0.14mm)))
+
+# Inner layers (L3 stripline, 0.3 mm core above / 0.21 mm prepreg below) -> 0.213 mm
+(rule "SE50R width inner"
+	(layer "inner")
+	(condition "A.NetClass == 'SE_50R'")
+	(constraint track_width (min 0.18mm) (opt 0.213mm) (max 0.24mm)))
+
+# Allow neck-down inside the 0.65 mm pitch BGA breakout (U1301); keep the window above JLCPCB's 0.09 mm minimum.
+# Later rules take precedence, so this must stay after the two rules above.
+(rule "SE50R neck-down in BGA"
+	(condition "A.NetClass == 'SE_50R' && A.insideCourtyard('U1301')")
+	(constraint track_width (min 0.09mm) (max 0.14mm)))
