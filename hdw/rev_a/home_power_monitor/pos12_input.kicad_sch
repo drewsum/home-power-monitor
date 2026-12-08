@@ -6713,7 +6713,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d37d9c1-71b6-414b-9faf-9ce4bc85a606")
-		(property "Reference" "C?"
+		(property "Reference" "C205"
 			(at 104.775 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6832,7 +6832,7 @@
 		(instances
 			(project "home_power_monitor"
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/3e05943e-45b8-4f01-8b93-032559baee96"
-					(reference "C?")
+					(reference "C205")
 					(unit 1)
 				)
 			)
