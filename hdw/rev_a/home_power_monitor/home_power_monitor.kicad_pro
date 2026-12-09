@@ -872,7 +872,7 @@
         "uuid": "011255fd-ec8d-4a71-97cb-a26809b169e1"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR828,TP801",
     "variants": [
       {
         "name": "Development"
