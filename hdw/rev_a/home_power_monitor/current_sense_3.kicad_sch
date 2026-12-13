@@ -1858,6 +1858,16 @@
 		)
 		(uuid "ffe1cea7-3b03-4dec-81e7-3494624cba93")
 	)
+	(label "CS3_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48d018e7-d50a-4339-a787-23bb31bee414")
+	)
 	(label "CS3_IN+"
 		(at 109.22 87.63 0)
 		(effects

@@ -1878,6 +1878,16 @@
 		)
 		(uuid "43dafc68-4362-45a9-9d24-e68267855d65")
 	)
+	(label "CS16_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56d715af-d9e7-4afe-b2df-3ffaa87c0bc9")
+	)
 	(label "CT16_IN+"
 		(at 72.39 87.63 0)
 		(effects

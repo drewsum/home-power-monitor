@@ -2330,6 +2330,16 @@
 		)
 		(uuid "868e04bd-c4f0-4f99-868d-e5bd5d6e9375")
 	)
+	(label "VS_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f2d6905-640c-4ac3-94d0-a07b5def11b4")
+	)
 	(label "VT_IN+"
 		(at 72.39 87.63 0)
 		(effects

@@ -1878,6 +1878,16 @@
 		)
 		(uuid "1e77db18-b64b-41d4-b020-0d2c180c2157")
 	)
+	(label "CS10_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3bb26af4-90bf-4cf1-b7af-4606ed253f0d")
+	)
 	(label "CT10_IN+"
 		(at 72.39 87.63 0)
 		(effects

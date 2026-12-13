@@ -1868,6 +1868,16 @@
 		)
 		(uuid "2fa1d7a5-38f4-43b9-8246-75c71c803ff4")
 	)
+	(label "CS19_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7585bf81-0d94-4b56-8d1e-1834ce75c635")
+	)
 	(label "CS19_IN+"
 		(at 109.22 87.63 0)
 		(effects

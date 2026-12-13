@@ -1898,6 +1898,16 @@
 		)
 		(uuid "6c792a34-cfe1-4a4b-a300-3a2946496d39")
 	)
+	(label "CS17_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a76515e7-a690-4171-931d-093fb6ae85de")
+	)
 	(label "CS17_IN+"
 		(at 109.22 87.63 0)
 		(effects

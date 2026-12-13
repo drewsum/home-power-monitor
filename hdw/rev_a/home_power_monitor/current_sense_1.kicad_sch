@@ -1898,6 +1898,16 @@
 		)
 		(uuid "8f847f0a-422c-462f-947f-083dead32b88")
 	)
+	(label "CS1_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97d05abc-4e3c-4803-b3bf-6e4dd39e3697")
+	)
 	(label "CT1_IN-"
 		(at 72.39 95.25 0)
 		(effects

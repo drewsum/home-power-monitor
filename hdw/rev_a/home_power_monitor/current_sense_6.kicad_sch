@@ -1908,6 +1908,16 @@
 		)
 		(uuid "97a1f5f5-959c-47ca-8bb5-3005f4263eb4")
 	)
+	(label "CS6_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb3bebc6-7b1c-4a7a-accd-e9fabe3cd66e")
+	)
 	(global_label "Current_Sense_Enable"
 		(shape input)
 		(at 189.23 78.74 0)

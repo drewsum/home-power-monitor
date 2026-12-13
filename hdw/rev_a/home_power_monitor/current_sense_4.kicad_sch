@@ -1898,6 +1898,16 @@
 		)
 		(uuid "7cadf0a4-262e-446c-b494-9079f56b875d")
 	)
+	(label "CS4_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7332e28-a34a-43e8-93d0-7282c1dd3428")
+	)
 	(label "CS4_IN+"
 		(at 109.22 87.63 0)
 		(effects

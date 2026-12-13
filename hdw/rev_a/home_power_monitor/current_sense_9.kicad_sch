@@ -1858,6 +1858,16 @@
 		)
 		(uuid "f7df714d-9b82-403d-a02c-7ab12587ec20")
 	)
+	(label "CS9_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32ac890b-c5c5-4a94-af5b-8230c30e7b67")
+	)
 	(label "CT9_IN+"
 		(at 72.39 87.63 0)
 		(effects

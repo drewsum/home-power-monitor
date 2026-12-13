@@ -1868,6 +1868,16 @@
 		)
 		(uuid "18063c55-e974-4cf4-92cf-bdf9585e9f46")
 	)
+	(label "CS15_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33fd0e37-6dc4-476d-be1e-c646bd95f41b")
+	)
 	(label "CT15_IN-"
 		(at 72.39 95.25 0)
 		(effects

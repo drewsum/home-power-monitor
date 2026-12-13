@@ -1908,6 +1908,16 @@
 		)
 		(uuid "9fe03b2b-d01e-4260-a4e6-aa4e0492815f")
 	)
+	(label "CS20_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af1e89a3-2503-419e-a44f-160a8d98fb62")
+	)
 	(global_label "CURRENT_SENSE_20"
 		(shape output)
 		(at 238.76 88.9 0)

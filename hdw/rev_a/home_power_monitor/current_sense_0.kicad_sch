@@ -1898,6 +1898,16 @@
 		)
 		(uuid "b4669684-888a-4b36-939a-d26894998b20")
 	)
+	(label "CS0_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bad0e9e1-166a-4d98-bfac-0a128a0dd3d3")
+	)
 	(label "CT0_IN+"
 		(at 72.39 87.63 0)
 		(effects

@@ -1858,6 +1858,16 @@
 		)
 		(uuid "fceef17d-5236-4340-adad-333a58ee2223")
 	)
+	(label "CS5_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ffda98c-53eb-499b-a680-6db28e50599a")
+	)
 	(label "CS5_IN+"
 		(at 109.22 87.63 0)
 		(effects

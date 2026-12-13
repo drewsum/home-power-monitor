@@ -1898,6 +1898,16 @@
 		)
 		(uuid "bdc08803-0c22-4230-9791-c14b0c8b4892")
 	)
+	(label "CS11_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8144153-e9bc-42d7-8cd9-484b7218483c")
+	)
 	(label "CT11_IN+"
 		(at 72.39 87.63 0)
 		(effects

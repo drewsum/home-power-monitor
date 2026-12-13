@@ -1868,6 +1868,16 @@
 		)
 		(uuid "08fb1a1a-5999-434c-82be-ae860bff6099")
 	)
+	(label "CS13_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1990ff3b-584a-4950-a112-040aa407f432")
+	)
 	(label "CS13_VFG"
 		(at 190.5 99.06 0)
 		(effects

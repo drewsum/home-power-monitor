@@ -1868,6 +1868,16 @@
 		)
 		(uuid "150513e0-5849-4073-813f-3831d828b3e8")
 	)
+	(label "CS2_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28979246-32c0-473e-ac14-e990267188c3")
+	)
 	(label "CS2_VFG"
 		(at 190.5 99.06 0)
 		(effects

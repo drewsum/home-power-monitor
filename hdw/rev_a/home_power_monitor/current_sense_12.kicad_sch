@@ -1878,6 +1878,16 @@
 		)
 		(uuid "805f2206-eedd-417c-9efb-c20259bca8cb")
 	)
+	(label "CS12_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8cb4a855-1d35-44fb-bbb6-b4dd93b56fad")
+	)
 	(label "CS12_IN+"
 		(at 109.22 87.63 0)
 		(effects

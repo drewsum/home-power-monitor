@@ -1908,6 +1908,16 @@
 		)
 		(uuid "7db1bfc0-cf07-4b90-9506-50d03a1f647c")
 	)
+	(label "CS21_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a212d368-339d-46a5-9676-0048ef9f7d1e")
+	)
 	(global_label "CURRENT_SENSE_21"
 		(shape output)
 		(at 238.76 88.9 0)

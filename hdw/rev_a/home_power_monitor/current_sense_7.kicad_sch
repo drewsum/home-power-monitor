@@ -1858,6 +1858,16 @@
 		)
 		(uuid "f9e8d4cc-c623-4709-ac5d-1718ee6c913b")
 	)
+	(label "CS7_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ecbd066-158d-4f98-9221-c0163043c535")
+	)
 	(label "CT7_IN-"
 		(at 72.39 95.25 0)
 		(effects

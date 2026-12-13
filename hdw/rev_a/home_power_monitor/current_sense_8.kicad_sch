@@ -1888,6 +1888,16 @@
 		)
 		(uuid "b63239be-cf90-4945-a3d9-595624f098a0")
 	)
+	(label "CS8_VOUT"
+		(at 190.5 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8f05fef-37ac-476f-ba78-3ca78f6bcb3e")
+	)
 	(label "CS8_IN-"
 		(at 109.22 90.17 0)
 		(effects
