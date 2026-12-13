@@ -2874,14 +2874,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "03734c42-37ae-4f17-97f9-7357f08cf953")
-		(at 147.947 92.753 -90)
+		(at 143.847 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2703"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "89ccd986-fb7c-4976-806b-882bb2a1a9ea")
+			(uuid "b0002fd9-f77c-4bfe-92ae-d5dc607adb24")
 			(effects
 				(font
 					(size 1 1)
@@ -2892,7 +2892,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "18e18205-45d8-4f8d-af94-558a50b2d89f")
+			(uuid "32cb225e-e3cf-4b65-99bc-cb4562336714")
 			(effects
 				(font
 					(size 1 1)
@@ -2904,7 +2904,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dbab4464-956d-4b82-9b3b-86963475a90e")
+			(uuid "5debe515-a5c9-466c-a0a6-c1f8127fc56b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2915,7 +2915,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d08e2e4a-6b39-4003-9bda-d4601fab7268")
+			(uuid "b48f47c6-4f8a-4823-84a0-8fdb2657aac6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4117,7 +4117,7 @@
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "f136371c-b320-49be-9d3b-c230aaed6586")
+			(uuid "4c7ea632-f1df-419b-b918-9755f924a134")
 			(effects
 				(font
 					(size 1 1)
@@ -4128,7 +4128,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "614a4b9d-a0b7-4ff5-88b6-378e84a188f1")
+			(uuid "de850834-14c4-43d1-aee2-9e7b275dc3b4")
 			(effects
 				(font
 					(size 1 1)
@@ -4140,7 +4140,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c0507036-d4eb-4765-b124-9f68cb7b28da")
+			(uuid "b9cde411-b07f-4d6a-adb6-830de2ed7817")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4151,7 +4151,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a1b210aa-11b5-4add-92bf-a32086ac99ac")
+			(uuid "131c9496-e92e-4d75-b0fd-bd9a1789edde")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6357,7 +6357,7 @@
 			(at 0 -1.5 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "7d933d22-be59-4e62-871f-f3c1d9d9ad4e")
+			(uuid "a6ff37b1-aa5d-4ce1-9126-4109cdc4201d")
 			(effects
 				(font
 					(size 1 1)
@@ -6368,7 +6368,7 @@
 		(property "Value" "10uF"
 			(at 0 1.75 90)
 			(layer "F.Fab")
-			(uuid "6ba928a2-a887-4643-9f28-0b9603b7bf17")
+			(uuid "68a4f75f-c625-4e03-b181-378dcac15d81")
 			(effects
 				(font
 					(size 1 1)
@@ -6380,7 +6380,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "42b83fd3-24fe-474e-b8d3-11933069365f")
+			(uuid "d71c3851-29d2-4c34-84e3-89210fd70b0e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6391,7 +6391,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2b22c969-d9f1-4c21-8540-d38ed6c6fe14")
+			(uuid "18713fae-2da8-4958-a999-cbb4c58e3c58")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7502,14 +7502,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "0bd0792d-d06a-46df-9068-3f34399f69dd")
-		(at 141.847 92.753 -90)
+		(at 140.847 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2403"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b4d9b40e-97e4-4aa0-86c4-dc0216ea283b")
+			(uuid "364527cd-113c-4286-843b-77721d9d50d0")
 			(effects
 				(font
 					(size 1 1)
@@ -7520,7 +7520,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "217f8d66-5678-4e52-b3c5-b00564da590f")
+			(uuid "31a14b56-829c-48fd-b515-da558c703c72")
 			(effects
 				(font
 					(size 1 1)
@@ -7532,7 +7532,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "63040f24-8d1c-4c50-92f0-41196928d7e0")
+			(uuid "ceb97172-d08f-4022-87cb-30f52cd181e3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7543,7 +7543,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1a7b367a-3152-4f38-b5bf-3a9c37805d29")
+			(uuid "7a00300b-256d-4d3f-abe8-8fcf0cb2a07e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8159,7 +8159,7 @@
 			(at 0 -2 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "2e980de9-47b1-48c9-95ee-2f76d3172513")
+			(uuid "25c232dc-e3a3-4fa2-abcf-0b232f73ed81")
 			(effects
 				(font
 					(size 1 1)
@@ -8170,7 +8170,7 @@
 		(property "Value" "TP"
 			(at 0 2 0)
 			(layer "F.Fab")
-			(uuid "f301bb3c-fa9c-4779-a006-e2b388d6cd42")
+			(uuid "a0315848-cbb6-47ee-ae9c-af9b123f014d")
 			(effects
 				(font
 					(size 1 1)
@@ -8182,7 +8182,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8cf37db5-665f-4769-8e15-bffbb41e5ef0")
+			(uuid "928135a5-3e83-4fd8-b8c6-ab890f0b7ccc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8193,7 +8193,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "648e4b4e-ccf1-46c7-8143-35702a6a0de2")
+			(uuid "9668edfa-620c-438b-a877-2241964dfe35")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9938,7 +9938,7 @@
 			(at 0 -2.45 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "2eb09d49-6bf7-4407-ac88-0bb4f1067fbb")
+			(uuid "13f4654a-5bb3-4bd8-9f37-055674c909cf")
 			(effects
 				(font
 					(size 1 1)
@@ -9949,7 +9949,7 @@
 		(property "Value" "ASE-8.000MHz"
 			(at 0 2.45 0)
 			(layer "F.Fab")
-			(uuid "57d82f3c-66eb-45da-a143-d1da78edf898")
+			(uuid "504e156f-e4d7-40b9-a833-1c63ad912dd8")
 			(effects
 				(font
 					(size 1 1)
@@ -9961,7 +9961,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e5fbd0ba-9764-4351-a213-4854cbfa43b2")
+			(uuid "4137e572-93c8-4e10-94c0-45adb3c04c5d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9972,7 +9972,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5f06b55f-b724-4eb9-995b-f3b889bfca28")
+			(uuid "9a265a66-1f28-4e6a-aa3f-39735fed874e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10793,14 +10793,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "172b0446-d1e1-4b7c-827c-49e8194a702e")
-		(at 139.847 92.753 -90)
+		(at 137.885 79.125 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C4303"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "817ab5ec-bafd-46fe-8e33-438386b9efdd")
+			(uuid "78a96c9f-76dd-4b21-a9c0-c44416e47c91")
 			(effects
 				(font
 					(size 1 1)
@@ -10811,7 +10811,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "fff34387-ba24-41b8-876b-42e7c19d7fe7")
+			(uuid "79548559-8ba0-49bf-b250-fbbeee487e08")
 			(effects
 				(font
 					(size 1 1)
@@ -10823,7 +10823,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6260a79f-ad9d-481b-b8d3-6252d438a982")
+			(uuid "f03a9a31-fcd9-40d1-88cb-4d89025bef2b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10834,7 +10834,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d5fb6028-e1ee-4fce-aa58-98057d2feb8f")
+			(uuid "b6ae3b73-f77d-46f5-a50e-98d164887c12")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11066,7 +11066,7 @@
 			(at 0 -2.8448 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "8030748a-c3cd-40ed-8d67-c4cd919cbbb6")
+			(uuid "584b521f-e1e8-4439-bc46-cad51c5c55f3")
 			(effects
 				(font
 					(size 1 1)
@@ -11077,7 +11077,7 @@
 		(property "Value" "ECS-327KE"
 			(at 0 2.8956 0)
 			(layer "F.Fab")
-			(uuid "b0f6fc9c-0087-44bb-9527-2460849d48da")
+			(uuid "c7028ca1-590a-4afe-86a5-e7ed5cdbee88")
 			(effects
 				(font
 					(size 1 1)
@@ -11089,7 +11089,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "236ad2b2-4aa8-4a88-8a4c-e52dfd95d098")
+			(uuid "17b8c10a-0baa-49e8-8aff-7b3de5d88a0f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11100,7 +11100,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f12c974d-1ee2-4655-9463-248612191b40")
+			(uuid "c74483d8-a9eb-45d0-91f6-c6dc808510f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18487,7 +18487,7 @@
 		(property "Reference" "U1301"
 			(at 0 -5.25 0)
 			(layer "F.SilkS")
-			(uuid "e1d83287-e791-4ab7-920d-37ace0b6a330")
+			(uuid "54881879-b243-4457-990a-9cde5e3d27fe")
 			(effects
 				(font
 					(size 1 1)
@@ -18498,7 +18498,7 @@
 		(property "Value" "PIC32MZ2048EFM100-I/GJX"
 			(at 0 5.25 0)
 			(layer "F.Fab")
-			(uuid "43b992ea-bc9c-46ae-92b7-f905a5b66eec")
+			(uuid "82d3d080-c1fd-4939-878c-d390913d3b1c")
 			(effects
 				(font
 					(size 1 1)
@@ -18511,7 +18511,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fabb3a85-7ca7-4f46-a1ff-5dd30a983504")
+			(uuid "84762f36-b705-457a-a57b-be4e45522bbd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18524,7 +18524,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b12dbae3-0ba7-4863-b1c6-616bfe44f7ac")
+			(uuid "eb6081d5-c198-401a-889f-9a7a392eba51")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22295,14 +22295,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "2ee58b86-c6ae-4b8c-a15c-56832a8cf16f")
-		(at 142.247 76.627 90)
+		(at 151.358375 83.422224)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2203"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "b38a8665-da48-4a8c-b632-69189e2e3f7e")
+			(uuid "66f09f25-1780-4e53-969e-4e9d75ad4414")
 			(effects
 				(font
 					(size 1 1)
@@ -22311,9 +22311,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 90)
+			(at 0 1.27 0)
 			(layer "F.Fab")
-			(uuid "01c511ad-937f-421a-8c62-0c61415a34f6")
+			(uuid "0d451093-da65-40e8-a8e3-00c1735a74fa")
 			(effects
 				(font
 					(size 1 1)
@@ -22322,10 +22322,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3381cf95-dd73-4a5b-99ce-a9a715eb4dc4")
+			(uuid "169fdf5f-63c3-48c8-81f0-0ce2f24752c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22333,10 +22333,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a6ca5fa1-1504-41e7-99e2-067fb9ce2815")
+			(uuid "37d61cbd-324e-41ae-999b-732fd306916d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22344,7 +22344,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -22357,7 +22357,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -22370,7 +22370,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -22383,7 +22383,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -22396,7 +22396,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -22421,16 +22421,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 -0.47)
-			(end -0.25 -0.47)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a8809ead-f6bb-43c7-a746-00446eb092ba")
-		)
-		(fp_line
 			(start -0.25 0.47)
 			(end 0.25 0.47)
 			(stroke
@@ -22441,14 +22431,14 @@
 			(uuid "03a1a207-8640-4474-ba1f-c3731038edf8")
 		)
 		(fp_line
-			(start -1 -0.4)
-			(end 1 -0.4)
+			(start 0.25 -0.47)
+			(end -0.25 -0.47)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "d72085ee-e2e5-4092-8811-84d90ce1befd")
+			(layer "F.SilkS")
+			(uuid "a8809ead-f6bb-43c7-a746-00446eb092ba")
 		)
 		(fp_line
 			(start -1 -0.4)
@@ -22461,14 +22451,14 @@
 			(uuid "1f751916-6f71-4c32-a697-1d13472aeed3")
 		)
 		(fp_line
-			(start 1 0.4)
+			(start -1 -0.4)
 			(end 1 -0.4)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "a8243aa8-a9e3-4423-94dd-4fe534fd75e4")
+			(uuid "d72085ee-e2e5-4092-8811-84d90ce1befd")
 		)
 		(fp_line
 			(start 1 0.4)
@@ -22481,14 +22471,14 @@
 			(uuid "c455c870-416b-41e9-bc3f-987f8d2d1bab")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
+			(start 1 0.4)
+			(end 1 -0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "2ae8cde8-8628-4cc7-bada-1734649c90be")
+			(layer "F.CrtYd")
+			(uuid "a8243aa8-a9e3-4423-94dd-4fe534fd75e4")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -22501,16 +22491,6 @@
 			(uuid "d7f729c4-4965-476b-bf04-d0cc162131aa")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "42c103d2-d746-4188-8656-6d6d9ff574bf")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end -0.5 -0.25)
 			(stroke
@@ -22520,8 +22500,28 @@
 			(layer "F.Fab")
 			(uuid "5048fe2c-1e3a-4351-abf1-fbe7a8609b86")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2ae8cde8-8628-4cc7-bada-1734649c90be")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "42c103d2-d746-4188-8656-6d6d9ff574bf")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.Fab")
 			(uuid "d37f2a47-6193-4702-99a6-fbef39af41be")
 			(effects
@@ -22532,7 +22532,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 90)
+			(at -0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "VOLTAGE_SENSE")
@@ -22540,7 +22540,7 @@
 			(uuid "be6d0f3c-34b9-499d-b6c2-d77b9e0e30e3")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 90)
+			(at 0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -23801,14 +23801,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "30f1c1c0-afec-40c9-92d9-9979aeb13505")
-		(at 149.247 76.627 90)
+		(at 151.358375 84.422224)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3303"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "00fe2771-78dd-4fb3-9fc5-c7eae0f65a2e")
+			(uuid "52c89a28-bdca-4d89-9f1e-0b9519e6e964")
 			(effects
 				(font
 					(size 1 1)
@@ -23817,9 +23817,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 90)
+			(at 0 1.27 0)
 			(layer "F.Fab")
-			(uuid "37a7d9d7-a05a-42a2-958f-69116808ed8e")
+			(uuid "08e04b92-9e1e-42e9-8ef2-d8bba6fdb34e")
 			(effects
 				(font
 					(size 1 1)
@@ -23828,10 +23828,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f2285eb8-0cf3-416f-810d-7aae14afa642")
+			(uuid "1e08297d-0875-4f4e-ad5c-2ea25c05a2fd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23839,10 +23839,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "97eb2a87-a012-46c0-9478-6598a459a994")
+			(uuid "a7beb236-ca1b-420e-9641-416fa0d59674")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23850,7 +23850,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -23863,7 +23863,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -23876,7 +23876,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -23889,7 +23889,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -23902,7 +23902,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -23927,16 +23927,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 -0.47)
-			(end -0.25 -0.47)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "0dd41381-0591-4ee1-a619-d6ffdf731175")
-		)
-		(fp_line
 			(start -0.25 0.47)
 			(end 0.25 0.47)
 			(stroke
@@ -23947,14 +23937,14 @@
 			(uuid "0fef6ebe-b867-4e1d-8019-a72f3c224879")
 		)
 		(fp_line
-			(start -1 -0.4)
-			(end 1 -0.4)
+			(start 0.25 -0.47)
+			(end -0.25 -0.47)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "8410ddbc-46a6-402c-a775-2b30ae3e9e55")
+			(layer "F.SilkS")
+			(uuid "0dd41381-0591-4ee1-a619-d6ffdf731175")
 		)
 		(fp_line
 			(start -1 -0.4)
@@ -23967,14 +23957,14 @@
 			(uuid "4e7520c2-3cb9-481f-bd7c-c3a82da9c723")
 		)
 		(fp_line
-			(start 1 0.4)
+			(start -1 -0.4)
 			(end 1 -0.4)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "e4a10f19-7f22-49b1-9b2d-9a4f0afa9c87")
+			(uuid "8410ddbc-46a6-402c-a775-2b30ae3e9e55")
 		)
 		(fp_line
 			(start 1 0.4)
@@ -23987,14 +23977,14 @@
 			(uuid "af167e6d-b621-44e9-a369-45b653dba106")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
+			(start 1 0.4)
+			(end 1 -0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "c896b7ec-0d86-45ef-add8-b9fc454956e2")
+			(layer "F.CrtYd")
+			(uuid "e4a10f19-7f22-49b1-9b2d-9a4f0afa9c87")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -24007,16 +23997,6 @@
 			(uuid "6d604007-4683-4f66-97b8-1d03d96a1fa2")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "22f5dffc-3122-45aa-a687-b446864f5a93")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end -0.5 -0.25)
 			(stroke
@@ -24026,8 +24006,28 @@
 			(layer "F.Fab")
 			(uuid "14f2ddb2-9306-46ed-8a0c-9c0fc96fc79e")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c896b7ec-0d86-45ef-add8-b9fc454956e2")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "22f5dffc-3122-45aa-a687-b446864f5a93")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.Fab")
 			(uuid "7ca9bff2-c2e5-47b2-8b55-ed162de169e3")
 			(effects
@@ -24038,7 +24038,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 90)
+			(at -0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_10")
@@ -24046,7 +24046,7 @@
 			(uuid "704994c1-a53d-4324-87e3-bbcff6afaefc")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 90)
+			(at 0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -24339,14 +24339,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "32caf280-a7c8-434c-a80f-09458c11f747")
-		(at 146.247 76.627 90)
+		(at 148.247 76.627 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3603"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a73cb2a5-cecd-4a08-9bf0-92e76d5f3297")
+			(uuid "8e3882ee-52e5-4988-85de-d6b820e15521")
 			(effects
 				(font
 					(size 1 1)
@@ -24357,7 +24357,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "c27ce2c7-ff0a-4aed-967c-6ffa1126b220")
+			(uuid "dd6bd99f-1eff-4276-a369-4ad4a19cee38")
 			(effects
 				(font
 					(size 1 1)
@@ -24369,7 +24369,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3dc9717e-dffe-4b89-b7d3-0b5e906fb9ed")
+			(uuid "4ffa71a5-72cd-49a0-a5dc-77692fc67662")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24380,7 +24380,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6b49ced8-cc47-483b-a689-5ff5e6e092c5")
+			(uuid "f324d457-8e13-4aec-91f6-96cd9a56251e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24607,14 +24607,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "33a4ff7e-7943-4ad6-9eb5-cb6ec44ecbfc")
-		(at 151.358375 84.422224)
+		(at 148.947 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3003"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5f22080c-3309-49a4-b59f-4a65750ff9d7")
+			(uuid "55b5e758-6a9c-4e56-bebe-63fa735493f4")
 			(effects
 				(font
 					(size 1 1)
@@ -24623,9 +24623,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 0)
+			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "f4c43c95-9822-4494-9f20-3564a8df580c")
+			(uuid "2a83f590-30a1-4a79-b9f3-f594bbcf77cb")
 			(effects
 				(font
 					(size 1 1)
@@ -24634,10 +24634,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a1021f24-0743-4d1b-8bd1-b2ae402ca231")
+			(uuid "225ab8f7-ad11-47da-b9a0-f4d541179489")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24645,10 +24645,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa352e5c-6c19-4746-b631-5f45c009b44f")
+			(uuid "4784733f-9056-43ca-81ac-f31020cd8cc7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24656,7 +24656,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24669,7 +24669,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24682,7 +24682,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24695,7 +24695,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24708,7 +24708,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -24753,26 +24753,6 @@
 			(uuid "24504767-7645-41ff-8636-dadbeab7f236")
 		)
 		(fp_line
-			(start -1 -0.4)
-			(end -1 0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "5281e6c0-046c-4ae9-a067-f4fda7c7895e")
-		)
-		(fp_line
-			(start -1 -0.4)
-			(end 1 -0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "8b0efb3e-e2f5-4e39-b5b4-0ef5473efee2")
-		)
-		(fp_line
 			(start 1 0.4)
 			(end -1 0.4)
 			(stroke
@@ -24793,14 +24773,24 @@
 			(uuid "89d66881-d1ca-4341-b24d-307929e531b9")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end 0.5 -0.25)
+			(start -1 -0.4)
+			(end -1 0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "ce01613a-0681-4a74-a3a1-6a740e46ecfa")
+			(layer "F.CrtYd")
+			(uuid "5281e6c0-046c-4ae9-a067-f4fda7c7895e")
+		)
+		(fp_line
+			(start -1 -0.4)
+			(end 1 -0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8b0efb3e-e2f5-4e39-b5b4-0ef5473efee2")
 		)
 		(fp_line
 			(start -0.5 0.25)
@@ -24813,16 +24803,6 @@
 			(uuid "a3c17150-7536-4a97-8b13-d7d3a3be92ca")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "064d8baa-c1c8-4182-aaaf-c3c61a93160c")
-		)
-		(fp_line
 			(start 0.5 0.25)
 			(end -0.5 0.25)
 			(stroke
@@ -24832,8 +24812,28 @@
 			(layer "F.Fab")
 			(uuid "f946c262-8cdc-446b-bf85-38f0da008987")
 		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ce01613a-0681-4a74-a3a1-6a740e46ecfa")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "064d8baa-c1c8-4182-aaaf-c3c61a93160c")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.Fab")
 			(uuid "9286c6eb-cfe0-4a6b-b15f-d43febac6ea8")
 			(effects
@@ -24844,7 +24844,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0)
+			(at -0.55 0 270)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_7")
@@ -24852,7 +24852,7 @@
 			(uuid "15ee6a68-529d-4a73-b7a0-8d614a67e5b4")
 		)
 		(pad "2" smd rect
-			(at 0.55 0)
+			(at 0.55 0 270)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -32627,14 +32627,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "40d564e2-4b5e-4969-91d5-097ca8e8407e")
-		(at 142.847 92.753 -90)
+		(at 141.847 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2503"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "4cd4a8fa-a17e-4c78-aa5e-0ca623f372b8")
+			(uuid "2be64d28-d641-44fc-8111-b888800baec9")
 			(effects
 				(font
 					(size 1 1)
@@ -32645,7 +32645,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "fd4e608d-ba49-45cc-8d27-792a94fddf73")
+			(uuid "9842000a-c9ad-4d61-86d3-7994398e6ad1")
 			(effects
 				(font
 					(size 1 1)
@@ -32657,7 +32657,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c14a1832-0ead-49ca-b11a-10f7a5d9f809")
+			(uuid "ef17e07c-d6fc-40e0-b8cf-92220a4e9352")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32668,7 +32668,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f20b538-b39d-49f9-aa73-d2dba721f081")
+			(uuid "338bfe15-9846-4b03-b242-d279da135da8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33540,7 +33540,7 @@
 			(at 0 -1.35 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e377fa32-9230-4299-922a-4bee2627ace1")
+			(uuid "a1b7e6aa-5d94-445d-b088-509a81ff36c7")
 			(effects
 				(font
 					(size 1 1)
@@ -33551,7 +33551,7 @@
 		(property "Value" "10k"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(uuid "ece482db-36f2-4b0b-9e09-c357436831f8")
+			(uuid "b3bee4f3-ebf1-4b62-8166-95e4d3b49bba")
 			(effects
 				(font
 					(size 1 1)
@@ -33563,7 +33563,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "61d2a411-84f7-499e-b49a-15d7107e8144")
+			(uuid "19a90f58-b0ba-41ab-94f0-030c8f284b41")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33574,7 +33574,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a09ae9f9-0d67-4a7b-b094-d02720010060")
+			(uuid "c048d872-f9ad-4a00-ae29-dc4948a54d83")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42741,7 +42741,7 @@
 			(at 0 -1.8 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "67399b16-918b-42cc-85ac-50cae81a5bb4")
+			(uuid "2b073299-30e6-47cd-9f17-0f918b83a46c")
 			(effects
 				(font
 					(size 1 1)
@@ -42752,7 +42752,7 @@
 		(property "Value" "220"
 			(at 0 1.8 0)
 			(layer "F.Fab")
-			(uuid "e26c07c3-e710-420d-9d2b-e41122d47590")
+			(uuid "7fc1158d-6e7f-48a1-8b6c-c23342af36e1")
 			(effects
 				(font
 					(size 1 1)
@@ -42764,7 +42764,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8d2bc0a2-8050-4d86-a5b0-91bba13f76b9")
+			(uuid "cfd267a7-c057-4d33-a808-5bf4c906d7e4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42775,7 +42775,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0190be93-9333-4064-8432-c769b3809fee")
+			(uuid "917c463c-dd78-497d-90b0-e6381813b51b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46015,14 +46015,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "5e615785-f238-49f3-9d02-ca93966b968c")
-		(at 148.947 92.753 -90)
+		(at 146.947 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2803"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "9a80ec26-a132-4046-ba2d-aa9c92f1f796")
+			(uuid "f751c115-c95d-4fe3-bc75-7e9e5cd6ea51")
 			(effects
 				(font
 					(size 1 1)
@@ -46033,7 +46033,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "42e91133-50d6-4bde-9651-07a8850508c3")
+			(uuid "a09d6185-219b-430d-aa5b-e778174e68ca")
 			(effects
 				(font
 					(size 1 1)
@@ -46045,7 +46045,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9650e151-7c61-4797-89e7-a8949a6a0cf9")
+			(uuid "9d517d46-e009-47e4-b6f8-bcae416a9f18")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46056,7 +46056,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "99e5ff9c-d938-4151-95e0-701da2e22f83")
+			(uuid "1828475a-c9a9-4771-8340-6ff853f73a59")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49519,14 +49519,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "6673cb69-207b-4dd3-891e-e7b2abbe2dd9")
-		(at 137.885 78.125 180)
+		(at 139.847 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2303"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "92603f71-e7de-4f1a-b44e-9f03659c1805")
+			(uuid "3cc94176-f888-4c7c-8525-be4b127ec6ca")
 			(effects
 				(font
 					(size 1 1)
@@ -49535,9 +49535,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 0)
+			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "dc3799f9-9c06-4731-b34d-d7598f213999")
+			(uuid "5d91dc40-922b-433e-a470-deac3680ad47")
 			(effects
 				(font
 					(size 1 1)
@@ -49546,10 +49546,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5b74b3fd-8c7b-4be3-b86a-89d343fb9115")
+			(uuid "5acfe186-f59f-4818-b9cb-6a4380c162e7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49557,10 +49557,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eb5d313a-27a9-4131-8649-7b5c3741e440")
+			(uuid "62c3eea1-41da-4c8a-bb9e-99b08d338781")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49568,7 +49568,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49581,7 +49581,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49594,7 +49594,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49607,7 +49607,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49620,7 +49620,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -49645,16 +49645,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 -0.47)
-			(end -0.25 -0.47)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "5dd8e906-8f12-4684-9abc-1b61b85c77a0")
-		)
-		(fp_line
 			(start -0.25 0.47)
 			(end 0.25 0.47)
 			(stroke
@@ -49665,14 +49655,14 @@
 			(uuid "c565f0fa-0339-48e1-8fe9-c43fa4f91db5")
 		)
 		(fp_line
-			(start 1 0.4)
-			(end 1 -0.4)
+			(start 0.25 -0.47)
+			(end -0.25 -0.47)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "49deb804-6473-46ab-997f-3829b3b47f31")
+			(layer "F.SilkS")
+			(uuid "5dd8e906-8f12-4684-9abc-1b61b85c77a0")
 		)
 		(fp_line
 			(start 1 0.4)
@@ -49685,14 +49675,14 @@
 			(uuid "873eb945-a9da-43a4-ac87-223e294826f4")
 		)
 		(fp_line
-			(start -1 -0.4)
+			(start 1 0.4)
 			(end 1 -0.4)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "559a5c0e-b75f-4d04-9825-7eac45785e7c")
+			(uuid "49deb804-6473-46ab-997f-3829b3b47f31")
 		)
 		(fp_line
 			(start -1 -0.4)
@@ -49705,24 +49695,14 @@
 			(uuid "69062811-b9bc-4a07-9b23-1ca925f1da2b")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
+			(start -1 -0.4)
+			(end 1 -0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "a7e2bdc9-a22a-4a55-9121-3b9fc4858e4a")
-		)
-		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "b97d8496-5607-440c-b07b-fd176f3bdc7d")
+			(layer "F.CrtYd")
+			(uuid "559a5c0e-b75f-4d04-9825-7eac45785e7c")
 		)
 		(fp_line
 			(start -0.5 0.25)
@@ -49735,6 +49715,16 @@
 			(uuid "dbc3d38c-20e5-425d-91d7-299839527b3d")
 		)
 		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a7e2bdc9-a22a-4a55-9121-3b9fc4858e4a")
+		)
+		(fp_line
 			(start -0.5 -0.25)
 			(end 0.5 -0.25)
 			(stroke
@@ -49744,8 +49734,18 @@
 			(layer "F.Fab")
 			(uuid "fe86f367-5ef3-40a6-a8bc-7cb9f9a63ef7")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b97d8496-5607-440c-b07b-fd176f3bdc7d")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.Fab")
 			(uuid "35281fc7-3f02-469f-9d4a-bfa3110f0280")
 			(effects
@@ -49756,7 +49756,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 180)
+			(at -0.55 0 270)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_0")
@@ -49764,7 +49764,7 @@
 			(uuid "7d24930f-8b8c-4102-ba4b-b5b656dd4f4b")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 180)
+			(at 0.55 0 270)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -54093,7 +54093,7 @@
 			(at 0 -1.35 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "694a0256-1a11-4100-aa4d-877180012975")
+			(uuid "0493ff80-8a22-4adc-88c1-a79bfa5020a8")
 			(effects
 				(font
 					(size 1 1)
@@ -54104,7 +54104,7 @@
 		(property "Value" "10"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(uuid "4951b288-0d66-419c-848b-8617597abfe6")
+			(uuid "53fe9d9e-21a3-4432-b657-573414a637cf")
 			(effects
 				(font
 					(size 1 1)
@@ -54116,7 +54116,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f68d288f-3a30-4e5c-a79f-08f07704eced")
+			(uuid "849923aa-5e64-4354-adb2-eeebf69b5c0d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -54127,7 +54127,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2e19275f-d56f-4f0d-b354-f14e998c0ff4")
+			(uuid "04c71b5e-15bf-4768-9f66-89d82055a657")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -54342,14 +54342,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "72edd84a-acd5-40b1-a220-2f34b27066d8")
-		(at 137.885 79.125 180)
+		(at 145.247 76.627 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3903"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "78becd5e-f96d-426c-bd15-41ae73600778")
+			(uuid "f57935bc-4c09-4a53-9fcb-424cd2ee3514")
 			(effects
 				(font
 					(size 1 1)
@@ -54358,9 +54358,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 0)
+			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "20281f7a-aed6-4361-9a5d-f122776edf6c")
+			(uuid "e9002c40-7d98-4ed6-a1c9-b33e76dd4c3e")
 			(effects
 				(font
 					(size 1 1)
@@ -54369,10 +54369,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b10ad291-7325-48a7-996d-38ea9c382b6c")
+			(uuid "e1b44447-468d-4d18-9453-9b5a783ba8f4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -54380,10 +54380,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ffb412f2-0966-4314-8d3a-d2ecdb001503")
+			(uuid "7cf984b5-3434-4f5b-8d88-c4867c15b756")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -54391,7 +54391,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -54404,7 +54404,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -54417,7 +54417,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -54430,7 +54430,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -54443,7 +54443,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -54488,26 +54488,6 @@
 			(uuid "ef102b70-e9b7-4d70-9042-4f7dfeba01b9")
 		)
 		(fp_line
-			(start 1 0.4)
-			(end 1 -0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "784d5db3-2470-4f17-8e14-2b3aa97a47cf")
-		)
-		(fp_line
-			(start 1 0.4)
-			(end -1 0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "bc8b363b-77fd-4d79-bb83-5f757e0017a3")
-		)
-		(fp_line
 			(start -1 -0.4)
 			(end 1 -0.4)
 			(stroke
@@ -54528,14 +54508,24 @@
 			(uuid "4d06d18f-c8de-454e-aeca-2d3eb2e01f63")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
+			(start 1 0.4)
+			(end 1 -0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "e4912888-08b5-42cf-b855-58163c403d20")
+			(layer "F.CrtYd")
+			(uuid "784d5db3-2470-4f17-8e14-2b3aa97a47cf")
+		)
+		(fp_line
+			(start 1 0.4)
+			(end -1 0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bc8b363b-77fd-4d79-bb83-5f757e0017a3")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -54548,16 +54538,6 @@
 			(uuid "e9a5bcf5-63eb-4b99-b69e-6cfdb652e048")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end -0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "af8457c4-12f0-4bbd-953d-fd47e071266d")
-		)
-		(fp_line
 			(start -0.5 -0.25)
 			(end 0.5 -0.25)
 			(stroke
@@ -54567,8 +54547,28 @@
 			(layer "F.Fab")
 			(uuid "fd8dcdec-bb0b-4052-891f-963a2f440afd")
 		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e4912888-08b5-42cf-b855-58163c403d20")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "af8457c4-12f0-4bbd-953d-fd47e071266d")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.Fab")
 			(uuid "7b3b9374-8915-4815-bb47-7aa5c1cba10a")
 			(effects
@@ -54579,7 +54579,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 180)
+			(at -0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_16")
@@ -54587,7 +54587,7 @@
 			(uuid "4206d60c-eb7c-4a6c-9566-405bd5309460")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 180)
+			(at 0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -55660,14 +55660,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "758e9f3e-1ae7-4a22-b1f4-c8732c50f2df")
-		(at 148.247 76.627 90)
+		(at 151.358375 86.422224)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3103"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ad2dcd0a-6ee0-4cb8-bb31-23e287fe4d65")
+			(uuid "a09aee0c-0d36-4553-ae43-11fb32af981d")
 			(effects
 				(font
 					(size 1 1)
@@ -55676,9 +55676,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 90)
+			(at 0 1.27 0)
 			(layer "F.Fab")
-			(uuid "ed923e52-4c6c-48bb-918e-00dac8ee0fe8")
+			(uuid "36c347f1-3e6b-4f05-a240-8a6c41e310aa")
 			(effects
 				(font
 					(size 1 1)
@@ -55687,10 +55687,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a1d7466-ebd8-4b09-a4fa-0d309df646c0")
+			(uuid "3be76d03-f2a0-4ae6-b182-c90e6b381567")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55698,10 +55698,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9635f52d-0bd6-4016-a0a0-4b86929c9103")
+			(uuid "77d85dfb-70ae-4f9f-ac52-52195279243f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -55709,7 +55709,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55722,7 +55722,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55735,7 +55735,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55748,7 +55748,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55761,7 +55761,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -55786,16 +55786,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 -0.47)
-			(end -0.25 -0.47)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "20501ddb-411e-4023-9b4d-04086629c2e8")
-		)
-		(fp_line
 			(start -0.25 0.47)
 			(end 0.25 0.47)
 			(stroke
@@ -55806,14 +55796,14 @@
 			(uuid "7baa527c-046a-4cfd-a29d-8e4acfc3c1c4")
 		)
 		(fp_line
-			(start -1 -0.4)
-			(end 1 -0.4)
+			(start 0.25 -0.47)
+			(end -0.25 -0.47)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "29cf22e5-7f21-42e3-90d1-82ed9af08a54")
+			(layer "F.SilkS")
+			(uuid "20501ddb-411e-4023-9b4d-04086629c2e8")
 		)
 		(fp_line
 			(start -1 -0.4)
@@ -55826,14 +55816,14 @@
 			(uuid "04b37469-569e-4165-b068-a7654c5d81bc")
 		)
 		(fp_line
-			(start 1 0.4)
+			(start -1 -0.4)
 			(end 1 -0.4)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "5207470a-b4b6-4863-89b5-5f890457ced4")
+			(uuid "29cf22e5-7f21-42e3-90d1-82ed9af08a54")
 		)
 		(fp_line
 			(start 1 0.4)
@@ -55846,14 +55836,14 @@
 			(uuid "c6701d2d-e988-40e0-8c0a-67938a98441a")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
+			(start 1 0.4)
+			(end 1 -0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "fc41537b-b12c-4103-ab8f-4b656c3dc56c")
+			(layer "F.CrtYd")
+			(uuid "5207470a-b4b6-4863-89b5-5f890457ced4")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -55866,16 +55856,6 @@
 			(uuid "ec4a6c04-9668-4832-83e7-d733a7bc81a9")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "16df0d5e-5a9b-496c-8916-20563f060467")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end -0.5 -0.25)
 			(stroke
@@ -55885,8 +55865,28 @@
 			(layer "F.Fab")
 			(uuid "ad630b1a-aeef-45b9-9e8d-c4456c95eada")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fc41537b-b12c-4103-ab8f-4b656c3dc56c")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "16df0d5e-5a9b-496c-8916-20563f060467")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.Fab")
 			(uuid "24b01012-59a5-45bb-9b26-57c064511aab")
 			(effects
@@ -55897,7 +55897,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 90)
+			(at -0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_8")
@@ -55905,7 +55905,7 @@
 			(uuid "6416e2f6-5310-4bfb-a279-9456bf8db069")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 90)
+			(at 0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -56799,14 +56799,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "78bb6a88-b54e-4aba-a4a5-8cbb64683d9f")
-		(at 145.247 76.627 90)
+		(at 146.247 76.627 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3803"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "51012317-488a-491e-adad-f60839c69d2b")
+			(uuid "1eca005f-35a4-4e12-bcf5-46f58d5ee4c2")
 			(effects
 				(font
 					(size 1 1)
@@ -56817,7 +56817,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "47173811-427f-477b-abbf-be295107350b")
+			(uuid "e52a2a22-228a-4549-9e19-4c7f8a2a6e9c")
 			(effects
 				(font
 					(size 1 1)
@@ -56829,7 +56829,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d15bdcd1-e6d2-45f9-b902-08c53498cc57")
+			(uuid "c51adf7d-d68d-4823-9a7e-089f21f331b2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -56840,7 +56840,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b766593c-cdb6-4702-93b0-346f7f192a4f")
+			(uuid "35b986a8-9876-4c90-adcb-ff32dd8a863c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -61130,14 +61130,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "7e619a59-492c-4383-9668-2d43d063233f")
-		(at 143.847 92.753 -90)
+		(at 142.247 76.627 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C4103"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e9347f03-b4cb-46fd-9a8f-5221af632950")
+			(uuid "9f679227-7475-43c6-9331-736ea68552ac")
 			(effects
 				(font
 					(size 1 1)
@@ -61148,7 +61148,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "e88373e7-8145-4d20-9991-6ccdd4a46920")
+			(uuid "3513194f-c85a-4590-9371-f113cf3a9ef7")
 			(effects
 				(font
 					(size 1 1)
@@ -61160,7 +61160,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba100c77-be9b-4a7d-9e69-1853113354df")
+			(uuid "6de0ebee-c4ac-4793-a8ae-ce93a4603cec")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -61171,7 +61171,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8cb7ac4c-8319-425e-a47c-8ba663b55a45")
+			(uuid "223fd0e7-ce54-43cd-8a95-fdf2037cb620")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -61179,7 +61179,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -61192,7 +61192,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -61205,7 +61205,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -61218,7 +61218,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -61231,7 +61231,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -61256,16 +61256,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 0.47)
-			(end 0.25 0.47)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "ee27d7a4-4c53-400a-8e68-d5820ee6defb")
-		)
-		(fp_line
 			(start 0.25 -0.47)
 			(end -0.25 -0.47)
 			(stroke
@@ -61276,34 +61266,14 @@
 			(uuid "25631df9-9022-48ae-b657-e5ebfb929f85")
 		)
 		(fp_line
-			(start 1 0.4)
-			(end -1 0.4)
+			(start -0.25 0.47)
+			(end 0.25 0.47)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "bd250be0-55d1-4cdd-9dbb-5e486f4c15f8")
-		)
-		(fp_line
-			(start 1 0.4)
-			(end 1 -0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "9aae0ef2-9fc9-4d7b-b300-372eb3da9054")
-		)
-		(fp_line
-			(start -1 -0.4)
-			(end -1 0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "7c7da506-b9bb-4da9-8385-967953baf17a")
+			(layer "F.SilkS")
+			(uuid "ee27d7a4-4c53-400a-8e68-d5820ee6defb")
 		)
 		(fp_line
 			(start -1 -0.4)
@@ -61316,24 +61286,44 @@
 			(uuid "1ca4501f-bdee-470f-9e1c-f8bb35827ee5")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end -0.5 -0.25)
+			(start -1 -0.4)
+			(end -1 0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "29835347-8bba-4bfd-805d-d9c2ab4a4a20")
+			(layer "F.CrtYd")
+			(uuid "7c7da506-b9bb-4da9-8385-967953baf17a")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
+			(start 1 0.4)
+			(end 1 -0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9aae0ef2-9fc9-4d7b-b300-372eb3da9054")
+		)
+		(fp_line
+			(start 1 0.4)
+			(end -1 0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bd250be0-55d1-4cdd-9dbb-5e486f4c15f8")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "910a9ed3-5df9-40b8-99f5-e8638711a847")
+			(uuid "856e327b-57aa-42ef-b46d-a39f621714e9")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -61346,14 +61336,24 @@
 			(uuid "30483fc5-ee16-468c-ab84-b2411058af4d")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
+			(start 0.5 0.25)
+			(end -0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "856e327b-57aa-42ef-b46d-a39f621714e9")
+			(uuid "910a9ed3-5df9-40b8-99f5-e8638711a847")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "29835347-8bba-4bfd-805d-d9c2ab4a4a20")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 -1.27 90)
@@ -61367,7 +61367,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 270)
+			(at -0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_18")
@@ -61375,7 +61375,7 @@
 			(uuid "9a48064d-53aa-43e6-b3c5-139d57e9d3c7")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 270)
+			(at 0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -66132,7 +66132,7 @@
 			(at 0 -1.8 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "89806144-c9be-4cd6-93b8-3dedc654f6a0")
+			(uuid "4e8c255d-4431-4b94-bdcb-b439902ce9f3")
 			(effects
 				(font
 					(size 1 1)
@@ -66143,7 +66143,7 @@
 		(property "Value" "220"
 			(at 0 1.8 90)
 			(layer "F.Fab")
-			(uuid "bafc1a7c-86b1-4eac-9add-9a33197833c4")
+			(uuid "231faad7-c5c6-4fd8-b988-a2bfd4a267ab")
 			(effects
 				(font
 					(size 1 1)
@@ -66155,7 +66155,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "79c8c68d-2973-4fb4-86f4-0eb594d9c982")
+			(uuid "a16a5b8d-751d-4708-9f04-edf20d5f5b7e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -66166,7 +66166,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "edf06153-e657-4c25-a247-667539c982cd")
+			(uuid "74143f29-8519-409c-86b3-ba2617d71133")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -70162,14 +70162,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "8d108acf-7c17-4e48-8f6e-1812e011bc5f")
-		(at 151.358375 85.422224)
+		(at 137.885 80.125)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C4403"
 			(at 0 -1.27 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "320e3e04-c566-4623-aa62-d3d1388b7d6e")
+			(uuid "94ea193e-a6de-4fa8-8e8c-6675002fc92e")
 			(effects
 				(font
 					(size 1 1)
@@ -70180,7 +70180,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 0)
 			(layer "F.Fab")
-			(uuid "50676508-badc-4d8c-87f6-fc3988f55211")
+			(uuid "d7e49904-8eda-456e-bf25-85bdfece7a83")
 			(effects
 				(font
 					(size 1 1)
@@ -70192,7 +70192,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "310edfe8-1590-4bf1-9a99-0590cf33c8fb")
+			(uuid "3ceaac1c-8f1b-4e5f-872e-e36522dd5b82")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -70203,7 +70203,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dcd16691-5032-43f8-9ee2-21295f7a6da5")
+			(uuid "da165571-2430-46d1-95c2-7015392e1ef4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -71357,7 +71357,7 @@
 		(property "Reference" "U1201"
 			(at 0 -1.8 0)
 			(layer "F.SilkS")
-			(uuid "03500add-4492-482b-b5a8-fdf77fc9e088")
+			(uuid "d674b2fe-58d9-4c9f-901f-d4d7b9aade99")
 			(effects
 				(font
 					(size 1 1)
@@ -71368,7 +71368,7 @@
 		(property "Value" "74LVC1G97"
 			(at 0 1.8 0)
 			(layer "F.Fab")
-			(uuid "614621af-79ec-4336-af69-5a3f4ab980b7")
+			(uuid "017eb40c-34a5-4b89-8629-3cecd93252aa")
 			(effects
 				(font
 					(size 1 1)
@@ -71380,7 +71380,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0957380b-1664-4dcb-a6c3-bfed78f8af78")
+			(uuid "a00661d1-16a3-4505-a156-36315eed9efc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -71391,7 +71391,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "42dd66e1-e450-4e96-a92b-412ee0da774b")
+			(uuid "5fd4c678-076a-4bbe-9a02-895814e76703")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -72920,7 +72920,7 @@
 			(at 0 -1.35 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a8b360a0-f5da-483d-b519-ecafdcbce87a")
+			(uuid "2aabf0c6-2b0f-4ca9-8df0-c014356b08af")
 			(effects
 				(font
 					(size 1 1)
@@ -72931,7 +72931,7 @@
 		(property "Value" "10k"
 			(at 0 1.45 90)
 			(layer "F.Fab")
-			(uuid "8bb5a7af-78a5-459b-94ea-8abb0d562426")
+			(uuid "9a28febc-df0f-4b91-b0e0-7ac36a29d3c6")
 			(effects
 				(font
 					(size 1 1)
@@ -72943,7 +72943,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aa50ab66-6157-4243-a327-7a4fb1882031")
+			(uuid "88dc68ae-c342-46a4-8fc2-a44de345d42c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -72954,7 +72954,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "74580f55-140b-42e4-adfe-f5c51d4ed192")
+			(uuid "8b7e8bbc-8ddf-46d0-9ce0-3afd51e70f9e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -76520,14 +76520,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "990caa61-52e4-4d8b-ae59-383bec748eb0")
-		(at 143.247 76.627 90)
+		(at 147.247 76.627 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3703"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "107d8a18-79d5-45f9-afc4-329831ca752e")
+			(uuid "5d966694-4b61-4b66-ab13-5e97a5ecdfd3")
 			(effects
 				(font
 					(size 1 1)
@@ -76538,7 +76538,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "6b9fd533-ca35-4076-afdb-3471b2c78ebe")
+			(uuid "6e2aa6ea-9055-47e4-9c3d-951841dc92ea")
 			(effects
 				(font
 					(size 1 1)
@@ -76550,7 +76550,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9bcddd9e-0e00-4b8a-bdac-4acdab1bf676")
+			(uuid "d96dc34c-6c94-43de-aa65-e8f3384933cf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -76561,7 +76561,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e006be60-ec01-4a93-b421-ae24b6ac5ece")
+			(uuid "e00579b1-461b-45c1-a128-3a0462d3dea3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77672,7 +77672,7 @@
 			(at 0 -1.8 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c8c22455-3bad-4cc8-9061-e7c33e81f1b9")
+			(uuid "1ad88e74-d901-4e87-b099-34ef7b92ff09")
 			(effects
 				(font
 					(size 1 1)
@@ -77683,7 +77683,7 @@
 		(property "Value" "220"
 			(at 0 1.8 0)
 			(layer "F.Fab")
-			(uuid "57113c90-ffd8-4db4-9fe8-413d4a7110c1")
+			(uuid "11c2f6cd-de55-4de5-8bfc-370e34438d33")
 			(effects
 				(font
 					(size 1 1)
@@ -77695,7 +77695,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "28993414-340a-46df-a74f-dc32d871c900")
+			(uuid "0ad84451-c557-4a21-9c21-f674cee59822")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -77706,7 +77706,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1245755c-e84b-4566-bcba-cca2f7e1f3f6")
+			(uuid "4253ec06-d17e-47f6-a991-003f1667e59c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -80894,14 +80894,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "a5651332-0f2d-4adb-9fd9-99643bd1da23")
-		(at 151.358375 86.422224)
+		(at 147.947 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2903"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5fe88609-aac1-4259-a03d-d99885c10e01")
+			(uuid "09e9fd77-8c59-4a3f-8a7a-66089f7c4b3d")
 			(effects
 				(font
 					(size 1 1)
@@ -80910,9 +80910,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 0)
+			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "f666044a-c551-483f-a06e-be2c27ed345f")
+			(uuid "b8b2d9fc-b56b-4abf-8f28-624bbbbde8fb")
 			(effects
 				(font
 					(size 1 1)
@@ -80921,10 +80921,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b19153c6-b1a0-4f04-b0f5-a31f8d5c7fcd")
+			(uuid "fae5e04a-15c6-4e62-ab74-21f419c81124")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -80932,10 +80932,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fc7a5300-2fa5-459c-a849-7597f8ba2955")
+			(uuid "4ff1188f-93a8-40c3-aca4-bbd9703b383b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -80943,7 +80943,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80956,7 +80956,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80969,7 +80969,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80982,7 +80982,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -80995,7 +80995,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -81040,26 +81040,6 @@
 			(uuid "6638620f-7c17-4282-b6de-b0612eb46772")
 		)
 		(fp_line
-			(start -1 -0.4)
-			(end -1 0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "278e14d2-72c5-42ab-93d3-d7a876e9d4ab")
-		)
-		(fp_line
-			(start -1 -0.4)
-			(end 1 -0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "d76c419c-69fc-487a-b348-0f3666e16ad9")
-		)
-		(fp_line
 			(start 1 0.4)
 			(end -1 0.4)
 			(stroke
@@ -81080,14 +81060,24 @@
 			(uuid "130324ce-c774-424a-95da-4d5cafeb503f")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end 0.5 -0.25)
+			(start -1 -0.4)
+			(end -1 0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "47201f42-cdb4-4464-a8b5-405dff8faef1")
+			(layer "F.CrtYd")
+			(uuid "278e14d2-72c5-42ab-93d3-d7a876e9d4ab")
+		)
+		(fp_line
+			(start -1 -0.4)
+			(end 1 -0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d76c419c-69fc-487a-b348-0f3666e16ad9")
 		)
 		(fp_line
 			(start -0.5 0.25)
@@ -81100,16 +81090,6 @@
 			(uuid "76a52fda-9da8-48da-a966-7044806e048c")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "0251f2db-483d-40f4-a1b5-df6f71d812ae")
-		)
-		(fp_line
 			(start 0.5 0.25)
 			(end -0.5 0.25)
 			(stroke
@@ -81119,8 +81099,28 @@
 			(layer "F.Fab")
 			(uuid "3d5537b4-1c0c-4f68-9e89-55e1e26684a4")
 		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "47201f42-cdb4-4464-a8b5-405dff8faef1")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0251f2db-483d-40f4-a1b5-df6f71d812ae")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.Fab")
 			(uuid "dceaf2dc-0b27-47dd-8753-144eb806ee0f")
 			(effects
@@ -81131,7 +81131,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0)
+			(at -0.55 0 270)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_6")
@@ -81139,7 +81139,7 @@
 			(uuid "76b0ecbf-a48f-4bce-ae3c-f7bbdadb2f32")
 		)
 		(pad "2" smd rect
-			(at 0.55 0)
+			(at 0.55 0 270)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -81799,7 +81799,7 @@
 			(at 0 -1.35 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "36f22ab2-837f-45e4-9117-095cc0acae00")
+			(uuid "2ad7bf9d-4514-476d-b9dc-77b1c9b8f89e")
 			(effects
 				(font
 					(size 1 1)
@@ -81810,7 +81810,7 @@
 		(property "Value" "10k"
 			(at 0 1.45 90)
 			(layer "F.Fab")
-			(uuid "c3f7bed4-556b-40f1-9cf3-d25ab8742fff")
+			(uuid "e434c921-3727-4579-a60b-87b8a6f70e20")
 			(effects
 				(font
 					(size 1 1)
@@ -81822,7 +81822,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0219bf97-affa-44f4-9bf7-3958e04ae8e4")
+			(uuid "db8e3e58-51e0-4d05-991a-15ec03aaf2fa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -81833,7 +81833,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2a0ccd7c-a295-499e-af55-98be9f604e3e")
+			(uuid "52d92dfb-e3e7-4d03-96a8-69b9d8bcf9b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -83497,14 +83497,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "ab426a47-f4e2-4427-a34e-3310960da801")
-		(at 146.947 92.753 -90)
+		(at 142.847 92.753 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C2603"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ee172ba1-32ea-4ba8-81fd-3d370ee2c7f0")
+			(uuid "701721e0-39e7-412f-b6d9-2c04f127e662")
 			(effects
 				(font
 					(size 1 1)
@@ -83515,7 +83515,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "692031fe-376d-41fa-97f3-426995607b56")
+			(uuid "ca13d1b3-3636-43d5-8650-4020adf14198")
 			(effects
 				(font
 					(size 1 1)
@@ -83527,7 +83527,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f450bd4a-301d-4227-bb00-38acdb088d5a")
+			(uuid "29563ce2-dd16-402e-bfb4-4d8842c41d09")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -83538,7 +83538,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "70a0b531-f6b1-47aa-96da-f46fcd8b4b57")
+			(uuid "7d73fdc4-50e5-4d81-ab58-9252b6fdc16a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -83772,7 +83772,7 @@
 			(at 0 -1.35 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "78cc0a5e-688c-4fcd-a0ff-104dae025bd3")
+			(uuid "5617397e-4755-4060-8710-30ec6a65710d")
 			(effects
 				(font
 					(size 1 1)
@@ -83783,7 +83783,7 @@
 		(property "Value" "1k"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(uuid "7332981f-8be9-4fb0-bab5-7fc783bec530")
+			(uuid "981b0960-3c8e-482a-9a4d-3396ebe55d2e")
 			(effects
 				(font
 					(size 1 1)
@@ -83795,7 +83795,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bc95a0ff-59d3-4b18-8810-e51c3c78cd99")
+			(uuid "1c031fe9-0b33-4525-965d-f890bed545ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -83806,7 +83806,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "66a4ef4d-eb39-4f47-9a30-7d38d18545d4")
+			(uuid "c38ff9e6-6ab2-46ed-be08-79c9f91e3736")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -84962,14 +84962,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "af32597b-05d9-4c05-8b3c-9441c061605a")
-		(at 147.247 76.627 90)
+		(at 151.358375 85.422224)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3203"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ae8e929c-cc18-44cf-add3-4882da97e3ba")
+			(uuid "309406df-a1af-44ea-8fdd-ca35032d07fb")
 			(effects
 				(font
 					(size 1 1)
@@ -84978,9 +84978,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 90)
+			(at 0 1.27 0)
 			(layer "F.Fab")
-			(uuid "dc67e3f9-ecae-4e1d-83a3-48eac3ea20a2")
+			(uuid "ac7beb50-085b-4e02-9889-86c09d3fb667")
 			(effects
 				(font
 					(size 1 1)
@@ -84989,10 +84989,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "53b91348-b471-47f8-877a-6af1bc05028c")
+			(uuid "cedc80b0-8e51-4377-b6b7-1b789e59189a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -85000,10 +85000,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3363e343-949e-4e94-af7b-b66795aa0293")
+			(uuid "33dd30e6-881d-495c-b2c5-1befd4db94d6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -85011,7 +85011,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -85024,7 +85024,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -85037,7 +85037,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -85050,7 +85050,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -85063,7 +85063,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -85088,16 +85088,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 -0.47)
-			(end -0.25 -0.47)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a54afc7d-b2b6-4762-9d57-e711776e71d8")
-		)
-		(fp_line
 			(start -0.25 0.47)
 			(end 0.25 0.47)
 			(stroke
@@ -85108,14 +85098,14 @@
 			(uuid "7755d302-bdd6-446d-bdf9-8b49cf64ac8a")
 		)
 		(fp_line
-			(start -1 -0.4)
-			(end 1 -0.4)
+			(start 0.25 -0.47)
+			(end -0.25 -0.47)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "9e230912-df18-4810-b9a1-42f8b781f289")
+			(layer "F.SilkS")
+			(uuid "a54afc7d-b2b6-4762-9d57-e711776e71d8")
 		)
 		(fp_line
 			(start -1 -0.4)
@@ -85128,14 +85118,14 @@
 			(uuid "cf3c714f-d06d-4ed4-9094-45658c73ec1e")
 		)
 		(fp_line
-			(start 1 0.4)
+			(start -1 -0.4)
 			(end 1 -0.4)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "fa16a751-3b62-4836-b7f5-3d2c096a0740")
+			(uuid "9e230912-df18-4810-b9a1-42f8b781f289")
 		)
 		(fp_line
 			(start 1 0.4)
@@ -85148,14 +85138,14 @@
 			(uuid "eef7fd59-f9d6-4709-9ce6-73cb0e97bfb3")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end 0.5 0.25)
+			(start 1 0.4)
+			(end 1 -0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "720b3d9e-9903-458c-9174-1f15f623d65d")
+			(layer "F.CrtYd")
+			(uuid "fa16a751-3b62-4836-b7f5-3d2c096a0740")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -85168,16 +85158,6 @@
 			(uuid "8445dfb2-463a-4a91-9050-9c73880eec0c")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "854a2377-a84d-471c-ba05-1380c9a587ec")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end -0.5 -0.25)
 			(stroke
@@ -85187,8 +85167,28 @@
 			(layer "F.Fab")
 			(uuid "1b856d2a-9f3f-4c61-bc7d-68d2e6e22c99")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "720b3d9e-9903-458c-9174-1f15f623d65d")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "854a2377-a84d-471c-ba05-1380c9a587ec")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 90)
+			(at 0 -1.27 0)
 			(layer "F.Fab")
 			(uuid "18f6b495-3b5d-48d8-9792-6386fc60f98b")
 			(effects
@@ -85199,7 +85199,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 90)
+			(at -0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_9")
@@ -85207,7 +85207,7 @@
 			(uuid "b25abef9-da9d-4d02-96ef-ee632c40439c")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 90)
+			(at 0.55 0)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -89112,14 +89112,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "b7074019-ab8a-4418-8d5c-709f6ec9bc4b")
-		(at 140.847 92.753 -90)
+		(at 137.885 78.125 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C4203"
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "add969cb-90ad-4995-a105-0134b6874597")
+			(uuid "29b3b58b-7412-4861-a5fb-6324c88845e4")
 			(effects
 				(font
 					(size 1 1)
@@ -89130,7 +89130,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "f0a69645-4046-412e-b8d2-4846f8a67f5d")
+			(uuid "bbd356dc-a6f6-4c3f-b8e3-f347caafc407")
 			(effects
 				(font
 					(size 1 1)
@@ -89142,7 +89142,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5b2b7aa7-07af-452b-88ca-2642bcd8dc49")
+			(uuid "4c0217c1-bb9e-4aa3-bdfa-e3e59cfd6998")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -89153,7 +89153,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "617e57be-1ebb-484f-97a4-6f87d2362cdf")
+			(uuid "c020460f-8406-4fa1-b087-d9fe84ec4b6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -96305,7 +96305,7 @@
 			(at 0 -1.35 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "563b12c1-f4e9-4d80-a92a-2a4a78825e4f")
+			(uuid "7dcf7062-cfcf-4b00-82c8-a7965ebf71e6")
 			(effects
 				(font
 					(size 1 1)
@@ -96316,7 +96316,7 @@
 		(property "Value" "10k"
 			(at 0 1.45 90)
 			(layer "F.Fab")
-			(uuid "565d2818-efae-4baa-8e20-c818f7549020")
+			(uuid "1a1ac4a2-5b92-44e2-a8bd-6e6712a6cd57")
 			(effects
 				(font
 					(size 1 1)
@@ -96328,7 +96328,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "27236af3-4d4b-4e39-aed0-7bf9dfb193a2")
+			(uuid "96d2e8bb-e426-4cb9-bb9d-83f9409a14ae")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -96339,7 +96339,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "505d6499-fb2d-4489-9cf4-ff369d018c67")
+			(uuid "61563398-bfbf-420f-9d1e-82ee61259e69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -97466,14 +97466,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "c87bd247-dc64-43e9-a24a-19e8310682f4")
-		(at 151.358375 83.422224)
+		(at 149.247 76.627 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C3503"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d2c12b03-cba8-477f-af14-bac020bcc6c0")
+			(uuid "82d54c9a-87b0-4245-bd75-0347c09ef4d2")
 			(effects
 				(font
 					(size 1 1)
@@ -97482,9 +97482,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 0)
+			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "fc4a45e7-8f5a-4eac-8468-1bcb7f4e76cb")
+			(uuid "29ca530b-f372-4679-b255-2df6ade042dc")
 			(effects
 				(font
 					(size 1 1)
@@ -97493,10 +97493,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6102984e-ab18-4069-a0e7-4a8221e15392")
+			(uuid "8a09dd0a-5cff-4b6e-8d93-34e55ab77360")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -97504,10 +97504,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44faeb42-a143-43c6-b282-4825b5990542")
+			(uuid "0d32d49e-fd24-4387-a76c-85e47ec19587")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -97515,7 +97515,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -97528,7 +97528,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -97541,7 +97541,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -97554,7 +97554,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -97567,7 +97567,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -97592,16 +97592,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 0.47)
-			(end 0.25 0.47)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f6d89b83-63d1-487a-914b-210f09683dbe")
-		)
-		(fp_line
 			(start 0.25 -0.47)
 			(end -0.25 -0.47)
 			(stroke
@@ -97612,14 +97602,14 @@
 			(uuid "a9a1cd82-3399-42eb-b716-834c22b63b73")
 		)
 		(fp_line
-			(start -1 -0.4)
-			(end -1 0.4)
+			(start -0.25 0.47)
+			(end 0.25 0.47)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "0f380cf6-7fbb-4e30-a821-89711ec087b9")
+			(layer "F.SilkS")
+			(uuid "f6d89b83-63d1-487a-914b-210f09683dbe")
 		)
 		(fp_line
 			(start -1 -0.4)
@@ -97632,14 +97622,14 @@
 			(uuid "a12c9ba1-0ddf-495d-a830-79afb69825cb")
 		)
 		(fp_line
-			(start 1 0.4)
+			(start -1 -0.4)
 			(end -1 0.4)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "d5293a1f-c4f7-4969-b33c-94cbb1808d5e")
+			(uuid "0f380cf6-7fbb-4e30-a821-89711ec087b9")
 		)
 		(fp_line
 			(start 1 0.4)
@@ -97652,24 +97642,14 @@
 			(uuid "8ce0562c-b992-411f-aedc-6eba21a7285d")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end 0.5 -0.25)
+			(start 1 0.4)
+			(end -1 0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "fc2ec880-b6c1-42c0-a451-b3c78ff2f65b")
-		)
-		(fp_line
-			(start -0.5 0.25)
-			(end -0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "a555afe0-249d-491e-9603-b4cacc94f61e")
+			(layer "F.CrtYd")
+			(uuid "d5293a1f-c4f7-4969-b33c-94cbb1808d5e")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -97682,6 +97662,16 @@
 			(uuid "2cd758fc-2c6a-4206-9a8a-de263dacbda1")
 		)
 		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fc2ec880-b6c1-42c0-a451-b3c78ff2f65b")
+		)
+		(fp_line
 			(start 0.5 0.25)
 			(end -0.5 0.25)
 			(stroke
@@ -97691,8 +97681,18 @@
 			(layer "F.Fab")
 			(uuid "69a524ff-68c3-4b1b-8bc7-411535bfb379")
 		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a555afe0-249d-491e-9603-b4cacc94f61e")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.Fab")
 			(uuid "0e807d96-e952-4575-958e-4f2d325eb7c8")
 			(effects
@@ -97703,7 +97703,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0)
+			(at -0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_12")
@@ -97711,7 +97711,7 @@
 			(uuid "eefb2b97-31f5-409f-82e1-4f509e6480da")
 		)
 		(pad "2" smd rect
-			(at 0.55 0)
+			(at 0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -97997,7 +97997,7 @@
 			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a31d51f3-4085-4178-8851-27a63908672b")
+			(uuid "f35e1450-f82e-4ed6-b6b7-aec7f0c78e6e")
 			(effects
 				(font
 					(size 1 1)
@@ -98008,7 +98008,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "962912e6-350c-4e93-b442-35346c3e69e7")
+			(uuid "ceb5e06b-d31f-4db0-b54b-8fd365bb759c")
 			(effects
 				(font
 					(size 1 1)
@@ -98020,7 +98020,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e55580ff-c317-4475-9f0d-100def6fd2af")
+			(uuid "ee7022dd-6353-4589-92e9-de8cd60cba72")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -98031,7 +98031,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0f66ffdb-cfbf-4acc-afe3-7bb188a31579")
+			(uuid "df764156-0190-4fb5-ab9f-5faae449588b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -101368,7 +101368,7 @@
 			(at 0 -1.35 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "9f9dbd1c-a17c-4c86-9432-dfc844cb7a4f")
+			(uuid "3ea35760-0bf0-4916-8c70-920351826420")
 			(effects
 				(font
 					(size 1 1)
@@ -101379,7 +101379,7 @@
 		(property "Value" "10k"
 			(at 0 1.45 90)
 			(layer "F.Fab")
-			(uuid "90324d22-e2e8-4258-ac2a-2e7747953ca9")
+			(uuid "a49c6dc6-e6c8-4596-861e-0c14c5606d41")
 			(effects
 				(font
 					(size 1 1)
@@ -101391,7 +101391,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dca5120e-5b52-4107-acb9-91868fe54d2f")
+			(uuid "b7210583-4b3a-45bd-b9d2-2bf1720bc970")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -101402,7 +101402,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e4427f1-056c-4237-96cc-6b7bb99a1bd2")
+			(uuid "0261fc0e-b9f1-4d84-b9da-febf074aa7d4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -107088,7 +107088,7 @@
 			(at 0 -1.35 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "3fe5329a-d561-464b-ba98-a93333b833a1")
+			(uuid "06fb39c0-a7d1-4f0e-94e1-cf4b3d55b653")
 			(effects
 				(font
 					(size 1 1)
@@ -107099,7 +107099,7 @@
 		(property "Value" "10"
 			(at 0 1.45 90)
 			(layer "F.Fab")
-			(uuid "2245b51a-b73e-4247-97f1-fda4234278f4")
+			(uuid "817ebb87-d5ac-4586-a38f-d57ef080d355")
 			(effects
 				(font
 					(size 1 1)
@@ -107111,7 +107111,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f3f63050-7682-4648-9a47-5204539b3dc7")
+			(uuid "ae13ae90-6ce2-4b47-8ec1-729756fda0b6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -107122,7 +107122,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5bba7194-2c64-4cfd-958d-9d64282eadcf")
+			(uuid "fd594aeb-247c-498d-b3c0-827e93664a78")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -114522,7 +114522,7 @@
 			(at 0 -1.35 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "30e839c3-bc08-42ed-a583-5bde25418284")
+			(uuid "5c74446b-7b73-4134-a1a0-c915efa9732f")
 			(effects
 				(font
 					(size 1 1)
@@ -114533,7 +114533,7 @@
 		(property "Value" "10k"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(uuid "40b3e754-16c2-4192-bc09-a4a5d577453e")
+			(uuid "723bb6dd-2cdc-4182-b1f7-c4a855188e87")
 			(effects
 				(font
 					(size 1 1)
@@ -114545,7 +114545,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59a14252-1b90-4eae-85f3-06960e065b93")
+			(uuid "3ef1963f-a432-4080-a762-5c63b17b1638")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -114556,7 +114556,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5909c7d6-42eb-4319-b90b-1bef9ef5eea7")
+			(uuid "f6573016-acf8-4304-9ad5-7351e377933b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -117439,14 +117439,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "F.Cu")
 		(uuid "f33a9f9d-5294-4ddc-b45f-4cdd52bdbd94")
-		(at 137.885 80.125 180)
+		(at 143.247 76.627 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C4003"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c334356f-80dc-4367-8838-ccc4b9897a95")
+			(uuid "f34bd7d6-95fe-4b91-9546-baa748c78103")
 			(effects
 				(font
 					(size 1 1)
@@ -117455,9 +117455,9 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.27 0)
+			(at 0 1.27 90)
 			(layer "F.Fab")
-			(uuid "6d0bcc75-c95d-430b-98e4-6e4cc46bc5bb")
+			(uuid "307f51f8-a76c-4b2c-9eaf-781d6270865d")
 			(effects
 				(font
 					(size 1 1)
@@ -117466,10 +117466,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5c2e160b-92e1-48ba-8f60-008dfcb5de9a")
+			(uuid "45cbc8fd-9e59-4337-8eb8-d35bc50dc592")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -117477,10 +117477,10 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "93e70b8c-2acc-49f9-8da6-e32f0acb2506")
+			(uuid "9c6dd383-a0af-441a-9963-4e7320c10682")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -117488,7 +117488,7 @@
 			)
 		)
 		(property "Digi-Key PN" "1276-CL05B104KB5NNNCCT-ND"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -117501,7 +117501,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -117514,7 +117514,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -117527,7 +117527,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -117540,7 +117540,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -117585,26 +117585,6 @@
 			(uuid "65fb3692-596b-419d-beb8-cf34fc83587b")
 		)
 		(fp_line
-			(start 1 0.4)
-			(end 1 -0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "a040f38e-a6aa-42dc-b94a-93b16670eb55")
-		)
-		(fp_line
-			(start 1 0.4)
-			(end -1 0.4)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "6d4c1fad-d81e-47c6-ab66-ab1893a68447")
-		)
-		(fp_line
 			(start -1 -0.4)
 			(end 1 -0.4)
 			(stroke
@@ -117625,14 +117605,24 @@
 			(uuid "5970c530-99a7-433f-b8af-3f1cbc733fe6")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end -0.5 0.25)
+			(start 1 0.4)
+			(end 1 -0.4)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "bf41cd0a-bd55-4101-a0a7-feeea01157d0")
+			(layer "F.CrtYd")
+			(uuid "a040f38e-a6aa-42dc-b94a-93b16670eb55")
+		)
+		(fp_line
+			(start 1 0.4)
+			(end -1 0.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6d4c1fad-d81e-47c6-ab66-ab1893a68447")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -117645,16 +117635,6 @@
 			(uuid "dd00069e-0e57-4caa-96fd-31e1c7362ef1")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end -0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "909ef134-c5e6-4c9f-b7d8-7bf314a332b0")
-		)
-		(fp_line
 			(start -0.5 -0.25)
 			(end 0.5 -0.25)
 			(stroke
@@ -117664,8 +117644,28 @@
 			(layer "F.Fab")
 			(uuid "9338d04d-6eb5-4213-b37e-d0c47e4654f9")
 		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bf41cd0a-bd55-4101-a0a7-feeea01157d0")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "909ef134-c5e6-4c9f-b7d8-7bf314a332b0")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -1.27 0)
+			(at 0 -1.27 90)
 			(layer "F.Fab")
 			(uuid "f70449ec-70f5-440a-9436-90c45cb6a6b7")
 			(effects
@@ -117676,7 +117676,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.55 0 180)
+			(at -0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "CURRENT_SENSE_17")
@@ -117684,7 +117684,7 @@
 			(uuid "98d2ccc7-d41f-4cc2-862b-8b7ed9afa3fb")
 		)
 		(pad "2" smd rect
-			(at 0.55 0 180)
+			(at 0.55 0 90)
 			(size 0.6 0.5)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -126214,14 +126214,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "B.Cu")
 		(uuid "02cacfdd-4504-48a5-97fc-b06b9bfc5a80")
-		(at 140.357 84.563 180)
+		(at 141.1478 84.3534 180)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C1305"
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "0fb291ad-6255-4824-aef2-3894fe05f920")
+			(uuid "937410a6-91e8-4f54-8910-2f79e99789e2")
 			(effects
 				(font
 					(size 1 1)
@@ -126233,7 +126233,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "7702be2b-11d4-4a0b-8960-ebc78f518899")
+			(uuid "5beacd19-d04c-409d-b580-ed64e3434234")
 			(effects
 				(font
 					(size 1 1)
@@ -126246,7 +126246,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f56117c2-527b-4bdc-8164-2f2b7f34cf8f")
+			(uuid "c3759ee4-5b77-439a-8a74-fec7e57ddb6c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -126258,7 +126258,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "06b2108c-3804-4504-a273-0c1d05887cc4")
+			(uuid "4a375eaf-fc3a-4cb4-941a-61291ab77bce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -129945,14 +129945,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "B.Cu")
 		(uuid "0f9797f6-90e5-4d07-81e0-208a5635f455")
-		(at 140.357 86.849 180)
+		(at 141.1444 86.9506 180)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C1303"
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "ce71b677-92aa-4122-b4a4-a3dd6ccb0c12")
+			(uuid "3842e28c-615f-4d4b-be7d-247a56464b73")
 			(effects
 				(font
 					(size 1 1)
@@ -129964,7 +129964,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "139bdea3-48a0-49ed-8cd7-ee660fe82c38")
+			(uuid "f5245b5d-a511-42f5-b3ab-df867a445a93")
 			(effects
 				(font
 					(size 1 1)
@@ -129977,7 +129977,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c93ff019-0516-4ff7-bb7c-5a43ed847695")
+			(uuid "ccca0501-7cdf-4a15-ad65-b87903157cce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -129989,7 +129989,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "44a8baa0-3173-4c55-a5bd-07560a676eb9")
+			(uuid "d8078b15-f449-4799-8466-88e4676a4e51")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -131404,14 +131404,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "1378a507-d4dc-435c-89a2-aa4c537bde1c")
-		(at 146.247 76.627 90)
+		(at 148.247 76.627 90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3607"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "bed89dfd-f386-4796-9780-d4b70bd8ef58")
+			(uuid "ef3720d0-1646-4ad1-a221-4e96e2e7785b")
 			(effects
 				(font
 					(size 1 1)
@@ -131423,7 +131423,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "67a0e9cb-8c9b-4e42-8f9f-cc7f900ffd44")
+			(uuid "9f365476-55d1-4ae9-93d8-48bec7e69145")
 			(effects
 				(font
 					(size 1 1)
@@ -131436,7 +131436,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0b0133db-98e4-4eca-a34c-fab233f94c7a")
+			(uuid "96ad3b20-11fd-45be-a29e-cc7d399b6219")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -131448,7 +131448,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3db2943a-fc24-4ac7-9b1c-263272856de6")
+			(uuid "52b3f57d-c689-4a97-b00a-787aef9abf03")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -133185,14 +133185,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "1a9a1f4b-062d-42ac-876b-cff97494306b")
-		(at 139.847 92.753 -90)
+		(at 137.885 79.125 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R4307"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "7d88bf89-a467-418a-b83f-e5c7f830c7ac")
+			(uuid "5bee8b58-8e47-4304-a955-6b6a7c6039db")
 			(effects
 				(font
 					(size 1 1)
@@ -133204,7 +133204,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "1d0546ec-d616-45e7-a512-0f95b298aca7")
+			(uuid "638771ae-8e75-4c35-a12b-9f62040026f0")
 			(effects
 				(font
 					(size 1 1)
@@ -133217,7 +133217,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1b09f96c-ff46-4a88-989d-c37a12968a1f")
+			(uuid "fd5c1553-714f-4afc-a572-96d893aae780")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -133229,7 +133229,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7db1c529-0a92-4c25-bc49-6f052e6b73dd")
+			(uuid "b496788d-9661-4c01-9a8c-c54d4f0d892e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -134573,7 +134573,7 @@
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "4320069c-5091-4835-9e83-a6fed596cfb0")
+			(uuid "08d9898e-4264-4ce8-8c13-a313d63be9f3")
 			(effects
 				(font
 					(size 1 1)
@@ -134585,7 +134585,7 @@
 		(property "Value" "10uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "a4c5c88d-02e1-4fd6-b8bc-8cebf70a9c44")
+			(uuid "bb115923-44ea-4e75-9bd6-6605b283ad36")
 			(effects
 				(font
 					(size 1 1)
@@ -134598,7 +134598,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4226328e-bbee-4d77-b740-63af91f292b0")
+			(uuid "a66bf745-4d6e-4f13-a0c7-cf7d4b8c2e86")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -134610,7 +134610,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a4ef0d0c-b617-4780-9128-a9587aa1365e")
+			(uuid "fbadd157-0133-4808-9205-973ea286d60c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -135467,14 +135467,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "22a23b12-d26e-40af-9ea8-8ed6468b58c0")
-		(at 141.847 92.753 -90)
+		(at 140.847 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2407"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "d60b77c2-b200-4dd5-be17-ab161a2446ff")
+			(uuid "cdab4af7-df36-48da-ac43-94aa7d6eee24")
 			(effects
 				(font
 					(size 1 1)
@@ -135486,7 +135486,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "208fa07f-a382-4a8c-87ee-b6380eeab5c0")
+			(uuid "dd17320e-1fc2-41b6-9368-e9950cca7022")
 			(effects
 				(font
 					(size 1 1)
@@ -135499,7 +135499,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "984d772c-d966-4d6e-a334-1124af6ce3d4")
+			(uuid "5e297324-a2a7-4d10-8d84-788356666517")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -135511,7 +135511,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a5cbcd44-0d39-4d19-a9b3-e3d2831711db")
+			(uuid "9fd5021f-a97f-47f3-8466-fe5d85c15c80")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -136374,7 +136374,7 @@
 			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "4036829e-97bd-4fa6-8e63-46559b902603")
+			(uuid "c9f883de-1eb2-4b3d-8627-d727c7d64172")
 			(effects
 				(font
 					(size 1 1)
@@ -136386,7 +136386,7 @@
 		(property "Value" "0"
 			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "011032d9-48fe-4be9-93e2-ee34941e32fb")
+			(uuid "244fa0c9-87c9-41ef-a9fc-5a1b9e9cd47c")
 			(effects
 				(font
 					(size 1 1)
@@ -136399,7 +136399,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a5447a4f-3c4a-42db-8f49-16fa2560829e")
+			(uuid "add52a6a-4c29-48bb-b33c-b1450e1c6202")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -136411,7 +136411,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "928af208-d8a0-44b7-9e42-eaaa787851ab")
+			(uuid "5e3944c4-7055-4d11-923a-2dea0aa941e9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -139532,14 +139532,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "332e4653-f780-47bc-bbd3-1f705f10cc6c")
-		(at 137.885 80.125 180)
+		(at 143.247 76.627 90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R4007"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "9b1b71c8-5136-423d-8193-786232a9401f")
+			(uuid "2138d32e-3c0d-4ef9-9f9a-df7ed5dd8dba")
 			(effects
 				(font
 					(size 1 1)
@@ -139549,9 +139549,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 0)
+			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "28bdcfb8-131d-4d0e-9153-c90dace3ebd6")
+			(uuid "976a5c80-91f2-4d30-ae02-67ce4113023f")
 			(effects
 				(font
 					(size 1 1)
@@ -139561,10 +139561,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "6f41977b-fed3-4406-912a-748c6c54ef3d")
+			(uuid "e0747336-a888-43c6-8a2f-9dcfc83a561a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -139573,10 +139573,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "994d1a6d-10f5-4b92-9ccb-f213b5a7734c")
+			(uuid "6065c4ff-35e0-4f42-bd92-8107799a43ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -139585,7 +139585,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139599,7 +139599,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139613,7 +139613,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139627,7 +139627,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139641,7 +139641,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139666,16 +139666,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 0.53)
-			(end -0.25 0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "d1b1aa9d-f3bd-480f-9906-bf7e7194cf22")
-		)
-		(fp_line
 			(start -0.25 -0.53)
 			(end 0.25 -0.53)
 			(stroke
@@ -139686,14 +139676,14 @@
 			(uuid "ae467501-3cd9-40c5-839b-78e4731f152b")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
+			(start 0.25 0.53)
+			(end -0.25 0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "39143325-06b0-47f7-baea-d8637c02b89c")
+			(layer "B.SilkS")
+			(uuid "d1b1aa9d-f3bd-480f-9906-bf7e7194cf22")
 		)
 		(fp_line
 			(start 0.8 -0.45)
@@ -139706,14 +139696,14 @@
 			(uuid "52bbc3c5-b7aa-47f8-b099-2dcee614dccd")
 		)
 		(fp_line
-			(start -0.8 0.45)
+			(start 0.8 -0.45)
 			(end 0.8 0.45)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "10d20053-4804-4e84-a945-eee4ffdfa765")
+			(uuid "39143325-06b0-47f7-baea-d8637c02b89c")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -139726,14 +139716,14 @@
 			(uuid "65c72b84-e243-497f-ad6e-3c08a4e41bfe")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
+			(start -0.8 0.45)
+			(end 0.8 0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "ac006c6f-ba80-489a-8318-fac4f850dbbb")
+			(layer "B.CrtYd")
+			(uuid "10d20053-4804-4e84-a945-eee4ffdfa765")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -139746,16 +139736,6 @@
 			(uuid "966edb12-3980-4a02-9b77-d098229d2b9c")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "1922c3b2-e096-4c08-8fae-3a701d7f9261")
-		)
-		(fp_line
 			(start -0.5 -0.25)
 			(end -0.5 0.25)
 			(stroke
@@ -139765,8 +139745,28 @@
 			(layer "B.Fab")
 			(uuid "31b2a730-3a38-45ce-ab3b-55a82803772d")
 		)
+		(fp_line
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "ac006c6f-ba80-489a-8318-fac4f850dbbb")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "1922c3b2-e096-4c08-8fae-3a701d7f9261")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.Fab")
 			(uuid "48b6b36c-b99d-4871-8a7d-9d14ee880c5e")
 			(effects
@@ -139778,7 +139778,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 180)
+			(at -0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_17")
@@ -139787,7 +139787,7 @@
 			(uuid "578fdb39-2766-426d-9d0b-182d45542b1c")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 180)
+			(at 0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U4001-VOUT)")
@@ -139811,14 +139811,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "347300c1-6704-451a-9358-8b8522d71040")
-		(at 151.358375 83.422224)
+		(at 149.247 76.627 90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3507"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "8f926f4a-075e-4889-8c0a-8bcdcf228bad")
+			(uuid "0071e978-da14-4f7f-aa03-bdf219fea8f1")
 			(effects
 				(font
 					(size 1 1)
@@ -139828,9 +139828,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 0)
+			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "22c1c144-bc42-453a-88aa-7d1ab6d0a743")
+			(uuid "60b19bdf-8a45-478c-8406-dba5b20c14bb")
 			(effects
 				(font
 					(size 1 1)
@@ -139840,10 +139840,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5f0636d5-0f83-4e30-9bc0-5dfceb33b503")
+			(uuid "f42322fc-e703-4799-a025-5569026925bf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -139852,10 +139852,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "26192e8a-8a9b-4b1d-8f8b-1212b86c4fd4")
+			(uuid "b93d8bf8-749b-42ab-a4df-9a6403f7d0d0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -139864,7 +139864,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139878,7 +139878,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139892,7 +139892,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139906,7 +139906,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139920,7 +139920,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -139965,26 +139965,6 @@
 			(uuid "d9a7c489-8a13-4976-af11-eb9ee13b6310")
 		)
 		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "00b8a6c8-4ebf-4e32-8e5c-11d8835a625c")
-		)
-		(fp_line
-			(start -0.8 0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "ec38572b-f53d-400c-9804-e34c121fb49c")
-		)
-		(fp_line
 			(start 0.8 -0.45)
 			(end -0.8 -0.45)
 			(stroke
@@ -140005,24 +139985,24 @@
 			(uuid "692305f5-adf9-4adf-bb2d-34ac36b59964")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end -0.5 0.25)
+			(start -0.8 0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "8828d1e3-2f27-4454-a7de-a09fb52ccca9")
+			(layer "B.CrtYd")
+			(uuid "00b8a6c8-4ebf-4e32-8e5c-11d8835a625c")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
+			(start -0.8 0.45)
+			(end 0.8 0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "8335cfc4-ec17-4a4e-acd0-53a3c518a229")
+			(layer "B.CrtYd")
+			(uuid "ec38572b-f53d-400c-9804-e34c121fb49c")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -140035,6 +140015,16 @@
 			(uuid "304f5c6d-4bdd-4344-a5d3-6dbd8d7df2ef")
 		)
 		(fp_line
+			(start -0.5 -0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8828d1e3-2f27-4454-a7de-a09fb52ccca9")
+		)
+		(fp_line
 			(start 0.5 0.25)
 			(end 0.5 -0.25)
 			(stroke
@@ -140044,8 +140034,18 @@
 			(layer "B.Fab")
 			(uuid "b8730924-d3c6-449d-9959-1f5f60e84179")
 		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8335cfc4-ec17-4a4e-acd0-53a3c518a229")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.Fab")
 			(uuid "385b9948-29a3-4ebd-b46e-cd034aeb6af8")
 			(effects
@@ -140057,7 +140057,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0)
+			(at -0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_12")
@@ -140066,7 +140066,7 @@
 			(uuid "ddc3ce40-750f-453d-8a17-cefa2b36cd8c")
 		)
 		(pad "2" smd rect
-			(at 0.45 0)
+			(at 0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U3501-VOUT)")
@@ -141005,14 +141005,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "3895a508-ce8e-4890-a528-8f3485e3605c")
-		(at 151.358375 84.422224)
+		(at 148.947 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3007"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "7c2bfdba-7f21-4cf7-a597-84470f0ad3ef")
+			(uuid "6cff94a0-624f-4e34-add9-86d95f2e2be8")
 			(effects
 				(font
 					(size 1 1)
@@ -141022,9 +141022,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 0)
+			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "fe6ebea8-da9b-46b5-95c3-dc4cd36e993a")
+			(uuid "958d10e6-4c9a-4924-b928-cce00f00ee86")
 			(effects
 				(font
 					(size 1 1)
@@ -141034,10 +141034,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0c2151e6-4093-4c1f-84bf-54b0b232d8f7")
+			(uuid "000502cb-371a-4258-9bd4-e42a318f3409")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -141046,10 +141046,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8fade7b3-2558-465b-a4e1-1bc3613e3e16")
+			(uuid "08cf837d-499f-4629-a6f8-c9d54a76ec62")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -141058,7 +141058,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -141072,7 +141072,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -141086,7 +141086,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -141100,7 +141100,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -141114,7 +141114,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -141139,16 +141139,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 -0.53)
-			(end 0.25 -0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "a4365895-c0da-4630-ad39-86cebee2ca55")
-		)
-		(fp_line
 			(start 0.25 0.53)
 			(end -0.25 0.53)
 			(stroke
@@ -141159,14 +141149,14 @@
 			(uuid "6e77ceee-4e4d-494d-ba8e-07987590421c")
 		)
 		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
+			(start -0.25 -0.53)
+			(end 0.25 -0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "78668e62-048e-4495-b615-adf40cadddff")
+			(layer "B.SilkS")
+			(uuid "a4365895-c0da-4630-ad39-86cebee2ca55")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -141179,14 +141169,14 @@
 			(uuid "62a281f1-877f-46fd-b083-ed9bd6d13e08")
 		)
 		(fp_line
-			(start 0.8 -0.45)
+			(start -0.8 0.45)
 			(end -0.8 -0.45)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "aea79557-aefd-483e-89a2-624e8c463727")
+			(uuid "78668e62-048e-4495-b615-adf40cadddff")
 		)
 		(fp_line
 			(start 0.8 -0.45)
@@ -141199,14 +141189,14 @@
 			(uuid "98d04d7f-1f32-463a-b53e-2037711f7bbe")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end -0.5 0.25)
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "e992c13f-0e7d-4aff-ba56-671218e8be20")
+			(layer "B.CrtYd")
+			(uuid "aea79557-aefd-483e-89a2-624e8c463727")
 		)
 		(fp_line
 			(start -0.5 0.25)
@@ -141219,16 +141209,6 @@
 			(uuid "8638def1-ac05-442a-af02-33e7247c2814")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "4959f175-801d-4743-b8f1-aad5152c3f3a")
-		)
-		(fp_line
 			(start 0.5 0.25)
 			(end 0.5 -0.25)
 			(stroke
@@ -141238,8 +141218,28 @@
 			(layer "B.Fab")
 			(uuid "92c152d0-2600-4db4-b495-740d7eb99f99")
 		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "e992c13f-0e7d-4aff-ba56-671218e8be20")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4959f175-801d-4743-b8f1-aad5152c3f3a")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.Fab")
 			(uuid "54e3cc15-a0ec-4ef8-9ab5-465f2b84e42c")
 			(effects
@@ -141251,7 +141251,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0)
+			(at -0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_7")
@@ -141260,7 +141260,7 @@
 			(uuid "0f850c68-44bf-4918-b59d-b553c2d7c00f")
 		)
 		(pad "2" smd rect
-			(at 0.45 0)
+			(at 0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U3001-VOUT)")
@@ -144523,7 +144523,7 @@
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "ecd9feb7-764d-410e-b284-8d2eeb9ab77c")
+			(uuid "1c54dcb6-4bb3-4e4e-bdf2-b1855d613702")
 			(effects
 				(font
 					(size 1 1)
@@ -144535,7 +144535,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "c372d723-7530-4d5e-9297-7e79537e5bfe")
+			(uuid "dd50e689-0f9b-4a20-b450-a1f244cf099f")
 			(effects
 				(font
 					(size 1 1)
@@ -144548,7 +144548,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "651e5347-6070-4567-a28d-72850d82d34d")
+			(uuid "6607335a-8e24-4c2c-b89f-e9c999e1668d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -144560,7 +144560,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bf75f62b-d429-4ecd-8683-67f4be9a7bbd")
+			(uuid "4b401a07-a48c-4d48-9919-1557ec70d443")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -149712,14 +149712,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "557796fc-be8c-4b26-998d-ab4117f54742")
-		(at 151.358375 85.422224)
+		(at 137.885 80.125)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R4407"
 			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "efe12848-b325-414c-bd41-f58219db478f")
+			(uuid "3885a160-8a16-4666-8435-5ef12918bc7a")
 			(effects
 				(font
 					(size 1 1)
@@ -149731,7 +149731,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "aec4377f-cbe9-4bf0-bb98-70336fda0aae")
+			(uuid "1cbaec88-9297-448e-88dc-b9d875042842")
 			(effects
 				(font
 					(size 1 1)
@@ -149744,7 +149744,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1d9ba41a-bca3-42af-9c6c-799a0352e814")
+			(uuid "635a6c32-4e9a-4e0d-be26-a1ceafa22afe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -149756,7 +149756,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f12a98ec-4795-41fc-8bdd-cbba9b44e90d")
+			(uuid "cdd24450-3bf5-41b6-8c88-c2c675b3f4f0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -149991,14 +149991,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "559aacf8-ec74-4c63-b822-c69420e0e57c")
-		(at 144.247 76.627 90)
+		(at 144.247 76.627 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2005"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "725450b6-a91a-401c-b65e-bf253b323504")
+			(uuid "e12132e4-e932-4696-9242-cb962f9c6020")
 			(effects
 				(font
 					(size 1 1)
@@ -150010,7 +150010,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "939e53bd-6cef-40fa-acf0-1487ca5fcddd")
+			(uuid "e927cf95-a2b6-43bf-8b4b-13ccf7708ab2")
 			(effects
 				(font
 					(size 1 1)
@@ -150023,7 +150023,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bf832f09-b4a5-4d86-8ce6-5520c109fd73")
+			(uuid "2d7a21d0-4ede-4220-ad46-be9426389ac2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -150035,7 +150035,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4b5f2262-c517-4f30-a700-81330b04c5ea")
+			(uuid "f2601018-e746-4047-ac12-6f06acb89f69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -150044,7 +150044,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -150058,7 +150058,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -150072,7 +150072,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -150086,7 +150086,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -150100,7 +150100,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -150125,16 +150125,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 -0.53)
-			(end 0.25 -0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c4c8f2c8-29c1-463c-9347-3a808cf49aa3")
-		)
-		(fp_line
 			(start 0.25 0.53)
 			(end -0.25 0.53)
 			(stroke
@@ -150145,34 +150135,14 @@
 			(uuid "86f2adcd-fe59-41eb-be65-77a685e14f42")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
+			(start -0.25 -0.53)
+			(end 0.25 -0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "4719f708-29a6-4542-aede-dc465b64389f")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "0483004a-a151-4d88-a948-f3ea8c9a9220")
-		)
-		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "d0c7c674-d262-45db-93f6-685dd785b24e")
+			(layer "B.SilkS")
+			(uuid "c4c8f2c8-29c1-463c-9347-3a808cf49aa3")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -150185,24 +150155,44 @@
 			(uuid "a9b4e6f0-b644-467b-9b01-05b1d0774abc")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start -0.8 0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "92588caa-f42b-4035-bafa-aeb6c572e33e")
+			(layer "B.CrtYd")
+			(uuid "d0c7c674-d262-45db-93f6-685dd785b24e")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end -0.5 0.25)
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "0483004a-a151-4d88-a948-f3ea8c9a9220")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "4719f708-29a6-4542-aede-dc465b64389f")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "6e6b4713-9f16-4428-88d4-36282efb1a08")
+			(uuid "263dc4dd-7c9a-48b8-a75a-af85a21f96aa")
 		)
 		(fp_line
 			(start 0.5 0.25)
@@ -150215,14 +150205,24 @@
 			(uuid "f9b12edd-4e6a-42d8-be62-8d53919b62f9")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
+			(start -0.5 -0.25)
+			(end -0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "263dc4dd-7c9a-48b8-a75a-af85a21f96aa")
+			(uuid "6e6b4713-9f16-4428-88d4-36282efb1a08")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "92588caa-f42b-4035-bafa-aeb6c572e33e")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 1.35 90)
@@ -150237,7 +150237,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "+1.6V_REF")
@@ -150246,7 +150246,7 @@
 			(uuid "d9ef4702-1171-43c8-b706-3dd21aa191f4")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "REF_1V6_ADC")
@@ -152926,14 +152926,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "B.Cu")
 		(uuid "5d475692-05cd-4f5d-8773-5909cb2ce788")
-		(at 148.993 84.309)
+		(at 148.202301 84.303995)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C1306"
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "6c08531c-50a8-43a4-840a-b0a5c5644366")
+			(uuid "24923be6-e0de-4086-b77a-c2c6c853a610")
 			(effects
 				(font
 					(size 1 1)
@@ -152945,7 +152945,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "9ab3ac18-af54-42d6-8eec-e9116f2c04e5")
+			(uuid "9f1a1cb3-8d13-4ed0-97fb-1662bcf7508c")
 			(effects
 				(font
 					(size 1 1)
@@ -152958,7 +152958,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f19f012c-5921-4676-973a-4373da565a96")
+			(uuid "59868e07-3007-441d-b5db-98a60fa45274")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -152970,7 +152970,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5758826e-75c1-4673-ac00-0726f7a23db9")
+			(uuid "07004613-ce5a-42e3-b4ec-5cb94a381113")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -157839,14 +157839,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "6cbe5899-7f41-442b-8d3a-0dcdfa5bbcc1")
-		(at 142.847 92.753 -90)
+		(at 141.847 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2507"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "fe374d8b-7a1e-48b6-9e15-7f07f8e84d28")
+			(uuid "22d50dad-4d31-4dfa-a540-894755360d9f")
 			(effects
 				(font
 					(size 1 1)
@@ -157858,7 +157858,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "b5dda5b7-a25c-45f8-9bf5-76bb030f7b1a")
+			(uuid "a23a6f70-244d-4a34-af2a-881ef4c0e4e1")
 			(effects
 				(font
 					(size 1 1)
@@ -157871,7 +157871,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "90765028-b9d1-4fb5-89cd-2d75a56f47c8")
+			(uuid "054f8979-733c-4dba-a174-f2e73a9248a6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -157883,7 +157883,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "02900146-4f4c-4755-a0bf-9edee649f0f0")
+			(uuid "f398ad2f-c740-416e-9a99-5d6894720be7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -163235,7 +163235,7 @@
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "5f8de148-c462-403c-8c4a-cfe99568fbf3")
+			(uuid "5570e0ce-70bd-439b-b507-aba3cdde0a7f")
 			(effects
 				(font
 					(size 1 1)
@@ -163247,7 +163247,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "1afa3e11-72c4-4e75-bf8f-4ba216609b23")
+			(uuid "a06281f4-5520-4aaa-a9f7-9c8138c32eb5")
 			(effects
 				(font
 					(size 1 1)
@@ -163260,7 +163260,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ee5765ea-45fe-471b-a8a2-c273eb3ce2e4")
+			(uuid "e7dc2f44-9c9d-4989-b376-882783d01c74")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -163272,7 +163272,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "aa1507bd-693d-475d-a2d8-297ae4b1a2d6")
+			(uuid "a1ca5c5e-030d-4166-a4e5-cc6b9771e2f3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -163506,14 +163506,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "B.Cu")
 		(uuid "7f19b287-6566-46bf-ba4e-5b60cb4093b2")
-		(at 140.357 85.579 180)
+		(at 141.142496 85.6234 180)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C1302"
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "01164e97-9772-4849-b79e-84d5936a03c6")
+			(uuid "94c59217-0a9d-4398-9dd9-205154a604b7")
 			(effects
 				(font
 					(size 1 1)
@@ -163525,7 +163525,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "1c864399-0e32-4440-ad36-eb2301e0f406")
+			(uuid "8a25ddbc-39bb-4cca-aca4-5232b0aabf37")
 			(effects
 				(font
 					(size 1 1)
@@ -163538,7 +163538,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9717b809-b8e7-4fba-a040-c7ff26d70b96")
+			(uuid "1d704182-3443-44dc-a00b-353fa2de4f9e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -163550,7 +163550,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "301418a9-ec56-415e-8d6d-4aabcd680096")
+			(uuid "55eda244-a8fc-44a9-b333-780bbc01993b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -164895,7 +164895,7 @@
 			(at 0 1.27 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "45b7ad28-5b34-48c8-9bae-8b9ee10f20a9")
+			(uuid "560c45ae-bb9c-4094-b31e-ff8650a3183d")
 			(effects
 				(font
 					(size 1 1)
@@ -164907,7 +164907,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 90)
 			(layer "B.Fab")
-			(uuid "f6b97546-adc8-485d-a82d-0ac301cd414c")
+			(uuid "3827bef2-670e-479a-b01f-53ce630d980d")
 			(effects
 				(font
 					(size 1 1)
@@ -164920,7 +164920,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9667881b-1a2d-4917-9b05-33b9bfcbbbf6")
+			(uuid "f9e78634-1855-4dc1-a77b-b3dbfbf79231")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -164932,7 +164932,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "06f3f815-d6a2-4c50-b24b-8fb3eaca4b69")
+			(uuid "4bcb57dc-9bdc-4d76-aeb6-917153bb4f6e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -165431,14 +165431,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "81652e0a-8c29-4a35-a5a3-71036418f1fd")
-		(at 143.847 92.753 -90)
+		(at 142.247 76.627 90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R4107"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "87173d0f-6344-4dcf-985f-02de9a73daa8")
+			(uuid "1d747818-bfab-4537-aac8-d66f7f58fa92")
 			(effects
 				(font
 					(size 1 1)
@@ -165450,7 +165450,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "d88411b5-046d-4e6b-ba54-7768d7bd3557")
+			(uuid "aaf7a041-ce78-4f7b-9406-850ff50e435b")
 			(effects
 				(font
 					(size 1 1)
@@ -165463,7 +165463,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "49571b4c-02a9-4159-a9fd-f4c0f76d74f7")
+			(uuid "ff6b0023-cab5-4029-8b86-612d614ab634")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -165475,7 +165475,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c8e2059a-4086-47e6-94d1-fb75b53755d5")
+			(uuid "e3ad78dc-e6f2-44ea-80e8-8124d4111f14")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -165484,7 +165484,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -165498,7 +165498,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -165512,7 +165512,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -165526,7 +165526,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -165540,7 +165540,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -165565,16 +165565,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 0.53)
-			(end -0.25 0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "e790ae08-0108-44d9-ae15-ca1d06d06f01")
-		)
-		(fp_line
 			(start -0.25 -0.53)
 			(end 0.25 -0.53)
 			(stroke
@@ -165585,34 +165575,14 @@
 			(uuid "df38dfbd-5487-4457-9982-1420e9b8bc4e")
 		)
 		(fp_line
-			(start -0.8 0.45)
-			(end 0.8 0.45)
+			(start 0.25 0.53)
+			(end -0.25 0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "b87c3b9c-4cfd-4acf-9239-07e43ef8a951")
-		)
-		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "6c02138f-4284-4214-bd25-c44c00f91933")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "ce46e0f2-c2b3-449a-819d-64115c593144")
+			(layer "B.SilkS")
+			(uuid "e790ae08-0108-44d9-ae15-ca1d06d06f01")
 		)
 		(fp_line
 			(start 0.8 -0.45)
@@ -165625,24 +165595,44 @@
 			(uuid "b05f77a2-5674-4164-b6da-c6685c8889ba")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "96b9c0ac-6a84-488e-b0b5-490935464e5b")
+			(layer "B.CrtYd")
+			(uuid "ce46e0f2-c2b3-449a-819d-64115c593144")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
+			(start -0.8 0.45)
+			(end -0.8 -0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "6c02138f-4284-4214-bd25-c44c00f91933")
+		)
+		(fp_line
+			(start -0.8 0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "b87c3b9c-4cfd-4acf-9239-07e43ef8a951")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "2349a6d5-397a-428b-9ca9-b97cee85e82c")
+			(uuid "2202f703-d19e-4ef9-a39d-8c46dbe7ca22")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -165655,14 +165645,24 @@
 			(uuid "d7b38eb5-1fa5-4349-90e6-e162b2180bc8")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "2202f703-d19e-4ef9-a39d-8c46dbe7ca22")
+			(uuid "2349a6d5-397a-428b-9ca9-b97cee85e82c")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "96b9c0ac-6a84-488e-b0b5-490935464e5b")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 1.35 90)
@@ -165677,7 +165677,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 270)
+			(at -0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_18")
@@ -165686,7 +165686,7 @@
 			(uuid "b48b25ff-21e4-4caa-9a71-5629743fb60e")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 270)
+			(at 0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U4101-VOUT)")
@@ -165988,14 +165988,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "85b06531-8900-4dbe-826f-8ac28227b87c")
-		(at 142.247 76.627 90)
+		(at 151.358375 83.422224)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2207"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "85e5945c-7313-4c4b-975b-b0de35698e37")
+			(uuid "c9b7c0ee-2cb8-448e-ae39-7bd1592e824d")
 			(effects
 				(font
 					(size 1 1)
@@ -166005,9 +166005,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 90)
+			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "ad769365-0692-4210-afab-40e48bb44428")
+			(uuid "7d0a51b9-bf58-423a-88db-cff1e3127553")
 			(effects
 				(font
 					(size 1 1)
@@ -166017,10 +166017,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8740b323-88c3-4941-9726-5b3b356c8be4")
+			(uuid "51baa1f8-0d69-4064-b881-97cf3d49d61d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -166029,10 +166029,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "98251868-ee6a-4508-82d5-b923814eaa09")
+			(uuid "e2d06a91-9ea6-4e69-bf99-e4bb8b80ba42")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -166041,7 +166041,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -166055,7 +166055,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -166069,7 +166069,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -166083,7 +166083,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -166097,7 +166097,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -166142,26 +166142,6 @@
 			(uuid "877f02ad-4b6a-4a13-bf81-ae9ee7072e26")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "602f1949-4387-42b4-a23e-7beef1ff0b78")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "348397e4-7515-47e3-83ae-613a76bd84b6")
-		)
-		(fp_line
 			(start -0.8 0.45)
 			(end -0.8 -0.45)
 			(stroke
@@ -166182,14 +166162,24 @@
 			(uuid "ce8c2019-f7b8-4f36-b3b0-2b4cb34ce554")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "d8c82322-21e5-4f1f-82f5-2b46f536db3e")
+			(layer "B.CrtYd")
+			(uuid "602f1949-4387-42b4-a23e-7beef1ff0b78")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "348397e4-7515-47e3-83ae-613a76bd84b6")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -166202,16 +166192,6 @@
 			(uuid "0d256d66-4d6e-4063-93f5-78faabe381d7")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "c2e2f57e-74fa-4973-abb7-f46e1a87cea1")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end 0.5 0.25)
 			(stroke
@@ -166221,8 +166201,28 @@
 			(layer "B.Fab")
 			(uuid "c94f43bd-832a-4aad-92e2-6a1a567a1efe")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "d8c82322-21e5-4f1f-82f5-2b46f536db3e")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "c2e2f57e-74fa-4973-abb7-f46e1a87cea1")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.Fab")
 			(uuid "a7fac86a-bda3-4b14-91bf-d994a19ca167")
 			(effects
@@ -166234,7 +166234,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "VOLTAGE_SENSE")
@@ -166243,7 +166243,7 @@
 			(uuid "29431841-65e1-4cf7-baae-89045ff72377")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U2201-VOUT)")
@@ -166812,14 +166812,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "87ee8e1d-5d9b-4319-be75-3960188e9a39")
-		(at 140.847 92.753 -90)
+		(at 137.885 78.125 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R4207"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "227ac355-8cef-46cc-aca0-5a9ef75a575b")
+			(uuid "1a0195f5-9fb2-4f87-a99e-b30b1ec93fa1")
 			(effects
 				(font
 					(size 1 1)
@@ -166831,7 +166831,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "a1f4b033-ba7c-4772-8f73-9e85eea381a5")
+			(uuid "dff403cd-6bd4-4903-b614-5b91c62b4208")
 			(effects
 				(font
 					(size 1 1)
@@ -166844,7 +166844,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "442ca886-bf23-42eb-a474-8f551795b192")
+			(uuid "40ae92a5-c5bb-4fbb-a748-2c473ded3156")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -166856,7 +166856,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "79fed9ee-ec83-46b7-b2b6-f81549e4fe21")
+			(uuid "32cffa7f-09cb-4b07-8367-814dcb2b5913")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -168291,7 +168291,7 @@
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "5a44bba9-f49c-4adb-894c-d07ee80b40ee")
+			(uuid "512c7c41-e9c7-4136-bf0f-1fdeabe95340")
 			(effects
 				(font
 					(size 1 1)
@@ -168303,7 +168303,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "c2376871-3668-4b2a-893d-c2177063ceca")
+			(uuid "23288e6d-750d-42f7-9146-9315e8037e29")
 			(effects
 				(font
 					(size 1 1)
@@ -168316,7 +168316,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "93faa7e9-7d20-46f0-bb8b-ee84757acb68")
+			(uuid "848d451f-f89d-4265-8a03-14d58d547522")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -168328,7 +168328,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f30eed5d-c7fd-4937-9287-3b838f1d14e1")
+			(uuid "1d660495-553b-4059-bbe4-1a707ddde690")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -169107,14 +169107,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "8d618dda-ad19-49b5-976f-3c8859afaeba")
-		(at 147.947 92.753 90)
+		(at 143.847 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2707"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "9c578ec4-a274-4fe6-a277-09f4a88ade99")
+			(uuid "fc76ee09-52c4-49fc-be83-1987ce5e9ffc")
 			(effects
 				(font
 					(size 1 1)
@@ -169126,7 +169126,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "f9a6fb27-630e-40c5-9fed-c83a7eb49c53")
+			(uuid "623a513a-dda6-4e5a-968f-66df9798a9b5")
 			(effects
 				(font
 					(size 1 1)
@@ -169139,7 +169139,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "946873f6-daee-45fa-9b3c-10a00db2af32")
+			(uuid "8535e3d3-78d2-40f1-8cb8-c0dd3c49821e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -169151,7 +169151,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "29c1fd36-00fb-4943-b712-3fa91c176d71")
+			(uuid "79c11774-0d2f-4601-af1d-219871bae54d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -169160,7 +169160,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -169174,7 +169174,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -169188,7 +169188,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -169202,7 +169202,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -169216,7 +169216,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -169241,16 +169241,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 -0.53)
-			(end 0.25 -0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "692c92e1-6ded-46b2-a408-8e45b8d2f021")
-		)
-		(fp_line
 			(start 0.25 0.53)
 			(end -0.25 0.53)
 			(stroke
@@ -169261,34 +169251,14 @@
 			(uuid "4be1f7f9-21c7-4deb-9df4-abdeae936100")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
+			(start -0.25 -0.53)
+			(end 0.25 -0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "1e376f8f-ef70-45dc-a8ea-721d09232305")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "532092ad-3519-430c-ac70-ff24dad90bee")
-		)
-		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "fbce7d33-bbf8-4095-b7f2-91a39b2afa8f")
+			(layer "B.SilkS")
+			(uuid "692c92e1-6ded-46b2-a408-8e45b8d2f021")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -169301,24 +169271,44 @@
 			(uuid "e5fd0a5e-a5fa-41c3-bf74-99367b43ad4a")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start -0.8 0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "49c9d915-a56f-4cd3-8d7c-3f7a337eebe6")
+			(layer "B.CrtYd")
+			(uuid "fbce7d33-bbf8-4095-b7f2-91a39b2afa8f")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end -0.5 0.25)
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "532092ad-3519-430c-ac70-ff24dad90bee")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "1e376f8f-ef70-45dc-a8ea-721d09232305")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "9e8171ae-48e5-4d88-b868-33f9f2b93a84")
+			(uuid "e9e8e329-9457-4f82-95a9-2808c9edfd7b")
 		)
 		(fp_line
 			(start 0.5 0.25)
@@ -169331,14 +169321,24 @@
 			(uuid "d6139f80-290d-4540-a655-7edcd929c547")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
+			(start -0.5 -0.25)
+			(end -0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "e9e8e329-9457-4f82-95a9-2808c9edfd7b")
+			(uuid "9e8171ae-48e5-4d88-b868-33f9f2b93a84")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "49c9d915-a56f-4cd3-8d7c-3f7a337eebe6")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 1.35 90)
@@ -169353,7 +169353,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_4")
@@ -169362,7 +169362,7 @@
 			(uuid "cc84b411-35cf-4734-b316-5f7bcaa0bbbb")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U2701-VOUT)")
@@ -173517,7 +173517,7 @@
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "08e3cbe0-4755-498c-9c76-2e9b2c37e4a7")
+			(uuid "240fb19b-98a0-4395-a9b0-04d2c88e7aa0")
 			(effects
 				(font
 					(size 1 1)
@@ -173529,7 +173529,7 @@
 		(property "Value" "10k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "3efb5be1-c164-4155-9d89-3e6bd32fdf64")
+			(uuid "ce050379-a163-43cb-acd7-da663481f001")
 			(effects
 				(font
 					(size 1 1)
@@ -173542,7 +173542,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1014398d-eaf9-44bf-b0a9-d2b05b4ce47d")
+			(uuid "310633a8-2c99-441a-8bc1-5bff5b22def9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -173554,7 +173554,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "594da5a7-e45f-4c19-8b80-22f8d390aa5b")
+			(uuid "da106001-2baf-4ff8-b65d-39814f67153a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -173775,14 +173775,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "97cc20a8-10f2-4f56-8f5d-257d45230a3b")
-		(at 149.247 76.627 90)
+		(at 151.358375 84.422224)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3307"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "48510075-b98c-461d-856c-fe9f83c0f868")
+			(uuid "2920581d-187b-44bb-915a-3a6482421fe6")
 			(effects
 				(font
 					(size 1 1)
@@ -173792,9 +173792,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 90)
+			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "9a808a0c-5fc4-4cb4-a1ea-be93f78cb8fc")
+			(uuid "83cf1b7d-e0a6-4aef-8c86-c36269aa78bf")
 			(effects
 				(font
 					(size 1 1)
@@ -173804,10 +173804,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "cb415c79-22a4-455a-aa93-f460c1d0bd74")
+			(uuid "39c2550d-dfe7-4d14-9123-2574bc8e4600")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -173816,10 +173816,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d5f13b2d-717b-4f05-a7a9-1aabbcce632d")
+			(uuid "1935dd74-d480-4d05-80db-0057fec766db")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -173828,7 +173828,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -173842,7 +173842,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -173856,7 +173856,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -173870,7 +173870,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -173884,7 +173884,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -173929,26 +173929,6 @@
 			(uuid "483271e8-3f39-44b3-a245-e1cced877d7b")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "7b045245-8900-4fee-a978-1fc271f6bb96")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "fc7a1767-30ee-4a6d-bea9-bf89ea56d574")
-		)
-		(fp_line
 			(start -0.8 0.45)
 			(end -0.8 -0.45)
 			(stroke
@@ -173969,14 +173949,24 @@
 			(uuid "b458c014-2d56-40a0-8663-22cfbf50915e")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "c5c3ab9e-08d8-4cf1-9472-8b395421bc62")
+			(layer "B.CrtYd")
+			(uuid "7b045245-8900-4fee-a978-1fc271f6bb96")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "fc7a1767-30ee-4a6d-bea9-bf89ea56d574")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -173989,16 +173979,6 @@
 			(uuid "657d3e0d-3737-4c87-8590-7ec47c1cf9d8")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "7dbbd0c5-6702-45fc-a44a-96dce29c8dbe")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end 0.5 0.25)
 			(stroke
@@ -174008,8 +173988,28 @@
 			(layer "B.Fab")
 			(uuid "1bd8baa4-b819-4a59-80f4-814451ea565a")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "c5c3ab9e-08d8-4cf1-9472-8b395421bc62")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7dbbd0c5-6702-45fc-a44a-96dce29c8dbe")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.Fab")
 			(uuid "7b8c7b78-d9e0-40da-b3d8-2518ec6f68ce")
 			(effects
@@ -174021,7 +174021,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_10")
@@ -174030,7 +174030,7 @@
 			(uuid "9b6b41a5-4cd0-4b47-a906-8d2b0795814d")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U3301-VOUT)")
@@ -175962,14 +175962,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "9a82507f-08da-443a-9377-c19d2dcd1dfe")
-		(at 137.885 78.125 180)
+		(at 139.847 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2307"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "a7ac5569-6867-4786-8b3d-ce5289e97008")
+			(uuid "df829f68-9054-4d16-bb79-ea9b11a2cc71")
 			(effects
 				(font
 					(size 1 1)
@@ -175979,9 +175979,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 0)
+			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "16f97278-fd9a-4440-9827-a732bb3a2203")
+			(uuid "15a1ad12-bfe4-4cb6-b94a-2c79a276c1ff")
 			(effects
 				(font
 					(size 1 1)
@@ -175991,10 +175991,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d7a5fee9-77bd-479f-a24c-26903b477391")
+			(uuid "78d08165-8611-4836-9731-afc1ae0971ea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -176003,10 +176003,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2be66a0d-1ac8-4cfb-abe8-d392fc7edd5c")
+			(uuid "4eeccfe5-ccbe-46a4-994e-3ab67e487c9b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -176015,7 +176015,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -176029,7 +176029,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -176043,7 +176043,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -176057,7 +176057,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -176071,7 +176071,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -176116,26 +176116,6 @@
 			(uuid "8ea780f5-db2f-4d3d-8793-7741bf3833e9")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "3821510a-2246-498c-8f42-7ea2477c48c6")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "389e1e26-7ffc-4f6b-9211-15e17d5d7cf7")
-		)
-		(fp_line
 			(start -0.8 0.45)
 			(end 0.8 0.45)
 			(stroke
@@ -176156,24 +176136,24 @@
 			(uuid "78bf7ee2-5d2e-470c-a2c0-d54e950feab0")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "4adbefa3-39f3-4bfe-9277-303afcf9e511")
+			(layer "B.CrtYd")
+			(uuid "3821510a-2246-498c-8f42-7ea2477c48c6")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "7ff135ff-0b2f-4d32-b390-0d6342bd5b1f")
+			(layer "B.CrtYd")
+			(uuid "389e1e26-7ffc-4f6b-9211-15e17d5d7cf7")
 		)
 		(fp_line
 			(start -0.5 0.25)
@@ -176186,6 +176166,16 @@
 			(uuid "92d5ef46-7ef4-46dc-9286-9af011a28d3e")
 		)
 		(fp_line
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "4adbefa3-39f3-4bfe-9277-303afcf9e511")
+		)
+		(fp_line
 			(start -0.5 -0.25)
 			(end -0.5 0.25)
 			(stroke
@@ -176195,8 +176185,18 @@
 			(layer "B.Fab")
 			(uuid "d212db87-141e-49b4-b358-ae99cecebd97")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7ff135ff-0b2f-4d32-b390-0d6342bd5b1f")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.Fab")
 			(uuid "76e9a5ce-c320-4d59-b8e6-f7a525b2acba")
 			(effects
@@ -176208,7 +176208,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 180)
+			(at -0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_0")
@@ -176217,7 +176217,7 @@
 			(uuid "2730b520-64cf-4506-9a55-1dabaa666319")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 180)
+			(at 0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U2301-VOUT)")
@@ -176805,7 +176805,7 @@
 			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "15d5962a-f020-45a6-aaf1-9dbcb007d699")
+			(uuid "71d1c5b8-896b-46f8-a0af-7fd17b556f99")
 			(effects
 				(font
 					(size 1 1)
@@ -176817,7 +176817,7 @@
 		(property "Value" "0"
 			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "b2cd1031-ca23-42e4-9d55-ac3d39cca3c1")
+			(uuid "f396df32-d826-4e51-99ff-38af9ef8b287")
 			(effects
 				(font
 					(size 1 1)
@@ -176830,7 +176830,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bbe5aa37-e05a-477d-b7f5-6a652f9d1c19")
+			(uuid "eec7bc0d-b6c4-4968-a158-a341d1cb7d76")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -176842,7 +176842,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f2d2a213-4549-4741-9d9c-9ee879bea3af")
+			(uuid "c420ed4d-5d39-4978-a564-57aac34d0ae4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -177374,14 +177374,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "a0e3b61a-0c0c-4197-8398-eabba57a891c")
-		(at 143.247 76.627 90)
+		(at 147.247 76.627 90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3707"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "7fef6920-04a3-4870-a5f4-f45c5eed763a")
+			(uuid "239bf60c-a1b2-45cc-ad85-945a7c56c42d")
 			(effects
 				(font
 					(size 1 1)
@@ -177393,7 +177393,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "04a31fe6-6cac-407c-8ba0-6d9d58d96172")
+			(uuid "17dc9243-8567-4c6b-b79f-1649e148d5a0")
 			(effects
 				(font
 					(size 1 1)
@@ -177406,7 +177406,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9c671837-ddf7-424e-96c9-7f540276abb2")
+			(uuid "18ad6dcb-49c0-402d-80f5-b41e48c79215")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -177418,7 +177418,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "69cae938-c422-4e14-bbea-4469c7ebc051")
+			(uuid "ded28676-6c23-4437-9b31-2773e6e335d8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -179482,14 +179482,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "B.Cu")
 		(uuid "a74b83ec-d962-40d0-8920-75af8bb23f90")
-		(at 144.421 89.643 -90)
+		(at 144.3448 88.8492 -90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C1304"
 			(at 0 1.27 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "41aaa0be-7ab3-431a-a15d-71b36dce0b23")
+			(uuid "49b8783a-144a-46ed-921c-b13551795ee2")
 			(effects
 				(font
 					(size 1 1)
@@ -179501,7 +179501,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 90)
 			(layer "B.Fab")
-			(uuid "35944688-cde2-4938-a8e7-efa738262539")
+			(uuid "a1b93847-702f-42a5-8351-e6b8858d69f9")
 			(effects
 				(font
 					(size 1 1)
@@ -179514,7 +179514,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a51fa45d-c0bf-4f9b-b110-1fc572474b79")
+			(uuid "bad54029-a073-40b1-bfd8-7abc7be2f6b5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -179526,7 +179526,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4d352d4a-5088-4376-a2a5-2ed68cdd90b6")
+			(uuid "11d98481-54fb-40dc-aec4-a12234f4ab86")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -180862,14 +180862,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "B.Cu")
 		(uuid "ab429103-8d8d-4f4e-b71e-e782e9306782")
-		(at 148.739 86.341)
+		(at 148.203696 86.315061)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C1307"
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "6e9d5eb7-b687-436c-9f0a-5f51e18cbb2b")
+			(uuid "5bff04ec-8dc1-4dfb-8bea-59ef796087b3")
 			(effects
 				(font
 					(size 1 1)
@@ -180881,7 +180881,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "4f518958-13df-4354-9b72-e09fc274a890")
+			(uuid "0a9341d1-2ec4-4547-be2a-af9ea46626b1")
 			(effects
 				(font
 					(size 1 1)
@@ -180894,7 +180894,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0d4fdc6e-b2c3-4cc0-ae3c-801eba564bc1")
+			(uuid "1b033b77-defe-45b1-af3a-83d459f8cec2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -180906,7 +180906,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5f7f689a-f157-403f-9be1-80e0cc87ea68")
+			(uuid "a8b142b5-5e29-45e4-9bfa-c8dc290efd54")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -185221,14 +185221,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "ba8251df-8ed4-4599-ad42-9d29bc936500")
-		(at 148.947 92.753 90)
+		(at 146.947 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2807"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "8b1c8501-40a6-47e1-9cb9-8388269af4fc")
+			(uuid "3f98f346-a0f4-4657-8198-ffad038aadcc")
 			(effects
 				(font
 					(size 1 1)
@@ -185240,7 +185240,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "00ed53a2-5c52-48ab-b8fc-934d233a639f")
+			(uuid "b38083d1-c45e-4608-aafd-33af774a02cc")
 			(effects
 				(font
 					(size 1 1)
@@ -185253,7 +185253,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "acc26069-798b-4f0f-a2eb-c757d9a2f0cf")
+			(uuid "218c013c-1fb9-416a-aa8c-1cf06b2cb579")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -185265,7 +185265,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "51260bdd-3692-41a2-bb4f-9cf467ec4e10")
+			(uuid "756fe944-cac2-4074-8298-982ef7b73742")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -185274,7 +185274,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185288,7 +185288,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185302,7 +185302,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185316,7 +185316,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185330,7 +185330,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185355,16 +185355,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 -0.53)
-			(end 0.25 -0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1028b011-df97-4a60-bf95-0e1d23038aa6")
-		)
-		(fp_line
 			(start 0.25 0.53)
 			(end -0.25 0.53)
 			(stroke
@@ -185375,34 +185365,14 @@
 			(uuid "d295cc47-6041-4cc9-9913-a1330ac7de0f")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
+			(start -0.25 -0.53)
+			(end 0.25 -0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "2e847821-d5df-4cda-81c1-6a19372f3e9f")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "86f0e635-2761-43bf-83ed-1e166b13f108")
-		)
-		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "e9556e12-473c-48f3-83d8-11a4b97cb921")
+			(layer "B.SilkS")
+			(uuid "1028b011-df97-4a60-bf95-0e1d23038aa6")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -185415,24 +185385,44 @@
 			(uuid "49708229-c50f-4d23-b16a-1d894fe3bea7")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start -0.8 0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "5318de8a-4668-4461-afed-d8126dece8a2")
+			(layer "B.CrtYd")
+			(uuid "e9556e12-473c-48f3-83d8-11a4b97cb921")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end -0.5 0.25)
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "86f0e635-2761-43bf-83ed-1e166b13f108")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "2e847821-d5df-4cda-81c1-6a19372f3e9f")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "7755fbfa-bb09-4b7f-9917-a181d77cc660")
+			(uuid "ecb546a4-00b2-4f79-99c5-bbe4b7717b02")
 		)
 		(fp_line
 			(start 0.5 0.25)
@@ -185445,14 +185435,24 @@
 			(uuid "8dbc2d1f-30b9-43e3-9cf1-6adfba3e12db")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
+			(start -0.5 -0.25)
+			(end -0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "ecb546a4-00b2-4f79-99c5-bbe4b7717b02")
+			(uuid "7755fbfa-bb09-4b7f-9917-a181d77cc660")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5318de8a-4668-4461-afed-d8126dece8a2")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 1.35 90)
@@ -185467,7 +185467,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_5")
@@ -185476,7 +185476,7 @@
 			(uuid "2a57ebb9-5a87-4e4b-89fe-ecb3467dd916")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U2801-VOUT)")
@@ -185796,14 +185796,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "bfbd0f2f-5649-44e7-a542-e8b860112d58")
-		(at 137.885 79.125 180)
+		(at 145.247 76.627 90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3907"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "4f6ef177-f298-41c9-956c-6dbfc7ada9e3")
+			(uuid "613750c6-30b9-42b4-9717-17552cad1bac")
 			(effects
 				(font
 					(size 1 1)
@@ -185813,9 +185813,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 0)
+			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "65d7d42f-5e48-451a-b2e1-c9b2a599df22")
+			(uuid "458bfdf5-34f4-40a2-b176-44dc66aba5fc")
 			(effects
 				(font
 					(size 1 1)
@@ -185825,10 +185825,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "36f79058-c4ed-4eca-bf96-4f4f21d1a381")
+			(uuid "738afd22-4301-4cdc-aab5-2f63512cef34")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -185837,10 +185837,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "cfd05a8c-02ed-4ba9-bee9-f4d2125cbe7b")
+			(uuid "534cac12-e859-41a8-a9a8-bc66cd4d4a59")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -185849,7 +185849,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185863,7 +185863,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185877,7 +185877,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185891,7 +185891,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185905,7 +185905,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -185930,16 +185930,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.25 0.53)
-			(end -0.25 0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "93782764-3114-4a34-a14d-d54e04ca3dd1")
-		)
-		(fp_line
 			(start -0.25 -0.53)
 			(end 0.25 -0.53)
 			(stroke
@@ -185950,14 +185940,14 @@
 			(uuid "5edae5c3-8fb5-4055-acda-93d5b3115d58")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
+			(start 0.25 0.53)
+			(end -0.25 0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "2d795505-51d4-436f-9516-9199188f3a8d")
+			(layer "B.SilkS")
+			(uuid "93782764-3114-4a34-a14d-d54e04ca3dd1")
 		)
 		(fp_line
 			(start 0.8 -0.45)
@@ -185970,14 +185960,14 @@
 			(uuid "51fe6cae-c51e-4f77-98d9-879fef638278")
 		)
 		(fp_line
-			(start -0.8 0.45)
+			(start 0.8 -0.45)
 			(end 0.8 0.45)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "bc93b9b1-3be0-4231-aeea-5d9a034694f9")
+			(uuid "2d795505-51d4-436f-9516-9199188f3a8d")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -185990,14 +185980,14 @@
 			(uuid "d7290de5-2442-4d9a-a9f1-502b290d0cfc")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
+			(start -0.8 0.45)
+			(end 0.8 0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "fdf67ce7-16d7-427b-b8bb-57a528bb671d")
+			(layer "B.CrtYd")
+			(uuid "bc93b9b1-3be0-4231-aeea-5d9a034694f9")
 		)
 		(fp_line
 			(start 0.5 -0.25)
@@ -186010,16 +186000,6 @@
 			(uuid "d0d08df8-b492-4c15-8e85-56b4c7f985a9")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9623f60d-b7d3-4d61-abfd-f579f73cd287")
-		)
-		(fp_line
 			(start -0.5 -0.25)
 			(end -0.5 0.25)
 			(stroke
@@ -186029,8 +186009,28 @@
 			(layer "B.Fab")
 			(uuid "357490ba-0fdc-4df0-9393-72cba26ede53")
 		)
+		(fp_line
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "fdf67ce7-16d7-427b-b8bb-57a528bb671d")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "9623f60d-b7d3-4d61-abfd-f579f73cd287")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.Fab")
 			(uuid "0dccc861-b8d4-4418-827e-a1acf344dda6")
 			(effects
@@ -186042,7 +186042,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 180)
+			(at -0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_16")
@@ -186051,7 +186051,7 @@
 			(uuid "40c364f5-c25e-4816-83b0-8b2848818c8b")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 180)
+			(at 0.45 0 90)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U3901-VOUT)")
@@ -189893,14 +189893,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "cbc45e00-c6f7-4732-aa36-0bc448ee8ae4")
-		(at 151.358375 86.422224)
+		(at 147.947 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2907"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "3b9496c8-534e-42f2-a3d7-091cea7a6f11")
+			(uuid "ea72d005-7572-4a01-952a-a413af32647e")
 			(effects
 				(font
 					(size 1 1)
@@ -189910,9 +189910,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 0)
+			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "70018205-2b60-4b70-8ca3-42b18af78f43")
+			(uuid "c70ef84f-ca94-4ce8-8235-7d4da7fdd2fc")
 			(effects
 				(font
 					(size 1 1)
@@ -189922,10 +189922,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "23ad173f-5de5-4fdc-b7e4-fe19de20bf57")
+			(uuid "4c33b4cc-f1bd-4c34-be2d-c3c970de1888")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -189934,10 +189934,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a20bf4aa-bc1b-4fda-a92c-6b9e7497c7b6")
+			(uuid "0a9a60c2-cf1f-4332-adeb-c4b81853d0f5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -189946,7 +189946,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -189960,7 +189960,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -189974,7 +189974,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -189988,7 +189988,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -190002,7 +190002,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -190027,16 +190027,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 -0.53)
-			(end 0.25 -0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7923a889-8f68-4a2c-97b6-fb0f23ed6fed")
-		)
-		(fp_line
 			(start 0.25 0.53)
 			(end -0.25 0.53)
 			(stroke
@@ -190047,14 +190037,14 @@
 			(uuid "02e6ddc7-1624-4710-b21b-7c6569d97768")
 		)
 		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
+			(start -0.25 -0.53)
+			(end 0.25 -0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "4c92c202-9b01-4dc4-a9fd-35dba4c7762e")
+			(layer "B.SilkS")
+			(uuid "7923a889-8f68-4a2c-97b6-fb0f23ed6fed")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -190067,14 +190057,14 @@
 			(uuid "1bd22ab7-b76e-4595-adc8-18bec575222a")
 		)
 		(fp_line
-			(start 0.8 -0.45)
+			(start -0.8 0.45)
 			(end -0.8 -0.45)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "B.CrtYd")
-			(uuid "7f28920d-7aff-436b-92be-3c30ea1cb068")
+			(uuid "4c92c202-9b01-4dc4-a9fd-35dba4c7762e")
 		)
 		(fp_line
 			(start 0.8 -0.45)
@@ -190087,14 +190077,14 @@
 			(uuid "583d661b-2f81-4da6-b6e5-675cbf88b5e2")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end -0.5 0.25)
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "5bb9ba2e-c146-4745-b828-55dbcf4fee4c")
+			(layer "B.CrtYd")
+			(uuid "7f28920d-7aff-436b-92be-3c30ea1cb068")
 		)
 		(fp_line
 			(start -0.5 0.25)
@@ -190107,16 +190097,6 @@
 			(uuid "6f026dfc-f556-45aa-b75a-f473d2d7b5e3")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "33713a8b-bf66-4a30-9316-162be31e80d1")
-		)
-		(fp_line
 			(start 0.5 0.25)
 			(end 0.5 -0.25)
 			(stroke
@@ -190126,8 +190106,28 @@
 			(layer "B.Fab")
 			(uuid "83438cd0-217a-4346-bf1a-4ffe68e4d37b")
 		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "5bb9ba2e-c146-4745-b828-55dbcf4fee4c")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "33713a8b-bf66-4a30-9316-162be31e80d1")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 0)
+			(at 0 1.35 90)
 			(layer "B.Fab")
 			(uuid "3815fdb6-6a10-453e-b98a-8641978ce6ad")
 			(effects
@@ -190139,7 +190139,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0)
+			(at -0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_6")
@@ -190148,7 +190148,7 @@
 			(uuid "7a1ae474-e931-4ca5-8de1-eef863e0394a")
 		)
 		(pad "2" smd rect
-			(at 0.45 0)
+			(at 0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U2901-VOUT)")
@@ -190459,7 +190459,7 @@
 			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "1a925f2d-2f51-42f6-898e-dc97ac81ee8e")
+			(uuid "85f734c4-c48a-4efb-b1db-054f7edf8a9a")
 			(effects
 				(font
 					(size 1 1)
@@ -190471,7 +190471,7 @@
 		(property "Value" "10k"
 			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "696f3cd4-52cd-4ea7-a5ed-908b180cd26e")
+			(uuid "87e5ef38-0a6d-4372-9039-74e7e14eba27")
 			(effects
 				(font
 					(size 1 1)
@@ -190484,7 +190484,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4c407f40-08bb-499b-8182-792ba0ffb990")
+			(uuid "07a306d5-2996-4e2b-88c3-823a9ed613a4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -190496,7 +190496,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "fe3dc6ed-4d43-45ed-9b59-9175fc45f026")
+			(uuid "efe6ea31-9a5b-4230-8a9a-400f12ba0b4c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -192613,14 +192613,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "d737d09e-9e93-4eb0-b2ed-571c934a61fa")
-		(at 146.947 92.753 90)
+		(at 142.847 92.753 -90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R2607"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "7057beea-aa90-4a08-84ee-41c29ccb3bc0")
+			(uuid "fab50c14-3a84-4e45-863b-a6800e0f48ef")
 			(effects
 				(font
 					(size 1 1)
@@ -192632,7 +192632,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "3c7565e3-2448-4c3e-8c8e-a237bfca580a")
+			(uuid "c348b28f-507f-470c-ab7f-636e13c7f54d")
 			(effects
 				(font
 					(size 1 1)
@@ -192645,7 +192645,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a3640ddd-45ba-4bd8-8fa1-b05bfe73b19d")
+			(uuid "cb63fc0e-e821-414e-b60a-28a249b7a4e0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -192657,7 +192657,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "292cf62e-d800-4b10-aaf0-5679f40fb0aa")
+			(uuid "1a7cb3b9-8d21-456a-9302-97b827afd30b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -192666,7 +192666,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -192680,7 +192680,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -192694,7 +192694,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -192708,7 +192708,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -192722,7 +192722,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -192747,16 +192747,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.25 -0.53)
-			(end 0.25 -0.53)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ee1c4d71-f106-4338-b451-e877f29d828f")
-		)
-		(fp_line
 			(start 0.25 0.53)
 			(end -0.25 0.53)
 			(stroke
@@ -192767,34 +192757,14 @@
 			(uuid "fe644125-b67d-430d-b3a2-e8157de4c70b")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
+			(start -0.25 -0.53)
+			(end 0.25 -0.53)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "B.CrtYd")
-			(uuid "46487876-cb21-40cf-a52e-a760ed7cce09")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "6481096c-6389-47c1-8bd6-67dbd03c5a3c")
-		)
-		(fp_line
-			(start -0.8 0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "d63a502b-8cf1-4be0-864a-dacab348da5a")
+			(layer "B.SilkS")
+			(uuid "ee1c4d71-f106-4338-b451-e877f29d828f")
 		)
 		(fp_line
 			(start -0.8 0.45)
@@ -192807,24 +192777,44 @@
 			(uuid "5f082068-191f-47cc-8f7d-50829df3fb40")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start -0.8 0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "8bde2c5f-5419-41ba-9b6d-180cac763a4a")
+			(layer "B.CrtYd")
+			(uuid "d63a502b-8cf1-4be0-864a-dacab348da5a")
 		)
 		(fp_line
-			(start -0.5 -0.25)
-			(end -0.5 0.25)
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "6481096c-6389-47c1-8bd6-67dbd03c5a3c")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "46487876-cb21-40cf-a52e-a760ed7cce09")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end 0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "1175cf47-b81b-4449-8a41-ae9c9f319eaa")
+			(uuid "04491fd1-9fb4-4142-b3f9-2b80b9ae07c6")
 		)
 		(fp_line
 			(start 0.5 0.25)
@@ -192837,14 +192827,24 @@
 			(uuid "4109bf9d-5537-4dcb-9ab7-62d80a7e91da")
 		)
 		(fp_line
-			(start -0.5 0.25)
-			(end 0.5 0.25)
+			(start -0.5 -0.25)
+			(end -0.5 0.25)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "B.Fab")
-			(uuid "04491fd1-9fb4-4142-b3f9-2b80b9ae07c6")
+			(uuid "1175cf47-b81b-4449-8a41-ae9c9f319eaa")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8bde2c5f-5419-41ba-9b6d-180cac763a4a")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 1.35 90)
@@ -192859,7 +192859,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_3")
@@ -192868,7 +192868,7 @@
 			(uuid "2f8ec166-b5dd-4caa-b0e7-607995c632bc")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0 270)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U2601-VOUT)")
@@ -198486,14 +198486,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "e3647117-98cb-4855-946c-26796d3cbf5c")
-		(at 148.247 76.627 90)
+		(at 151.358375 86.422224)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3107"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "1033b6bc-47e6-4484-92ec-b57c8c8b4a8a")
+			(uuid "0cba06bf-1db9-4ee8-b2c9-7d5ad6443be1")
 			(effects
 				(font
 					(size 1 1)
@@ -198503,9 +198503,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 90)
+			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "007664cd-1411-4820-ad5d-896e44f2ddb3")
+			(uuid "4b42fa59-c136-47dc-867c-906d35d2505d")
 			(effects
 				(font
 					(size 1 1)
@@ -198515,10 +198515,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "badafb38-6252-449e-9384-c8034c8b211c")
+			(uuid "37a5c8c3-619a-43e3-936a-41b593e5aa5a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -198527,10 +198527,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4988b3cf-0e44-4c0f-9ee5-2d01302d6eaf")
+			(uuid "51d5fec1-ab3d-4dfc-b400-a54d1b4a5630")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -198539,7 +198539,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -198553,7 +198553,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -198567,7 +198567,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -198581,7 +198581,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -198595,7 +198595,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -198640,26 +198640,6 @@
 			(uuid "1b616bdb-01e1-47b7-81bd-3c166e5daa04")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "79a4d06e-f929-44af-9576-ebfdb4ecd479")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "1a6ab456-be79-46e4-8700-bc1dfc3df9f1")
-		)
-		(fp_line
 			(start -0.8 0.45)
 			(end -0.8 -0.45)
 			(stroke
@@ -198680,14 +198660,24 @@
 			(uuid "11d4bf7d-54aa-4556-9d3f-95e1fb03dc09")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "7b86c137-5463-4883-92d7-f684596a24d2")
+			(layer "B.CrtYd")
+			(uuid "79a4d06e-f929-44af-9576-ebfdb4ecd479")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "1a6ab456-be79-46e4-8700-bc1dfc3df9f1")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -198700,16 +198690,6 @@
 			(uuid "9dda952a-4e93-4b88-859d-30c69218d4eb")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "d7dc8a6f-e90b-4d51-8c30-8cc01338bd2e")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end 0.5 0.25)
 			(stroke
@@ -198719,8 +198699,28 @@
 			(layer "B.Fab")
 			(uuid "ac4e649d-d1b9-4ede-8309-69f96ec0df2a")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7b86c137-5463-4883-92d7-f684596a24d2")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "d7dc8a6f-e90b-4d51-8c30-8cc01338bd2e")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.Fab")
 			(uuid "6953df6d-053b-46c9-adf1-e4cf8fb2f47c")
 			(effects
@@ -198732,7 +198732,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_8")
@@ -198741,7 +198741,7 @@
 			(uuid "af3b20bc-1e3f-4d48-b177-43a6baf553c6")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U3101-VOUT)")
@@ -199479,14 +199479,14 @@
 	(footprint "project_lib:C_0402"
 		(layer "B.Cu")
 		(uuid "e4a29f3a-8216-4c7d-891d-940aa6fc558b")
-		(at 144.421 81.007 90)
+		(at 144.3448 81.7944 90)
 		(descr "Capacitor SMD 0402, reflow soldering, AVX (see smccp.pdf)")
 		(tags "capacitor 0402")
 		(property "Reference" "C1301"
 			(at 0 1.27 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "c3f2e612-1078-479d-90c7-a7e8e869dd69")
+			(uuid "16898ac8-c715-403a-a406-91676f067626")
 			(effects
 				(font
 					(size 1 1)
@@ -199498,7 +199498,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 90)
 			(layer "B.Fab")
-			(uuid "978d8f24-d90e-4eb7-b700-219957e9b506")
+			(uuid "a70ce474-47d2-4094-8061-fa56f6437c4c")
 			(effects
 				(font
 					(size 1 1)
@@ -199511,7 +199511,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7d6fb5e6-4e20-47c4-9617-fb748c8cb894")
+			(uuid "1a7a46b4-397a-4c58-a021-d1cc8841ba5d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -199523,7 +199523,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "43a5e60b-7284-4352-aa3a-cd8fcb1feb03")
+			(uuid "21e7e852-fa83-48f4-87eb-7ae30bc8c24f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -201107,14 +201107,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "e865b7d2-c1ff-4c6b-aaf9-47c05bc28644")
-		(at 145.247 76.627 90)
+		(at 146.247 76.627 90)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3807"
 			(at 0 1.35 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "2534362f-9b7c-4435-97ff-ee5c6243bbb0")
+			(uuid "75a3749a-de7d-441a-a3dd-a5af6ecaf1ab")
 			(effects
 				(font
 					(size 1 1)
@@ -201126,7 +201126,7 @@
 		(property "Value" "1k"
 			(at 0 -1.45 90)
 			(layer "B.Fab")
-			(uuid "13b94cf4-2cf4-4765-8bd9-35fed7389c9a")
+			(uuid "32dda903-60b6-4452-a1b4-8c92dc58155e")
 			(effects
 				(font
 					(size 1 1)
@@ -201139,7 +201139,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "50f96d52-c38c-4990-9c2f-ed9e1e275d9a")
+			(uuid "5bbd3d94-efea-41c8-b05a-2024c2b1506d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -201151,7 +201151,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7c9ece62-8de0-422d-bd8b-f753d98c1c05")
+			(uuid "0fb41c8c-13f7-4ef8-bcf1-a9a7156450e2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -201386,14 +201386,14 @@
 	(footprint "project_lib:R_0402"
 		(layer "B.Cu")
 		(uuid "e8c0b2f8-3356-413f-a76f-0f9fbab7ef01")
-		(at 147.247 76.627 90)
+		(at 151.358375 85.422224)
 		(descr "Resistor SMD 0402, reflow soldering, Vishay (see dcrcw.pdf)")
 		(tags "resistor 0402")
 		(property "Reference" "R3207"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "2463030c-0b9a-4b31-9b8f-cbf924b7d09a")
+			(uuid "8bb3dcd5-9e35-4eb6-abe7-d2ea984591b5")
 			(effects
 				(font
 					(size 1 1)
@@ -201403,9 +201403,9 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.45 90)
+			(at 0 -1.45 0)
 			(layer "B.Fab")
-			(uuid "f5c96749-eb76-4631-800a-649b1b880753")
+			(uuid "a7563488-c8f9-4f4b-8fe0-31890291f65a")
 			(effects
 				(font
 					(size 1 1)
@@ -201415,10 +201415,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c579edc5-4da5-4e20-a011-2a1b4df23852")
+			(uuid "77bc075c-cfb8-4cd8-83e4-949d60e879a4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -201427,10 +201427,10 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2b544acc-2d46-45c6-a594-3864434aed06")
+			(uuid "14a78414-619c-4edb-a974-f2aa2aad9d66")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -201439,7 +201439,7 @@
 			)
 		)
 		(property "display_footprint" "0402"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -201453,7 +201453,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -201467,7 +201467,7 @@
 			)
 		)
 		(property "Wattage" "1/16W"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -201481,7 +201481,7 @@
 			)
 		)
 		(property "Digi-Key PN" "311-1.00KLRCT-ND"
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -201495,7 +201495,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 0 0 270)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -201540,26 +201540,6 @@
 			(uuid "7a0bab50-e595-422e-9ccf-497fda3044ff")
 		)
 		(fp_line
-			(start 0.8 -0.45)
-			(end -0.8 -0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "b7c9f401-d723-4876-916d-4478576c1aec")
-		)
-		(fp_line
-			(start 0.8 -0.45)
-			(end 0.8 0.45)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "5e4d9b97-f70c-4ac2-9541-aaa454913ba7")
-		)
-		(fp_line
 			(start -0.8 0.45)
 			(end -0.8 -0.45)
 			(stroke
@@ -201580,14 +201560,24 @@
 			(uuid "da1d6699-7588-4ecc-b017-d74b15377d46")
 		)
 		(fp_line
-			(start 0.5 -0.25)
-			(end -0.5 -0.25)
+			(start 0.8 -0.45)
+			(end -0.8 -0.45)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "B.Fab")
-			(uuid "f72bfc66-a128-42e4-bc64-3ee3cd05366e")
+			(layer "B.CrtYd")
+			(uuid "b7c9f401-d723-4876-916d-4478576c1aec")
+		)
+		(fp_line
+			(start 0.8 -0.45)
+			(end 0.8 0.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "B.CrtYd")
+			(uuid "5e4d9b97-f70c-4ac2-9541-aaa454913ba7")
 		)
 		(fp_line
 			(start -0.5 -0.25)
@@ -201600,16 +201590,6 @@
 			(uuid "231dea04-8afb-4d59-afcf-d675bb22c3db")
 		)
 		(fp_line
-			(start 0.5 0.25)
-			(end 0.5 -0.25)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "7bb0544c-e003-4ebc-bf5d-df4f003a686e")
-		)
-		(fp_line
 			(start -0.5 0.25)
 			(end 0.5 0.25)
 			(stroke
@@ -201619,8 +201599,28 @@
 			(layer "B.Fab")
 			(uuid "65d0b9f8-f061-45ef-ad42-bf9d179d0dba")
 		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f72bfc66-a128-42e4-bc64-3ee3cd05366e")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "7bb0544c-e003-4ebc-bf5d-df4f003a686e")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.35 90)
+			(at 0 1.35 0)
 			(layer "B.Fab")
 			(uuid "8cf046de-2158-4344-99e6-162df7174f67")
 			(effects
@@ -201632,7 +201632,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.45 0 90)
+			(at -0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CURRENT_SENSE_9")
@@ -201641,7 +201641,7 @@
 			(uuid "51a9af4e-026b-48b7-bbb9-dcc909ed45e8")
 		)
 		(pad "2" smd rect
-			(at 0.45 0 90)
+			(at 0.45 0)
 			(size 0.4 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "Net-(U3201-VOUT)")
@@ -203146,7 +203146,7 @@
 			(at 0 1.27 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "f41e6261-3070-4860-9971-705a434c1bd4")
+			(uuid "e71a4010-859f-4a12-98d0-37133f5846ea")
 			(effects
 				(font
 					(size 1 1)
@@ -203158,7 +203158,7 @@
 		(property "Value" "0.1uF"
 			(at 0 -1.27 0)
 			(layer "B.Fab")
-			(uuid "272c0a80-f4b0-4b62-9c7f-a30ea659bb81")
+			(uuid "5e36ade2-f8bc-4844-842a-291b33428e69")
 			(effects
 				(font
 					(size 1 1)
@@ -203171,7 +203171,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f4438e63-41ff-4f34-b719-a5170a35e598")
+			(uuid "437e895a-1ce6-4b57-8c2f-6fd6558d4fa0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -203183,7 +203183,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "292622c4-ee53-46bb-a4d4-e9141ce80729")
+			(uuid "8bfb2042-83d5-4363-8a43-2c05adfb07ee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -207416,7 +207416,7 @@
 			(at 0 1.5 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "a2a5368b-f6eb-4fe2-add2-1d564c0ce20d")
+			(uuid "1bb85f01-8295-498b-8835-f60901067c7c")
 			(effects
 				(font
 					(size 1 1)
@@ -207428,7 +207428,7 @@
 		(property "Value" "10uF"
 			(at 0 -1.75 0)
 			(layer "B.Fab")
-			(uuid "97c2ef4b-2daa-4a8a-89be-da0b3accd820")
+			(uuid "f048695b-d936-48d0-9504-8f64f6cf31a8")
 			(effects
 				(font
 					(size 1 1)
@@ -207441,7 +207441,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d5101ce9-42de-441f-a6ee-6e1ff1ee29d7")
+			(uuid "9d6710f9-9c29-4549-bdce-d1dce5e3d66d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -207453,7 +207453,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bf5700cb-0ccf-4064-8b71-cae15497b1a8")
+			(uuid "b607564b-d6ee-4d4f-a7d0-5610870ccf44")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -208516,7 +208516,7 @@
 			(at 0 1.27 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "0de65647-fbf3-455a-864b-c01cf867b1a2")
+			(uuid "9b40d44e-5ee6-499e-9646-a492e56c6533")
 			(effects
 				(font
 					(size 1 1)
@@ -208528,7 +208528,7 @@
 		(property "Value" "10uF"
 			(at 0 -1.27 90)
 			(layer "B.Fab")
-			(uuid "6948dc1e-e06c-4540-98ce-c034ca7c4fbb")
+			(uuid "14041fa1-77f7-4128-9139-3c7f22e0d782")
 			(effects
 				(font
 					(size 1 1)
@@ -208541,7 +208541,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8c0b1aff-a46e-42ee-bdac-21c3c8285fb3")
+			(uuid "b072eec1-689f-4fec-a1ed-8e2b2f5ecb20")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -208553,7 +208553,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "172d0936-887d-442e-a88b-6f9130bb131c")
+			(uuid "c58d4db1-84ea-456b-b932-3a20123847eb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -210126,6 +210126,14 @@
 		(uuid "1309184c-542d-4352-88f8-a835ea553fbd")
 	)
 	(segment
+		(start 141.0229 100.8952)
+		(end 142.0558 100.8952)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "1b6f6417-5789-429e-ba3a-736f9860cbed")
+	)
+	(segment
 		(start 77.784361 48.809615)
 		(end 77.784361 48.297961)
 		(width 0.15)
@@ -210140,6 +210148,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "26151311-b1ab-436c-8cf1-60dd16d3af40")
+	)
+	(segment
+		(start 142.0558 100.8952)
+		(end 142.0622 100.8888)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "2b94bafe-cf8c-452f-be96-21d2192def67")
 	)
 	(segment
 		(start 139.055163 110.980536)
@@ -210260,6 +210276,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "63e3cd0d-a729-4809-b69a-db7b33d8d5b9")
+	)
+	(segment
+		(start 144.5458 101.6452)
+		(end 144.399 101.4984)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "68b25ff7-2dc0-46e1-b0f9-1902248fbfb3")
 	)
 	(segment
 		(start 89.784361 48.297961)
@@ -210406,6 +210430,14 @@
 		(uuid "a287dcda-6ee1-4b28-b0e4-065929cd1aee")
 	)
 	(segment
+		(start 141.0229 99.9452)
+		(end 141.9644 99.9452)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "acb56e17-16c1-4c29-93cf-52256546dfac")
+	)
+	(segment
 		(start 125.784361 48.809615)
 		(end 125.784361 48.297961)
 		(width 0.15)
@@ -210454,6 +210486,14 @@
 		(uuid "dd740642-fdce-4620-b34e-d2962499e3a5")
 	)
 	(segment
+		(start 145.2324 101.6452)
+		(end 144.5458 101.6452)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "dd77bcde-eb8a-447f-967b-ca298a475cfe")
+	)
+	(segment
 		(start 77.784361 48.297961)
 		(end 77.721 48.2346)
 		(width 0.15)
@@ -210468,6 +210508,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "f6337e74-f58d-4607-9945-4d218bfdba1a")
+	)
+	(segment
+		(start 141.9644 99.9452)
+		(end 142.0114 99.8982)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "fddd0d9b-253b-45d5-a15e-5b1928abc20e")
 	)
 	(via
 		(at 164.236124 112.952551)
@@ -210868,6 +210916,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "500b9018-cb25-49f1-a737-9ae0b93c4ab1")
+	)
+	(via
+		(at 142.0876 101.9302)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "50570052-fa3a-4b70-a3d3-dd08fb145bfa")
 	)
 	(via
 		(at 163.118524 111.555551)
@@ -211486,6 +211542,14 @@
 		(uuid "d6c68d32-df31-4d8f-9fb1-0d733bc299a3")
 	)
 	(via
+		(at 142.0114 99.8982)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "d754d0b8-98fa-4984-a310-acb41c619506")
+	)
+	(via
 		(at 162.813163 109.480536)
 		(size 0.3)
 		(drill 0.15)
@@ -211516,6 +211580,14 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "df19bbe5-3763-4514-964d-9c3088d83fab")
+	)
+	(via
+		(at 142.0622 100.8888)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "e0c4779d-0076-47b7-b5df-a7467b6e2f16")
 	)
 	(via
 		(at 90.305163 109.480536)
@@ -211622,6 +211694,14 @@
 		(uuid "f82c8cb4-43cc-453e-a75c-2900603c8037")
 	)
 	(via
+		(at 144.399 101.4984)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "GND")
+		(uuid "f857d108-6005-4cfb-afe4-ee204cbf64e7")
+	)
+	(via
 		(at 174.02636 50.309615)
 		(size 0.3)
 		(drill 0.15)
@@ -211660,6 +211740,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "01bf948a-d8e7-455d-9dd5-6086ea74ccfc")
+	)
+	(segment
+		(start 142.0686 101.9112)
+		(end 142.0876 101.9302)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "040eca0d-fc46-4616-ad46-ec1ce9536765")
 	)
 	(segment
 		(start 162.813163 110.030536)
@@ -211702,6 +211790,14 @@
 		(uuid "0d6b6a5d-28eb-4ae3-8a66-7c989fff1219")
 	)
 	(segment
+		(start 141.6168 100.8888)
+		(end 141.6104 100.8952)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "0d89d67a-d7b5-4595-97f5-598ceb915c44")
+	)
+	(segment
 		(start 55.042361 49.759615)
 		(end 55.042361 50.308465)
 		(width 0.15)
@@ -211724,6 +211820,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "1388aa17-a386-4dc7-96af-fd4aa6a673a1")
+	)
+	(segment
+		(start 142.0622 100.8888)
+		(end 141.6168 100.8888)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "1c634ca2-3fda-4d05-b9fa-c931c394e177")
 	)
 	(segment
 		(start 77.010361 46.841615)
@@ -211780,6 +211884,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "2105b221-7c33-4d1e-9663-4cbf33964daf")
+	)
+	(segment
+		(start 141.6294 99.8982)
+		(end 141.6104 99.8792)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "226bd787-844d-4406-adf2-20824191e1c3")
 	)
 	(segment
 		(start 149.010361 46.841615)
@@ -211908,6 +212020,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "34504abc-5aac-4d38-8c6d-2d5acd0ba0fd")
+	)
+	(segment
+		(start 141.1414 100.8952)
+		(end 141.6104 100.8952)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "3625fa15-e133-42b4-9156-bf44a10c0914")
 	)
 	(segment
 		(start 90.026361 49.759615)
@@ -212302,6 +212422,14 @@
 		(uuid "853b38b5-5ffb-43b7-981e-9707232d6a19")
 	)
 	(segment
+		(start 140.6364 100.9532)
+		(end 141.0834 100.9532)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "860ff625-5833-49ac-a43a-6d58df7a4f4b")
+	)
+	(segment
 		(start 125.797163 110.030536)
 		(end 125.797163 109.481686)
 		(width 0.15)
@@ -212412,6 +212540,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "987f1ba8-e139-47e5-96a2-ca8ae0920978")
+	)
+	(segment
+		(start 141.6104 101.9112)
+		(end 142.0686 101.9112)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "9bdad6d7-27b0-4c6c-8504-60882ff56fea")
 	)
 	(segment
 		(start 77.797163 109.481686)
@@ -212718,6 +212854,14 @@
 		(uuid "d3d8055d-0657-448a-914a-0a44064da469")
 	)
 	(segment
+		(start 141.0834 100.9532)
+		(end 141.1414 100.8952)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "d469f96b-c9df-4e56-8b96-f90f43cd56d2")
+	)
+	(segment
 		(start 88.781163 112.948536)
 		(end 88.226939 112.948536)
 		(width 0.15)
@@ -212820,6 +212964,14 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "ecacd25a-909d-43da-adf0-5d538bbc4ff5")
+	)
+	(segment
+		(start 142.0114 99.8982)
+		(end 141.6294 99.8982)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "GND")
+		(uuid "ee338846-948e-46cf-9281-bc091190abb6")
 	)
 	(segment
 		(start 92.058361 46.841615)
@@ -213862,6 +214014,14 @@
 		(uuid "e0d70b47-b298-49f0-8cf0-a43d96d9bdf7")
 	)
 	(segment
+		(start 143.3575 101.9048)
+		(end 143.2979 101.8452)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "e2531c1c-b258-4f34-af73-730cd9063bb5")
+	)
+	(segment
 		(start 88.781163 113.40919)
 		(end 88.781724 113.409751)
 		(width 0.15)
@@ -214036,6 +214196,14 @@
 		(layer "F.Cu")
 		(net "+3.3V")
 		(uuid "fceb671c-9c98-4a00-b6b5-0c8b18fae9fb")
+	)
+	(segment
+		(start 144.145 101.9048)
+		(end 143.3575 101.9048)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "+3.3V")
+		(uuid "fe8af05d-3fc8-4142-bcac-231f8e110406")
 	)
 	(segment
 		(start 177.695854 102.5132)
@@ -214462,6 +214630,14 @@
 		(uuid "afd5ff3b-e328-4988-87ce-907d3f5dc982")
 	)
 	(via
+		(at 144.145 101.9048)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "+3.3V")
+		(uuid "b04b8567-dcc2-4023-9820-55fcfddccd90")
+	)
+	(via
 		(at 150.051724 107.262951)
 		(size 0.3)
 		(drill 0.15)
@@ -214676,6 +214852,14 @@
 		(layer "B.Cu")
 		(net "+3.3V")
 		(uuid "06fa5824-de91-4018-85c2-6b83470c027f")
+	)
+	(segment
+		(start 144.1386 101.9112)
+		(end 144.145 101.9048)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "+3.3V")
+		(uuid "071263ae-3a89-42c3-bb76-0f67ff02f530")
 	)
 	(segment
 		(start 102.026361 50.859615)
@@ -215060,6 +215244,14 @@
 		(layer "B.Cu")
 		(net "+3.3V")
 		(uuid "b08d04d6-bf47-4b5b-82fd-93aa47b4d8a0")
+	)
+	(segment
+		(start 142.7104 101.9112)
+		(end 144.1386 101.9112)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "+3.3V")
+		(uuid "b60627fe-4008-4f97-9ba8-97b0c7dcb364")
 	)
 	(segment
 		(start 171.549615 101.242639)
@@ -221605,6 +221797,30 @@
 		(net "POS3P3_PGOOD")
 		(uuid "a379bfd9-293b-464d-a63d-74daabe82486")
 	)
+	(segment
+		(start 141.0141 101.854)
+		(end 141.0229 101.8452)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Reference_Enable")
+		(uuid "1efbed94-3fe4-43a2-8614-357d52868d0f")
+	)
+	(segment
+		(start 139.9032 101.854)
+		(end 141.0141 101.854)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Reference_Enable")
+		(uuid "6f442d7d-e223-489a-abdf-2f1b9103178a")
+	)
+	(via
+		(at 139.9032 101.854)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "Reference_Enable")
+		(uuid "18879a71-e431-43d8-8e2e-b40abed72041")
+	)
 	(via
 		(at 145.65 86.3)
 		(size 0.3)
@@ -221612,6 +221828,22 @@
 		(layers "F.Cu" "B.Cu")
 		(net "Reference_Enable")
 		(uuid "926a351f-8932-42b0-9240-8a2d4d41657a")
+	)
+	(segment
+		(start 139.904 101.8532)
+		(end 139.9032 101.854)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Reference_Enable")
+		(uuid "2870673c-f374-45c7-8aba-bc4223d03767")
+	)
+	(segment
+		(start 140.6364 101.8532)
+		(end 139.904 101.8532)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Reference_Enable")
+		(uuid "6e383ae0-e7d5-4ae7-bc0b-1fd899cb0017")
 	)
 	(via
 		(at 146.3 86.3)
@@ -227310,6 +227542,86 @@
 		(uuid "f6efbbbb-ccb9-4f23-bb24-7362e7b73196")
 	)
 	(segment
+		(start 145.2324 101.1452)
+		(end 144.6808 101.1452)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "062c3806-5d5d-4a67-ba6d-9272784ad4b4")
+	)
+	(segment
+		(start 144.5768 101.0412)
+		(end 144.5768 100.6856)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "15078e43-8b98-449e-a14e-e340daa0d6b3")
+	)
+	(segment
+		(start 144.5768 100.6856)
+		(end 144.2212 100.33)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "22438cc4-9254-4c4f-9bc8-a94d4e0b4ff9")
+	)
+	(segment
+		(start 144.6808 101.1452)
+		(end 144.5768 101.0412)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "3dc33e28-f315-40dc-abbb-bc3ed15541e4")
+	)
+	(segment
+		(start 144.2174 99.9452)
+		(end 144.2212 99.949)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "8822bf22-0398-4878-8a9e-7de9fef5e5dc")
+	)
+	(segment
+		(start 144.2212 100.33)
+		(end 144.2212 99.949)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "97c0ea78-e49c-4fa6-930d-5c5d63a5a345")
+	)
+	(segment
+		(start 143.2979 99.9452)
+		(end 144.2174 99.9452)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "f81f8560-61bf-4597-9df2-82e8dfc8f253")
+	)
+	(via
+		(at 144.2212 99.949)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "7459998e-8ba6-4047-8d42-ce3808e9739e")
+	)
+	(segment
+		(start 144.1514 99.8792)
+		(end 142.7104 99.8792)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "2fde7c5f-7906-437e-9cd6-604ebc65a78d")
+	)
+	(segment
+		(start 144.2212 99.949)
+		(end 144.1514 99.8792)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Net-(U2001-VREF)")
+		(uuid "3a52a254-94c7-4ec9-a7b2-296afe43838d")
+	)
+	(segment
 		(start 175.816815 99.109039)
 		(end 175.816815 98.702639)
 		(width 0.15)
@@ -229380,6 +229692,46 @@
 		(layer "B.Cu")
 		(net "/current_sense_9/CT9_IN+")
 		(uuid "9a7fc26b-f5be-4846-bc45-4ccac97e8396")
+	)
+	(segment
+		(start 143.3169 100.9142)
+		(end 143.2979 100.8952)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-NR)")
+		(uuid "2586dd55-7f5d-40bc-be5d-597e5bb33f92")
+	)
+	(segment
+		(start 144.145 100.9142)
+		(end 143.3169 100.9142)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U2001-NR)")
+		(uuid "2fc89da8-c05f-4e20-b510-1bcd7305e350")
+	)
+	(via
+		(at 144.145 100.9142)
+		(size 0.3)
+		(drill 0.15)
+		(layers "F.Cu" "B.Cu")
+		(net "Net-(U2001-NR)")
+		(uuid "2de29064-47a3-41b8-adf3-f4edc7a5fa93")
+	)
+	(segment
+		(start 142.7104 100.8952)
+		(end 144.126 100.8952)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Net-(U2001-NR)")
+		(uuid "18886371-626f-4ccd-8e25-3674a3ef6bda")
+	)
+	(segment
+		(start 144.126 100.8952)
+		(end 144.145 100.9142)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Net-(U2001-NR)")
+		(uuid "272c0578-2d3d-4520-ba25-59645e8459ed")
 	)
 	(group "Ambient Temp"
 		(uuid "6bdd8e4a-9add-42c6-ad62-da3f01ce0332")
