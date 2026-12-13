@@ -76,24 +76,24 @@
           "width": 0.0
         },
         {
-          "gap": 0.127,
-          "via_gap": 0.15,
-          "width": 0.12
-        },
-        {
-          "gap": 0.127,
-          "via_gap": 0.15,
-          "width": 0.165
-        },
-        {
           "gap": 0.2,
           "via_gap": 0.2,
           "width": 0.11
         },
         {
+          "gap": 0.127,
+          "via_gap": 0.15,
+          "width": 0.12
+        },
+        {
           "gap": 0.2,
           "via_gap": 0.2,
           "width": 0.157
+        },
+        {
+          "gap": 0.127,
+          "via_gap": 0.15,
+          "width": 0.165
         }
       ],
       "drc_exclusions": [],
@@ -233,14 +233,14 @@
         0.0,
         0.09,
         0.1,
+        0.122,
         0.127,
         0.15,
         0.2,
+        0.213,
         0.3,
         0.5,
-        1.0,
-        0.122,
-        0.213
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -270,8 +270,8 @@
       },
       "via_dimensions": [
         {
-          "diameter": 0.25,
-          "drill": 0.15
+          "diameter": 0.0,
+          "drill": 0.0
         },
         {
           "diameter": 0.3,
