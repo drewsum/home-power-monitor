@@ -210023,10 +210023,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "+3.3V"
-		(at 111.64681 72.932064 0)
+	(gr_text "+12VIN"
+		(at 55.50427 67.941021 0)
 		(layer "F.SilkS")
-		(uuid "4d22311f-3e1d-41f8-9877-83c6dac6514a")
+		(uuid "08b465b5-41fb-4c48-9e81-21e015ddaa41")
 		(effects
 			(font
 				(size 1 1)
@@ -210035,9 +210035,20 @@
 		)
 	)
 	(gr_text "+12V"
-		(at 62.87027 62.099021 90)
+		(at 66.2432 58.8264 0)
 		(layer "F.SilkS")
 		(uuid "cac2da68-96a0-4831-90f3-185b9973611e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "+3.3V"
+		(at 111.64681 72.932064 0)
+		(layer "F.SilkS")
+		(uuid "4d22311f-3e1d-41f8-9877-83c6dac6514a")
 		(effects
 			(font
 				(size 1 1)
@@ -210067,17 +210078,6 @@
 				(thickness 0.15)
 			)
 			(justify left)
-		)
-	)
-	(gr_text "+12VIN"
-		(at 55.50427 67.941021 180)
-		(layer "F.SilkS")
-		(uuid "08b465b5-41fb-4c48-9e81-21e015ddaa41")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
 		)
 	)
 	(gr_text "+1.2V_ETH"
