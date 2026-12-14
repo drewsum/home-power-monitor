@@ -219,5 +219,16 @@
 		(uuid "551d60ad-87e3-481a-8fce-52bb99516fba")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../project_lib/3d_models/L_APV_ANR5020.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 
 )

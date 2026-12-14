@@ -368,7 +368,7 @@
 		(uuid "13ce3be3-0540-4a23-822d-78e8af52ac94")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../project_lib/3d_models/Texas_DSBGA-12_1.36x1.86mm_Layout3x4_P0.5mm.step"
+	(model "${KIPRJMOD}/../../project_lib/3d_models/Texas_DSBGA-12_1.65x1.39mm_Layout3x4_P0.4mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

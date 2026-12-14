@@ -125,4 +125,15 @@
 		(uuid "108b9b74-8f6f-4913-bcd6-442fcb7a8a69")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../project_lib/3d_models/Abracon_ASE_3.2x2.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

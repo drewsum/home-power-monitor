@@ -411,4 +411,15 @@
 		(uuid "82b0333b-96b2-4fb1-ba4a-16cd4efb95f8")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../project_lib/3d_models/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
