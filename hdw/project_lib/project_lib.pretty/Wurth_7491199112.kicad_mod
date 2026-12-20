@@ -226,5 +226,16 @@
 		(roundrect_rratio 0.2)
 		(uuid "8f77c7e5-648f-4a3d-96bf-293c55dbc0eb")
 	)
+	(model "${KIPRJMOD}/../../project_lib/3d_models/Wurth_7491199112.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 	(embedded_fonts no)
 )

@@ -470,6 +470,16 @@
 		(remove_unused_layers no)
 		(uuid "4999758c-1170-4947-8bee-697a99420d56")
 	)
+	(model "${KIPRJMOD}/../../project_lib/3d_models/RJ45_Abracon_ARJP11A-MA_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 	(embedded_fonts no)
-
 )
