@@ -279,14 +279,6 @@
         {
           "diameter": 0.3,
           "drill": 0.15
-        },
-        {
-          "diameter": 0.4,
-          "drill": 0.2
-        },
-        {
-          "diameter": 0.6,
-          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -875,7 +867,7 @@
         "uuid": "011255fd-ec8d-4a71-97cb-a26809b169e1"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C2007,R2006",
     "variants": [
       {
         "name": "Development"
