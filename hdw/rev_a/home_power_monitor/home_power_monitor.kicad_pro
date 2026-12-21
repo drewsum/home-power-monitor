@@ -867,7 +867,7 @@
         "uuid": "011255fd-ec8d-4a71-97cb-a26809b169e1"
       }
     ],
-    "used_designators": "C2007,R2006",
+    "used_designators": "#PWR1521,C2007,R1515,R2006",
     "variants": [
       {
         "name": "Development"
