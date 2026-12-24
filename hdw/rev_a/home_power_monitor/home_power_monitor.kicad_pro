@@ -1014,6 +1014,9 @@
     "used_designators": "#PWR1521,C2007,R1515,R2006",
     "variants": [
       {
+        "name": "Development Config"
+      },
+      {
         "name": "Development"
       }
     ]

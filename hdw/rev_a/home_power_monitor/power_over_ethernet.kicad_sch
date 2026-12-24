@@ -10085,6 +10085,10 @@
 						(name "Development")
 						(dnp no)
 					)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 		)
@@ -12198,6 +12202,10 @@
 					(unit 1)
 					(variant
 						(name "Development")
+						(dnp no)
+					)
+					(variant
+						(name "Development Config")
 						(dnp no)
 					)
 				)

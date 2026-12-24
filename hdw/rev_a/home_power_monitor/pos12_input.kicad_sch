@@ -6436,6 +6436,10 @@
 						(name "Development")
 						(dnp no)
 					)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 			(project "Audio_Visualiser_DSP"
@@ -8929,6 +8933,10 @@
 					(unit 1)
 					(variant
 						(name "Development")
+						(dnp no)
+					)
+					(variant
+						(name "Development Config")
 						(dnp no)
 					)
 				)

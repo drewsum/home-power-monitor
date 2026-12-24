@@ -214,6 +214,9 @@
 	)
 	(variants
 		(variant
+			(name "Development Config")
+		)
+		(variant
 			(name "Development")
 		)
 	)
@@ -1537,6 +1540,10 @@
 			(pintype "power_in")
 			(uuid "06275346-376f-4c3f-b317-243ab05b3c07")
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/SOIC-8_3.9x4.9mm_P1.27mm.step"
 			(offset
@@ -1821,6 +1828,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -4092,6 +4103,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -20949,6 +20964,10 @@
 			(pintype "passive")
 			(uuid "58d03a28-2024-490c-84b3-8348ba4cfba9")
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
 			(offset
@@ -25968,6 +25987,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -37166,6 +37189,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/R_0402_1005Metric.step"
 			(offset
@@ -38777,6 +38804,10 @@
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "e9602693-f5f5-4d1b-904b-796cffc1e886")
+		)
+		(variant
+			(name "Development Config")
+			(dnp no)
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/D_SOD-923.step"
@@ -43060,6 +43091,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -53369,6 +53404,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm.step"
 			(offset
@@ -53636,6 +53675,10 @@
 			(net "GND")
 			(pintype "passive")
 			(uuid "97608389-5645-4276-ad64-df52da0b3a27")
+		)
+		(variant
+			(name "Development Config")
+			(dnp no)
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
@@ -53921,6 +53964,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -82522,6 +82569,10 @@
 			(pintype "passive")
 			(uuid "0755dccc-76bd-45d4-ba59-397ac6e0bae3")
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
 			(offset
@@ -86854,6 +86905,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -101292,6 +101347,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/R_0402_1005Metric.step"
 			(offset
@@ -113104,6 +113163,10 @@
 			(pintype "passive")
 			(uuid "e10ec834-abb1-40c8-8a11-efd021b6c82f")
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
 			(offset
@@ -113661,6 +113724,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -129650,6 +129717,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/Texas_DSBGA-12_1.65x1.39mm_Layout3x4_P0.4mm.step"
 			(offset
@@ -136927,6 +136998,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/R_0402_1005Metric.step"
 			(offset
@@ -137682,6 +137757,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -142388,6 +142467,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
 			(offset
@@ -142962,6 +143045,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -148196,6 +148283,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/Texas_DSBGA-12_1.65x1.39mm_Layout3x4_P0.4mm.step"
 			(offset
@@ -148770,6 +148861,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -154579,6 +154674,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm.step"
 			(offset
@@ -155695,6 +155794,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -157936,6 +158039,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -160886,6 +160993,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -165157,6 +165268,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
 			(offset
@@ -167374,6 +167489,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -174073,6 +174192,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -180947,6 +181070,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/R_0402_1005Metric.step"
 			(offset
@@ -186479,6 +186606,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
 			(offset
@@ -190218,6 +190349,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/C_0402_1005Metric.step"
 			(offset
@@ -192387,6 +192522,10 @@
 			(name "Development")
 			(dnp no)
 		)
+		(variant
+			(name "Development Config")
+			(dnp no)
+		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../../project_lib/3d_models/DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm.step"
 			(offset
@@ -192963,6 +193102,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -193660,6 +193803,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -202235,6 +202382,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)
@@ -216228,6 +216379,10 @@
 		)
 		(variant
 			(name "Development")
+			(dnp no)
+		)
+		(variant
+			(name "Development Config")
 			(dnp no)
 		)
 		(embedded_fonts no)

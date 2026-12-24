@@ -1941,6 +1941,10 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ebec7dcc-eda2-496e-abe6-2b411040292a"
 					(reference "C1603")
 					(unit 1)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 			(project "VFD_Clock"
@@ -2544,6 +2548,10 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ebec7dcc-eda2-496e-abe6-2b411040292a"
 					(reference "C1602")
 					(unit 1)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 			(project "VFD_Clock"
@@ -2741,6 +2749,10 @@
 					(unit 1)
 					(variant
 						(name "Development")
+						(dnp no)
+					)
+					(variant
+						(name "Development Config")
 						(dnp no)
 					)
 				)
@@ -3404,6 +3416,10 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ebec7dcc-eda2-496e-abe6-2b411040292a"
 					(reference "C1604")
 					(unit 1)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 			(project "VFD_Clock"
@@ -3543,6 +3559,10 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ebec7dcc-eda2-496e-abe6-2b411040292a"
 					(reference "U1601")
 					(unit 1)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 			(project "VFD_Clock"
@@ -3857,6 +3877,10 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ebec7dcc-eda2-496e-abe6-2b411040292a"
 					(reference "D1601")
 					(unit 1)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 		)
@@ -4069,6 +4093,10 @@
 				(path "/011255fd-ec8d-4a71-97cb-a26809b169e1/ebec7dcc-eda2-496e-abe6-2b411040292a"
 					(reference "C1601")
 					(unit 1)
+					(variant
+						(name "Development Config")
+						(dnp no)
+					)
 				)
 			)
 			(project "VFD_Clock"
@@ -4252,6 +4280,10 @@
 					(unit 1)
 					(variant
 						(name "Development")
+						(dnp no)
+					)
+					(variant
+						(name "Development Config")
 						(dnp no)
 					)
 				)
