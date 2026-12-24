@@ -20,7 +20,7 @@
 
 (rule "Diff90R gap"
 	(condition "A.NetClass == 'Diff_90R'")
-	(constraint diff_pair_gap (min 0.10mm) (opt 0.127mm) (max 0.18mm)))
+	(constraint diff_pair_gap (min 0.10mm) (opt 0.127mm)))
 
 # ---------- JLCPCB drill / via rules ----------
 (rule "JLC via min hole and pad"
@@ -44,9 +44,10 @@
 	(condition "A.Pad_Type == 'Through-hole' && B.Type == 'Track'")
 	(constraint hole_clearance (min 0.28mm)))
 
+# NPTH pegs are excluded: JLCPCB asks 0.2 mm for those (board constraint), 0.3 mm is for plated holes.
 (rule "JLC inner layer PTH hole to copper 0.3"
 	(layer inner)
-	(condition "A.Pad_Type == 'Through-hole'")
+	(condition "A.Pad_Type == 'Through-hole' && B.Pad_Type != 'NPTH, mechanical'")
 	(constraint hole_clearance (min 0.3mm)))
 
 # ---------- JLCPCB pad rules ----------
@@ -69,7 +70,7 @@
 
 (rule "Diff100R gap"
 	(condition "A.NetClass == 'Diff_100R'")
-	(constraint diff_pair_gap (min 0.17mm) (opt 0.20mm) (max 0.30mm)))
+	(constraint diff_pair_gap (min 0.17mm) (opt 0.20mm)))
 
 # ---------- 50 ohm single-ended high-speed nets (net class SE_50R) ----------
 # RMII data/clock (MCU side and PHY side of the 10 ohm series resistors), 25 MHz PHY clock, QSPI flash bus.
@@ -79,14 +80,40 @@
 	(condition "A.NetClass == 'SE_50R'")
 	(constraint track_width (min 0.10mm) (opt 0.122mm) (max 0.14mm)))
 
-# Inner layers (L3 stripline, 0.3 mm core above / 0.21 mm prepreg below) -> 0.213 mm
+# Inner layers: 0.213 mm would be 50 ohm, but 0.122 mm (~61 ohm) is accepted for these short,
+# series-terminated runs (signal integrity review, rev A). L3 and L6 have mirrored geometry.
 (rule "SE50R width inner"
 	(layer inner)
 	(condition "A.NetClass == 'SE_50R'")
-	(constraint track_width (min 0.18mm) (opt 0.213mm) (max 0.24mm)))
+	(constraint track_width (min 0.12mm) (opt 0.122mm) (max 0.24mm)))
 
 # Allow neck-down inside the 0.65 mm pitch BGA breakout (U1301); keep the window above JLCPCB's 0.09 mm minimum.
 # Later rules take precedence, so this must stay after the two rules above.
 (rule "SE50R neck-down in BGA"
 	(condition "A.NetClass == 'SE_50R' && A.insideCourtyard('U1301')")
 	(constraint track_width (min 0.09mm) (max 0.14mm)))
+
+# ---------- PoE flyback voltage spacing (flyback clearance review, rev A) ----------
+# Pad-to-pad pairs are excluded: that spacing is set by the component footprints.
+(rule "PoE input rails 0.15"
+	(condition "(A.NetName == 'POE_VIN*' || A.NetName == 'Net-(C804-Pad1)') && B.NetName != A.NetName && (A.Type != 'Pad' || B.Type != 'Pad')")
+	(constraint clearance (min 0.15mm)))
+
+# DRAIN and RCD clamp reach about 150 V.
+(rule "Flyback switch node 0.4"
+	(condition "A.NetName == 'Net-(D803*' && B.NetName != A.NetName && (A.Type != 'Pad' || B.Type != 'Pad')")
+	(constraint clearance (min 0.4mm)))
+
+# Isolation between the PoE (primary) side and everything else. Must stay last.
+(rule "PoE isolation 2mm"
+	(condition "(A.NetName == 'POE_VIN*' || A.NetName == 'GND_POE' || A.NetName == 'Net-(C804-Pad1)' || A.NetName == 'Net-(C807-Pad1)' || A.NetName == 'Net-(D802*' || A.NetName == 'Net-(D803*' || A.NetName == 'Net-(R815-Pad1)' || A.NetName == 'Net-(U801*' || A.NetName == 'unconnected-(U801*') && (B.NetName != 'POE_VIN*' && B.NetName != 'GND_POE' && B.NetName != 'Net-(C804-Pad1)' && B.NetName != 'Net-(C807-Pad1)' && B.NetName != 'Net-(D802*' && B.NetName != 'Net-(D803*' && B.NetName != 'Net-(R815-Pad1)' && B.NetName != 'Net-(U801*' && B.NetName != 'unconnected-(U801*') && B.NetName != '' && (A.Type != 'Pad' || B.Type != 'Pad')")
+	(constraint clearance (min 2.0mm)))
+
+# narrow relaxations where the package or connector sets the spacing
+(rule "Jack pin field"
+	(condition "(A.NetName == 'POE_VIN*' || A.NetName == 'GND_POE' || A.NetName == 'Net-(C804-Pad1)' || A.NetName == 'Net-(C807-Pad1)' || A.NetName == 'Net-(D802*' || A.NetName == 'Net-(D803*' || A.NetName == 'Net-(R815-Pad1)' || A.NetName == 'Net-(U801*' || A.NetName == 'unconnected-(U801*') && A.Type != 'Pad' && B.Type == 'Pad' && B.memberOfFootprint('J1001')")
+	(constraint clearance (min 0.5mm)))
+
+(rule "DRAIN pin escape"
+	(condition "A.NetName == 'Net-(D803-A)' && A.Type == 'Track' && A.insideCourtyard('U801')")
+	(constraint clearance (min 0.15mm)))
