@@ -8,3 +8,6 @@ __pycache__/
 # Render tool's temporary copies of the KiCad project
 *.spinrender-src.*
 _claude_tmp/ 
+
+# BOM export next to the project; CI builds this
+hdw/rev_a/home_power_monitor/home_power_monitor.csv
