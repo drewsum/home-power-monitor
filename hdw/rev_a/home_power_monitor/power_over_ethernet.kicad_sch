@@ -5102,7 +5102,7 @@
 				)
 				(uuid "6fa39b4f-c75a-4a17-a295-6747ea25344b")
 			)
-			(table_cell "0.98 W"
+			(table_cell "0.97 W"
 				(exclude_from_sim no)
 				(at 38.1 175.26 0)
 				(size 16.51 2.54)
@@ -5238,7 +5238,7 @@
 				)
 				(uuid "d60bdb53-ba91-4c82-9f40-0311e13722f0")
 			)
-			(table_cell "1.15 W"
+			(table_cell "1.14 W"
 				(exclude_from_sim no)
 				(at 38.1 180.34 0)
 				(size 16.51 2.54)
@@ -5408,7 +5408,7 @@
 				)
 				(uuid "1a2ebfb8-12ec-4494-9569-0e41ef84d463")
 			)
-			(table_cell "R803 = 69.8R"
+			(table_cell "R804 = 68.1R"
 				(exclude_from_sim no)
 				(at 71.12 185.42 0)
 				(size 17.78 2.54)
@@ -5442,7 +5442,7 @@
 				)
 				(uuid "67111ef7-e9a0-40af-9696-80fbffb5f1de")
 			)
-			(table_cell "5.6x"
+			(table_cell "5.7x"
 				(exclude_from_sim no)
 				(at 38.1 187.96 0)
 				(size 16.51 2.54)
@@ -5848,7 +5848,7 @@
 				)
 				(uuid "cd6ecc38-c521-4a5e-bc6d-76e887a44c4b")
 			)
-			(table_cell "eFuse / TPS3700"
+			(table_cell "R812/R813 FB"
 				(exclude_from_sim no)
 				(at 60.96 163.83 0)
 				(size 21.59 2.54)
@@ -5882,7 +5882,7 @@
 				)
 				(uuid "3d8811ac-c778-4df3-adff-976c798799a1")
 			)
-			(table_cell "82"
+			(table_cell "81"
 				(exclude_from_sim no)
 				(at 100.33 163.83 0)
 				(size 10.16 2.54)
@@ -5916,7 +5916,7 @@
 				)
 				(uuid "e6c6e2d1-13de-45a3-94d9-8e996b1e9270")
 			)
-			(table_cell "T801 12 V 1.1 A"
+			(table_cell "~0.35 A (R810 limit)"
 				(exclude_from_sim no)
 				(at 120.65 163.83 0)
 				(size 24.13 2.54)

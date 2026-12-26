@@ -2316,7 +2316,7 @@
 				)
 				(uuid "b5dbb64c-661d-4cc4-90fe-00cabd71fc2f")
 			)
-			(table_cell "U1601"
+			(table_cell "U1501"
 				(exclude_from_sim no)
 				(at 12.7 152.4 0)
 				(size 8.89 2.54)
@@ -2452,7 +2452,7 @@
 				)
 				(uuid "85a4c3d3-3461-4daf-be6b-2a45f14ddec1")
 			)
-			(table_cell "INA231 BUS pin (830k)"
+			(table_cell "INA231 BUS pin (DNP)"
 				(exclude_from_sim no)
 				(at 21.59 154.94 0)
 				(size 29.21 2.54)
@@ -2469,7 +2469,7 @@
 				)
 				(uuid "67a58a74-43e4-4958-8305-e153f7d2aba3")
 			)
-			(table_cell "1"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 50.8 154.94 0)
 				(size 6.35 2.54)
@@ -2486,7 +2486,7 @@
 				)
 				(uuid "068e0c30-8f7e-460d-880f-025f0ba9f52d")
 			)
-			(table_cell "0.0015"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 57.15 154.94 0)
 				(size 10.16 2.54)
@@ -2503,7 +2503,7 @@
 				)
 				(uuid "f76b5a6f-4041-4d0e-93aa-b3d9275235c8")
 			)
-			(table_cell "0.0015"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 67.31 154.94 0)
 				(size 10.16 2.54)

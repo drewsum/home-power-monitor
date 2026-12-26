@@ -1,14 +1,15 @@
-# KiPI setup: Home Power Monitor rev A, PoE path (barrel jack / eFuse path not modelled).
+# KiPI setup: Home Power Monitor rev A, PoE and USB paths (barrel jack / eFuse path not modelled).
 # Power tree: J1001 PoE 48 V -> L801 -> T801 flyback -> D804 -> R817 -> +12V -> U402 buck (+3.3V)
 #   -> U602 LDO (+1.2V_ETH), U2002 buffer (+1.6V_REF), ferrite sub-rails.
-# DNP parts (INA231, MCP9804, DS1683) and the USB-powered rails are left out.
+#   USB: J1401 -> FB1401 -> U1404 switch -> +5V_USB -> CP2104 regulator (+3.3V_USB).
+# DNP parts (INA231, MCP9804, DS1683) are left out.
 # ESTIMATES: efficiencies, loop bandwidths, flyback accuracy/current limit, ferrite ESL,
-# capacitor ESL/ESR/DC-bias, load steps/slews/targets, switch edges, +1.6V_REF load currents.
+# capacitor ESL/ESR/DC-bias, load steps/slews/targets, switch edges, USB switch resistance.
 format_version: 2
 nets: [POE_VIN+, Net-(C804-Pad1), POE_VIN-, GND_POE, Net-(D804-K), +12V, Net-(C406-Pad1), +3.3V, +3.3VA_MZ, +3.3VA_ETH,
-  Net-(X1201-Vdd), Net-(X1202-Vdd), Net-(X1501-Vdd), Net-(C604-Pad1), +1.2V_ETH, Net-(U2002-VOUT), +1.6V_REF, GND,
-  /current_sense_16/CS16_VOUT, /current_sense_17/CS17_VOUT, /current_sense_18/CS18_VOUT, /current_sense_19/CS19_VOUT,
-  /current_sense_20/CS20_VOUT, /current_sense_21/CS21_VOUT]
+  Net-(X1201-Vdd), Net-(X1202-Vdd), Net-(X1501-Vdd), Net-(C604-Pad1), +1.2V_ETH, Net-(U2002-VOUT), +1.6V_REF, Net-(FB1401-Pad2),
+  Net-(U1404-EN), +5V_USB, +3.3V_USB, GND, /current_sense_16/CS16_VOUT, /current_sense_17/CS17_VOUT, /current_sense_18/CS18_VOUT,
+  /current_sense_19/CS19_VOUT, /current_sense_20/CS20_VOUT, /current_sense_21/CS21_VOUT]
 excluded_nets: []
 vrms:
 - name: J1001 PoE input (PSE)
@@ -129,6 +130,44 @@ vrms:
   acc_min: -1.0
   acc_max: 1.0
   current_limit_a: 0.008
+  bandwidth_khz: 50.0
+- name: J1401 USB VBUS (host)
+  kind: source
+  voltage: 5.0
+  output:
+    ref: J1401
+    net: Net-(FB1401-Pad2)
+    pins: [A4, A9, B4, B9]
+  ground:
+    ref: J1401
+    net: GND
+    pins: [A1, A12, B1, B12]
+- name: U1401 CP2104 +3V3_USB regulator
+  kind: ldo
+  voltage: 3.45
+  quiescent_a: 0.017
+  dropout_v: 0.3
+  input:
+    ref: U1401
+    net: +5V_USB
+    pins: ['7', '8']
+  output:
+    ref: U1401
+    net: +3.3V_USB
+    pins: ['5', '6']
+  ground:
+    ref: U1401
+    net: GND
+    pins: ['2', '25']
+  sense:
+    ref: U1401
+    net: +3.3V_USB
+    pins: ['5']
+  vin_min: 3.6
+  vin_max: 5.25
+  acc_min: -10.0
+  acc_max: 4.3
+  current_limit_a: 0.1
   bandwidth_khz: 50.0
 loads:
 - name: U801 PD controller VPD/VDD
@@ -266,7 +305,7 @@ loads:
     ref: U1501
     net: GND
     pins: ['25']
-  current: 0.0103
+  current: 0.0046
   tol_pct: false
   tol_dv: false
   tol_min: 1.62
@@ -952,7 +991,7 @@ loads:
     ref: U2201
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -966,7 +1005,7 @@ loads:
     ref: U2301
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -980,7 +1019,7 @@ loads:
     ref: U2401
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -994,7 +1033,7 @@ loads:
     ref: U2501
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1008,7 +1047,7 @@ loads:
     ref: U2601
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1022,7 +1061,7 @@ loads:
     ref: U2701
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1036,7 +1075,7 @@ loads:
     ref: U2801
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1050,7 +1089,7 @@ loads:
     ref: U2901
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1064,7 +1103,7 @@ loads:
     ref: U3001
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1078,7 +1117,7 @@ loads:
     ref: U3101
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1092,7 +1131,7 @@ loads:
     ref: U3201
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1106,7 +1145,7 @@ loads:
     ref: U3301
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1120,7 +1159,7 @@ loads:
     ref: U3401
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1134,7 +1173,7 @@ loads:
     ref: U3501
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1148,7 +1187,7 @@ loads:
     ref: U3601
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1162,7 +1201,7 @@ loads:
     ref: U3701
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1176,7 +1215,7 @@ loads:
     ref: U3801
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1190,7 +1229,7 @@ loads:
     ref: U3901
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1204,7 +1243,7 @@ loads:
     ref: U4001
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1218,7 +1257,7 @@ loads:
     ref: U4101
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1232,7 +1271,7 @@ loads:
     ref: U4201
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1246,7 +1285,7 @@ loads:
     ref: U4301
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
@@ -1260,11 +1299,81 @@ loads:
     ref: U4401
     net: GND
     pins: ['4', '9']
-  current: 0.000133
+  current: 1.0e-06
   tol_pct: false
   tol_dv: false
   tol_min: 1.36
   tol_max: 1.92
+- name: D1401 USB LED (R1401)
+  supply:
+    ref: R1401
+    net: +3.3V_USB
+    pins: ['1']
+  ground:
+    ref: U1401
+    net: GND
+    pins: ['2', '25']
+  current: 0.00145
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1402 USB LED (R1402)
+  supply:
+    ref: R1402
+    net: +3.3V_USB
+    pins: ['1']
+  ground:
+    ref: U1401
+    net: GND
+    pins: ['2', '25']
+  current: 0.00145
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1403 USB LED (R1406)
+  supply:
+    ref: R1406
+    net: +3.3V_USB
+    pins: ['1']
+  ground:
+    ref: U1402
+    net: GND
+    pins: ['2']
+  current: 0.00145
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: U1402 74LVC1G97 (USB side)
+  supply:
+    ref: U1402
+    net: +3.3V_USB
+    pins: ['5']
+  ground:
+    ref: U1402
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1403 TXB0102 VCCA
+  supply:
+    ref: U1403
+    net: +3.3V_USB
+    pins: ['3']
+  ground:
+    ref: U1403
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.2
+  tol_max: 3.6
 links:
 - name: L801 PoE input filter inductor
   side_a:
@@ -1332,6 +1441,28 @@ links:
     pins: ['2']
   resistance: 22.0
   esl_h: 6.0e-10
+- name: FB1401 USB VBUS ferrite
+  side_a:
+    ref: FB1401
+    net: Net-(FB1401-Pad2)
+    pins: ['2']
+  side_b:
+    ref: FB1401
+    net: Net-(U1404-EN)
+    pins: ['1']
+  resistance: 0.14
+  esl_h: 5.0e-07
+- name: U1404 TPD3S014 USB power switch
+  side_a:
+    ref: U1404
+    net: Net-(U1404-EN)
+    pins: ['1', '3']
+  side_b:
+    ref: U1404
+    net: +5V_USB
+    pins: ['4']
+  resistance: 0.15
+  esl_h: null
 - name: FB1201 ferrite Net-(X1201-Vdd)
   side_a:
     ref: FB1201
@@ -1393,10 +1524,10 @@ caps:
   esl_h: 3.5e-10
   esr_ohm: 0.02
   refs: [C205, C401, C405, C603, C1101, C1201, C1202, C1203, C1301, C1302, C1303, C1304, C1305, C1306, C1307, C1308,
-    C1404, C1501, C1701, C1702, C1703, C1801, C1802, C1803, C1804, C2001, C2004, C2101, C2201, C2204, C2301, C2304,
-    C2401, C2404, C2501, C2504, C2601, C2604, C2701, C2704, C2801, C2804, C2901, C2904, C3001, C3004, C3101, C3104,
-    C3201, C3204, C3301, C3304, C3401, C3404, C3501, C3504, C3601, C3604, C3701, C3704, C3801, C3804, C3901, C3904,
-    C4001, C4004, C4101, C4104, C4201, C4204, C4301, C4304, C4401, C4404]
+    C1401, C1404, C1407, C1408, C1409, C1411, C1501, C1701, C1702, C1703, C1801, C1802, C1803, C1804, C2001, C2004,
+    C2101, C2201, C2204, C2301, C2304, C2401, C2404, C2501, C2504, C2601, C2604, C2701, C2704, C2801, C2804, C2901,
+    C2904, C3001, C3004, C3101, C3104, C3201, C3204, C3301, C3304, C3401, C3404, C3501, C3504, C3601, C3604, C3701,
+    C3704, C3801, C3804, C3901, C3904, C4001, C4004, C4101, C4104, C4201, C4204, C4301, C4304, C4401, C4404]
   rated_v: 50.0
   kept_at_rated_pct: 60
   dielectric: X7R
@@ -1462,7 +1593,7 @@ caps:
   capacitance_f: 1.0e-05
   esl_h: 3.5e-10
   esr_ohm: 0.006
-  refs: [C601, C605, C606, C607, C608, C1204, C1205, C1405, C1504, C1505]
+  refs: [C601, C605, C606, C607, C608, C1204, C1205, C1402, C1403, C1405, C1410, C1504, C1505]
   rated_v: 10.0
   kept_at_rated_pct: 30
   dielectric: X5R
@@ -1677,6 +1808,21 @@ probes:
   target_hz: 1000000.0
   step_a: 0.0031
   slew_a_per_us: 0.01
+  target_custom: false
+  target_points: []
+- name: +3V3 USB at CP2104
+  rail:
+    ref: U1401
+    net: +3.3V_USB
+    pins: ['5', '6']
+  ground:
+    ref: U1401
+    net: GND
+    pins: ['2', '25']
+  target_ohm: 17.0
+  target_hz: 1000000.0
+  step_a: 0.01
+  slew_a_per_us: 0.1
   target_custom: false
   target_points: []
 aggressors:

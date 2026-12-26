@@ -3762,7 +3762,7 @@
 				)
 				(uuid "6823554e-65f0-4165-9703-421af0299073")
 			)
-			(table_cell "82"
+			(table_cell "81"
 				(exclude_from_sim no)
 				(at 87.63 20.32 0)
 				(size 10.16 2.54)
@@ -3796,7 +3796,7 @@
 				)
 				(uuid "fe6d6859-d2a6-4512-b7b8-80b3213625c3")
 			)
-			(table_cell "6.07 A eFuse"
+			(table_cell "1.0 A eFuse"
 				(exclude_from_sim no)
 				(at 107.95 20.32 0)
 				(size 24.13 2.54)
@@ -3996,7 +3996,7 @@
 				)
 				(uuid "9cda61a9-beb9-43f1-bb50-c9e7dc748128")
 			)
-			(table_cell "81.7"
+			(table_cell "80.0"
 				(exclude_from_sim no)
 				(at 223.52 85.09 0)
 				(size 10.16 2.54)
@@ -4013,7 +4013,7 @@
 				)
 				(uuid "cc37c547-c25f-4f8d-a244-095d8079630c")
 			)
-			(table_cell "143.3"
+			(table_cell "142.1"
 				(exclude_from_sim no)
 				(at 233.68 85.09 0)
 				(size 10.16 2.54)
@@ -4251,7 +4251,7 @@
 				)
 				(uuid "df8bc001-9579-43e7-bf66-3e9d7b4ebe3f")
 			)
-			(table_cell "U301,U1001"
+			(table_cell "U301,U901"
 				(exclude_from_sim no)
 				(at 175.26 92.71 0)
 				(size 16.51 2.54)
@@ -4268,7 +4268,7 @@
 				)
 				(uuid "565b3b1e-a534-4520-ae97-9f322ea90813")
 			)
-			(table_cell "INA231 BUS pins"
+			(table_cell "INA231 BUS pins (DNP)"
 				(exclude_from_sim no)
 				(at 191.77 92.71 0)
 				(size 25.4 2.54)
@@ -4285,7 +4285,7 @@
 				)
 				(uuid "a2e57ef5-7e7a-48f7-abdd-57c8d728c698")
 			)
-			(table_cell "2"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 217.17 92.71 0)
 				(size 6.35 2.54)
@@ -4302,7 +4302,7 @@
 				)
 				(uuid "ac0d8cd9-415b-4e3a-9023-bf2fce6f0021")
 			)
-			(table_cell "0.029"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 223.52 92.71 0)
 				(size 10.16 2.54)
@@ -4319,7 +4319,7 @@
 				)
 				(uuid "ec81de80-f111-4d5a-be60-6f56d24fd3a1")
 			)
-			(table_cell "0.029"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 233.68 92.71 0)
 				(size 10.16 2.54)
@@ -4353,7 +4353,7 @@
 				)
 				(uuid "a8f770b9-9fec-454d-ac7c-227608d1aeb2")
 			)
-			(table_cell "R201-R203.."
+			(table_cell "R201..R208"
 				(exclude_from_sim no)
 				(at 175.26 95.25 0)
 				(size 16.51 2.54)
@@ -4404,7 +4404,7 @@
 				)
 				(uuid "2b9f43c0-135b-4434-aac4-034241218754")
 			)
-			(table_cell "0.02"
+			(table_cell "0.89"
 				(exclude_from_sim no)
 				(at 223.52 95.25 0)
 				(size 10.16 2.54)
@@ -4421,7 +4421,7 @@
 				)
 				(uuid "86cdd2d1-c6d8-4c29-b557-953c177ad306")
 			)
-			(table_cell "0.02"
+			(table_cell "0.89"
 				(exclude_from_sim no)
 				(at 233.68 95.25 0)
 				(size 10.16 2.54)
@@ -4506,7 +4506,7 @@
 				)
 				(uuid "9dad6812-e655-4d2b-b32a-7cc0bf697de7")
 			)
-			(table_cell "82"
+			(table_cell "81"
 				(exclude_from_sim no)
 				(at 223.52 97.79 0)
 				(size 10.16 2.54)

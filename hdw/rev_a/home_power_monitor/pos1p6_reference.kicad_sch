@@ -1751,7 +1751,7 @@
 				)
 				(uuid "82f85ae0-570d-4afa-91fb-d7c83b8ee026")
 			)
-			(table_cell "U2301-U4501"
+			(table_cell "U2201..U4401"
 				(exclude_from_sim no)
 				(at 12.7 31.75 0)
 				(size 19.05 2.54)
@@ -1853,7 +1853,7 @@
 				)
 				(uuid "bdf21c25-54f7-4d04-a51c-9162fca4734e")
 			)
-			(table_cell "R2406..R4506"
+			(table_cell "R2306..R4406"
 				(exclude_from_sim no)
 				(at 12.7 34.29 0)
 				(size 19.05 2.54)
@@ -1870,7 +1870,7 @@
 				)
 				(uuid "f42cb0d2-d0e7-41f8-8b46-a63ec28f15a1")
 			)
-			(table_cell "CT ch. VFG 10k"
+			(table_cell "CT VFG 10k (DNP)"
 				(exclude_from_sim no)
 				(at 31.75 34.29 0)
 				(size 25.4 2.54)
@@ -1921,7 +1921,7 @@
 				)
 				(uuid "aef601e5-d71d-4c4e-9ba6-1bc066474282")
 			)
-			(table_cell "±2.9"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 72.39 34.29 0)
 				(size 13.97 2.54)
@@ -1938,7 +1938,7 @@
 				)
 				(uuid "de3c950c-435f-4e29-866c-acc3e0f843d3")
 			)
-			(table_cell "±0.133 ea @ 1 Vrms"
+			(table_cell "±2.9 if fitted"
 				(exclude_from_sim no)
 				(at 86.36 34.29 0)
 				(size 27.94 2.54)
@@ -1955,7 +1955,7 @@
 				)
 				(uuid "957ce5ef-246a-4181-b40b-c912d115b4e3")
 			)
-			(table_cell "R2306"
+			(table_cell "R2206"
 				(exclude_from_sim no)
 				(at 12.7 36.83 0)
 				(size 19.05 2.54)
@@ -1972,7 +1972,7 @@
 				)
 				(uuid "aaafd25f-c01a-45a9-874f-68b3d918c46f")
 			)
-			(table_cell "Vsense VFG 10k"
+			(table_cell "Vsense VFG 10k (DNP)"
 				(exclude_from_sim no)
 				(at 31.75 36.83 0)
 				(size 25.4 2.54)
@@ -2023,7 +2023,7 @@
 				)
 				(uuid "e9884b01-213c-4385-a0fd-f14497446f2d")
 			)
-			(table_cell "±0.11"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 72.39 36.83 0)
 				(size 13.97 2.54)
@@ -2040,7 +2040,7 @@
 				)
 				(uuid "88fc1e0e-6dff-4ce8-abff-448fb05c9d7f")
 			)
-			(table_cell "11 VAC worst case"
+			(table_cell "±0.11 if fitted"
 				(exclude_from_sim no)
 				(at 86.36 36.83 0)
 				(size 27.94 2.54)
@@ -2057,7 +2057,7 @@
 				)
 				(uuid "fe932f96-8b56-417d-8b92-e06adaa73193")
 			)
-			(table_cell "R2105/C2106"
+			(table_cell "R2005/C2006"
 				(exclude_from_sim no)
 				(at 12.7 39.37 0)
 				(size 19.05 2.54)
@@ -2159,7 +2159,7 @@
 				)
 				(uuid "4c29c17d-6568-4a90-ae81-582abd6e0a9c")
 			)
-			(table_cell "R2403/R2404.."
+			(table_cell "R2304..R4404"
 				(exclude_from_sim no)
 				(at 12.7 41.91 0)
 				(size 19.05 2.54)
@@ -2176,7 +2176,7 @@
 				)
 				(uuid "84c22fd6-2ef9-4fb5-a011-62aa3dc92848")
 			)
-			(table_cell "CT loop return"
+			(table_cell "CT ref tie (0R)"
 				(exclude_from_sim no)
 				(at 31.75 41.91 0)
 				(size 25.4 2.54)
@@ -2227,7 +2227,7 @@
 				)
 				(uuid "81f687bc-f122-462a-90d0-eb7fc40e2968")
 			)
-			(table_cell "0 net"
+			(table_cell "0"
 				(exclude_from_sim no)
 				(at 72.39 41.91 0)
 				(size 13.97 2.54)
@@ -2244,7 +2244,7 @@
 				)
 				(uuid "385d987a-07ae-41e4-b659-388152cb378a")
 			)
-			(table_cell "±0.14 ea, copper only"
+			(table_cell "R2x03 DNP"
 				(exclude_from_sim no)
 				(at 86.36 41.91 0)
 				(size 27.94 2.54)
@@ -2279,7 +2279,7 @@
 				)
 				(uuid "47cc456d-1477-4cda-8746-3e178cae6a36")
 			)
-			(table_cell "U2102 buffer output"
+			(table_cell "U2002 buffer output"
 				(exclude_from_sim no)
 				(at 31.75 44.45 0)
 				(size 25.4 2.54)
@@ -2333,7 +2333,7 @@
 				)
 				(uuid "ba223a99-6411-458d-b985-f6800dc77b2b")
 			)
-			(table_cell "±3.1"
+			(table_cell "~0"
 				(exclude_from_sim no)
 				(at 72.39 44.45 0)
 				(size 13.97 2.54)
@@ -2351,7 +2351,7 @@
 				)
 				(uuid "d3f89355-debd-43af-8c6f-0c626ce5bd1e")
 			)
-			(table_cell "22 ch in phase, FS"
+			(table_cell "±3.1 if VFG fitted"
 				(exclude_from_sim no)
 				(at 86.36 44.45 0)
 				(size 27.94 2.54)
@@ -2639,7 +2639,7 @@
 				)
 				(uuid "98a10c0c-a77b-4fca-b1e6-68465852cee8")
 			)
-			(table_cell "±3.1"
+			(table_cell "~0"
 				(exclude_from_sim no)
 				(at 105.41 20.32 0)
 				(size 12.7 2.54)
