@@ -1,0 +1,1823 @@
+# KiPI setup: Home Power Monitor rev A, PoE path (barrel jack / eFuse path not modelled).
+# Power tree: J1001 PoE 48 V -> L801 -> T801 flyback -> D804 -> R817 -> +12V -> U402 buck (+3.3V)
+#   -> U602 LDO (+1.2V_ETH), U2002 buffer (+1.6V_REF), ferrite sub-rails.
+# DNP parts (INA231, MCP9804, DS1683) and the USB-powered rails are left out.
+# ESTIMATES: efficiencies, loop bandwidths, flyback accuracy/current limit, ferrite ESL,
+# capacitor ESL/ESR/DC-bias, load steps/slews/targets, switch edges, +1.6V_REF load currents.
+format_version: 2
+nets: [POE_VIN+, Net-(C804-Pad1), POE_VIN-, GND_POE, Net-(D804-K), +12V, Net-(C406-Pad1), +3.3V, +3.3VA_MZ, +3.3VA_ETH,
+  Net-(X1201-Vdd), Net-(X1202-Vdd), Net-(X1501-Vdd), Net-(C604-Pad1), +1.2V_ETH, Net-(U2002-VOUT), +1.6V_REF, GND,
+  /current_sense_16/CS16_VOUT, /current_sense_17/CS17_VOUT, /current_sense_18/CS18_VOUT, /current_sense_19/CS19_VOUT,
+  /current_sense_20/CS20_VOUT, /current_sense_21/CS21_VOUT]
+excluded_nets: []
+vrms:
+- name: J1001 PoE input (PSE)
+  kind: source
+  voltage: 48.0
+  output:
+    ref: J1001
+    net: POE_VIN+
+    pins: ['9']
+  ground:
+    ref: J1001
+    net: POE_VIN-
+    pins: ['10']
+- name: T801 PoE flyback +12V
+  kind: isolated
+  voltage: 12.0
+  efficiency: 0.75
+  quiescent_a: 0.0
+  input:
+    ref: T801
+    net: Net-(C804-Pad1)
+    pins: ['3']
+  input_ground:
+    ref: R810
+    net: GND_POE
+    pins: ['1']
+  output:
+    ref: D804
+    net: Net-(D804-K)
+    pins: ['1']
+  ground:
+    ref: T801
+    net: GND
+    pins: ['7', '8']
+  vin_min: 37.0
+  vin_max: 57.0
+  acc_min: -5.0
+  acc_max: 5.0
+  current_limit_a: 0.35
+  bandwidth_khz: 5.0
+- name: U402 +3V3 buck
+  kind: smps
+  voltage: 3.328
+  efficiency: 0.8
+  quiescent_a: 2.5e-05
+  input:
+    ref: U402
+    net: +12V
+    pins: ['10', '11', '12']
+  output:
+    ref: L401
+    net: Net-(C406-Pad1)
+    pins: ['2']
+  ground:
+    ref: U402
+    net: GND
+    pins: ['6', '15', '16', '17']
+  sense:
+    ref: R409
+    net: +3.3V
+    pins: ['1']
+  vin_min: 3.0
+  vin_max: 17.0
+  acc_min: -3.3
+  acc_max: 3.3
+  current_limit_a: 1.0
+  bandwidth_khz: 100.0
+- name: U602 +1V2 ETH LDO
+  kind: ldo
+  voltage: 1.199
+  quiescent_a: 0.0035
+  dropout_v: 0.2
+  input:
+    ref: U602
+    net: +3.3V
+    pins: ['9', '10']
+  output:
+    ref: U602
+    net: Net-(C604-Pad1)
+    pins: ['1', '2']
+  ground:
+    ref: U602
+    net: GND
+    pins: ['4', '6', '11']
+  sense:
+    ref: R604
+    net: Net-(C604-Pad1)
+    pins: ['1']
+  vin_min: 1.4
+  vin_max: 6.5
+  acc_min: -1.7
+  acc_max: 1.7
+  current_limit_a: 2.0
+  bandwidth_khz: 200.0
+- name: U2002 +1V6 reference buffer
+  kind: ldo
+  voltage: 1.6
+  quiescent_a: 0.0011
+  dropout_v: 0.1
+  input:
+    ref: U2002
+    net: +3.3V
+    pins: ['7']
+  output:
+    ref: U2002
+    net: Net-(U2002-VOUT)
+    pins: ['6']
+  ground:
+    ref: U2002
+    net: GND
+    pins: ['4', '9']
+  sense:
+    ref: R2003
+    net: +1.6V_REF
+    pins: ['1']
+  vin_min: 1.8
+  vin_max: 5.5
+  acc_min: -1.0
+  acc_max: 1.0
+  current_limit_a: 0.008
+  bandwidth_khz: 50.0
+loads:
+- name: U801 PD controller VPD/VDD
+  supply:
+    ref: U801
+    net: POE_VIN+
+    pins: ['13', '14']
+  ground:
+    ref: U801
+    net: POE_VIN-
+    pins: ['12']
+  current: 0.00058
+  tol_pct: false
+  tol_dv: false
+  tol_min: 37.0
+  tol_max: 57.0
+- name: U201 TPS3700 supervisor
+  supply:
+    ref: U201
+    net: +12V
+    pins: ['2']
+  ground:
+    ref: U201
+    net: GND
+    pins: ['5']
+  current: 1.1e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 18.0
+- name: POS12_PGOOD divider R207/R208
+  supply:
+    ref: R207
+    net: +12V
+    pins: ['1']
+  ground:
+    ref: R208
+    net: GND
+    pins: []
+  current: 0.00088
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: U1301 PIC32MZ VDD + I/O
+  supply:
+    ref: U1301
+    net: +3.3V
+    pins: []
+  ground:
+    ref: U1301
+    net: GND
+    pins: []
+  current: 0.15
+  tol_pct: false
+  tol_dv: false
+  tol_min: 2.1
+  tol_max: 3.6
+- name: U1301 PIC32MZ AVDD
+  supply:
+    ref: U1301
+    net: +3.3VA_MZ
+    pins: [D1]
+  ground:
+    ref: U1301
+    net: GND
+    pins: []
+  current: 0.0044
+  tol_pct: false
+  tol_dv: false
+  tol_min: 2.1
+  tol_max: 3.6
+- name: U2101 W25Q128JV flash
+  supply:
+    ref: U2101
+    net: +3.3V
+    pins: ['8']
+  ground:
+    ref: U2101
+    net: GND
+    pins: ['4', '9']
+  current: 0.025
+  tol_pct: false
+  tol_dv: false
+  tol_min: 2.7
+  tol_max: 3.6
+- name: X1201 8 MHz oscillator
+  supply:
+    ref: X1201
+    net: Net-(X1201-Vdd)
+    pins: ['4']
+  ground:
+    ref: X1201
+    net: GND
+    pins: ['2']
+  current: 0.007
+  tol_pct: false
+  tol_dv: false
+  tol_min: 3.135
+  tol_max: 3.465
+- name: X1202 32.768 kHz oscillator
+  supply:
+    ref: X1202
+    net: Net-(X1202-Vdd)
+    pins: ['4']
+  ground:
+    ref: X1202
+    net: GND
+    pins: ['2']
+  current: 2.0e-06
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.5
+  tol_max: 5.5
+- name: X1501 50 MHz oscillator
+  supply:
+    ref: X1501
+    net: Net-(X1501-Vdd)
+    pins: ['4']
+  ground:
+    ref: X1501
+    net: GND
+    pins: ['2']
+  current: 0.019
+  tol_pct: false
+  tol_dv: false
+  tol_min: 3.135
+  tol_max: 3.465
+- name: U1501 LAN8720A VDDIO + LED2
+  supply:
+    ref: U1501
+    net: +3.3V
+    pins: ['9']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  current: 0.0103
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.62
+  tol_max: 3.6
+- name: U1501 LAN8720A VDD1A/VDD2A
+  supply:
+    ref: U1501
+    net: +3.3VA_ETH
+    pins: ['1', '19']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  current: 0.028
+  tol_pct: false
+  tol_dv: false
+  tol_min: 3.0
+  tol_max: 3.6
+- name: J1001 magnetics centre taps (10BASE-T)
+  supply:
+    ref: J1001
+    net: +3.3VA_ETH
+    pins: ['4', '5']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  current: 0.1
+  tol_pct: false
+  tol_dv: false
+  tol_min: 3.0
+  tol_max: 3.6
+- name: J1001 jack LED (R1005)
+  supply:
+    ref: R1005
+    net: +3.3VA_ETH
+    pins: ['2']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  current: 0.004
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: U1501 LAN8720A VDDCR core
+  supply:
+    ref: U1501
+    net: +1.2V_ETH
+    pins: ['6']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  current: 0.021
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.14
+  tol_max: 1.26
+- name: U2201 voltage-sense in-amp
+  supply:
+    ref: U2201
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2201
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2301 CT0 in-amp
+  supply:
+    ref: U2301
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2301
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2401 CT1 in-amp
+  supply:
+    ref: U2401
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2401
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2501 CT2 in-amp
+  supply:
+    ref: U2501
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2501
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2601 CT3 in-amp
+  supply:
+    ref: U2601
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2601
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2701 CT4 in-amp
+  supply:
+    ref: U2701
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2701
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2801 CT5 in-amp
+  supply:
+    ref: U2801
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2801
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2901 CT6 in-amp
+  supply:
+    ref: U2901
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U2901
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3001 CT7 in-amp
+  supply:
+    ref: U3001
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3001
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3101 CT8 in-amp
+  supply:
+    ref: U3101
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3101
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3201 CT9 in-amp
+  supply:
+    ref: U3201
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3201
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3301 CT10 in-amp
+  supply:
+    ref: U3301
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3301
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3401 CT11 in-amp
+  supply:
+    ref: U3401
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3401
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3501 CT12 in-amp
+  supply:
+    ref: U3501
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3501
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3601 CT13 in-amp
+  supply:
+    ref: U3601
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3601
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3701 CT14 in-amp
+  supply:
+    ref: U3701
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3701
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3801 CT15 in-amp
+  supply:
+    ref: U3801
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3801
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U3901 CT16 in-amp
+  supply:
+    ref: U3901
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U3901
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U4001 CT17 in-amp
+  supply:
+    ref: U4001
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U4001
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U4101 CT18 in-amp
+  supply:
+    ref: U4101
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U4101
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U4201 CT19 in-amp
+  supply:
+    ref: U4201
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U4201
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U4301 CT20 in-amp
+  supply:
+    ref: U4301
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U4301
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U4401 CT21 in-amp
+  supply:
+    ref: U4401
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U4401
+    net: GND
+    pins: ['4', '9']
+  current: 0.00117
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.8
+  tol_max: 5.5
+- name: U2001 REF35160
+  supply:
+    ref: U2001
+    net: +3.3V
+    pins: ['4']
+  ground:
+    ref: U2001
+    net: GND
+    pins: ['1', '2']
+  current: 3.0e-06
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.85
+  tol_max: 6.0
+- name: U1403 TXB0102 VCCB
+  supply:
+    ref: U1403
+    net: +3.3V
+    pins: ['7']
+  ground:
+    ref: U1403
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U401 74LVC1G97
+  supply:
+    ref: U401
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U401
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U601 74LVC1G97
+  supply:
+    ref: U601
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U601
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1201 74LVC1G97
+  supply:
+    ref: U1201
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1201
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1701 74LVC1G97
+  supply:
+    ref: U1701
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1701
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1702 74LVC1G97
+  supply:
+    ref: U1702
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1702
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1703 74LVC1G97
+  supply:
+    ref: U1703
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1703
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1801 74LVC1G97
+  supply:
+    ref: U1801
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1801
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1802 74LVC1G97
+  supply:
+    ref: U1802
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1802
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1803 74LVC1G97
+  supply:
+    ref: U1803
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1803
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: U1804 74LVC1G97
+  supply:
+    ref: U1804
+    net: +3.3V
+    pins: ['5']
+  ground:
+    ref: U1804
+    net: GND
+    pins: ['2']
+  current: 1.0e-05
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.65
+  tol_max: 5.5
+- name: D1701 status LED (R1701)
+  supply:
+    ref: R1701
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1701
+    net: GND
+    pins: ['2']
+  current: 0.0013
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1702 status LED (R1702)
+  supply:
+    ref: R1702
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1702
+    net: GND
+    pins: ['2']
+  current: 0.0013
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1703 status LED (R1703)
+  supply:
+    ref: R1703
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1703
+    net: GND
+    pins: ['2']
+  current: 0.0013
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1801 status LED (R1803)
+  supply:
+    ref: R1803
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1801
+    net: GND
+    pins: ['2']
+  current: 0.0013
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1802 status LED (R1804)
+  supply:
+    ref: R1804
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1802
+    net: GND
+    pins: ['2']
+  current: 0.0013
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1803 status LED (R1807)
+  supply:
+    ref: R1807
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1803
+    net: GND
+    pins: ['2']
+  current: 0.0013
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: D1804 status LED (R1808)
+  supply:
+    ref: R1808
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1804
+    net: GND
+    pins: ['2']
+  current: 0.0013
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: R409/R410 +3V3 feedback divider
+  supply:
+    ref: R409
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: R410
+    net: GND
+    pins: []
+  current: 0.0008
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: R1507 MDIO pull-up
+  supply:
+    ref: R1507
+    net: +3.3V
+    pins: ['1']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  current: 0.0022
+  tol_pct: false
+  tol_dv: false
+  tol_min: null
+  tol_max: null
+- name: U2201 REF pin
+  supply:
+    ref: U2201
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2201
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U2301 REF pin
+  supply:
+    ref: U2301
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2301
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U2401 REF pin
+  supply:
+    ref: U2401
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2401
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U2501 REF pin
+  supply:
+    ref: U2501
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2501
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U2601 REF pin
+  supply:
+    ref: U2601
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2601
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U2701 REF pin
+  supply:
+    ref: U2701
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2701
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U2801 REF pin
+  supply:
+    ref: U2801
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2801
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U2901 REF pin
+  supply:
+    ref: U2901
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2901
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3001 REF pin
+  supply:
+    ref: U3001
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3001
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3101 REF pin
+  supply:
+    ref: U3101
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3101
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3201 REF pin
+  supply:
+    ref: U3201
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3201
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3301 REF pin
+  supply:
+    ref: U3301
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3301
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3401 REF pin
+  supply:
+    ref: U3401
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3401
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3501 REF pin
+  supply:
+    ref: U3501
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3501
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3601 REF pin
+  supply:
+    ref: U3601
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3601
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3701 REF pin
+  supply:
+    ref: U3701
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3701
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3801 REF pin
+  supply:
+    ref: U3801
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3801
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U3901 REF pin
+  supply:
+    ref: U3901
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U3901
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U4001 REF pin
+  supply:
+    ref: U4001
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U4001
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U4101 REF pin
+  supply:
+    ref: U4101
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U4101
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U4201 REF pin
+  supply:
+    ref: U4201
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U4201
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U4301 REF pin
+  supply:
+    ref: U4301
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U4301
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+- name: U4401 REF pin
+  supply:
+    ref: U4401
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U4401
+    net: GND
+    pins: ['4', '9']
+  current: 0.000133
+  tol_pct: false
+  tol_dv: false
+  tol_min: 1.36
+  tol_max: 1.92
+links:
+- name: L801 PoE input filter inductor
+  side_a:
+    ref: L801
+    net: POE_VIN+
+    pins: ['1']
+  side_b:
+    ref: L801
+    net: Net-(C804-Pad1)
+    pins: ['2']
+  resistance: 0.072
+  esl_h: 4.7e-06
+- name: U801 PoE hotswap FET (VSS-RTN)
+  side_a:
+    ref: U801
+    net: POE_VIN-
+    pins: ['12', '25']
+  side_b:
+    ref: U801
+    net: GND_POE
+    pins: ['3', '11']
+  resistance: 0.68
+  esl_h: null
+- name: R817 PoE +12V shunt
+  side_a:
+    ref: R817
+    net: Net-(D804-K)
+    pins: ['1']
+  side_b:
+    ref: R817
+    net: +12V
+    pins: ['2']
+  resistance: 0.02
+  esl_h: 6.0e-10
+- name: R406 +3V3 shunt
+  side_a:
+    ref: R406
+    net: Net-(C406-Pad1)
+    pins: ['1']
+  side_b:
+    ref: R406
+    net: +3.3V
+    pins: ['2']
+  resistance: 0.02
+  esl_h: 6.0e-10
+- name: R607 +1V2 shunt
+  side_a:
+    ref: R607
+    net: Net-(C604-Pad1)
+    pins: ['1']
+  side_b:
+    ref: R607
+    net: +1.2V_ETH
+    pins: ['2']
+  resistance: 0.02
+  esl_h: 6.0e-10
+- name: R2006 +1V6 isolation resistor
+  side_a:
+    ref: R2006
+    net: Net-(U2002-VOUT)
+    pins: ['1']
+  side_b:
+    ref: R2006
+    net: +1.6V_REF
+    pins: ['2']
+  resistance: 22.0
+  esl_h: 6.0e-10
+- name: FB1201 ferrite Net-(X1201-Vdd)
+  side_a:
+    ref: FB1201
+    net: +3.3V
+    pins: ['1']
+  side_b:
+    ref: FB1201
+    net: Net-(X1201-Vdd)
+    pins: ['2']
+  resistance: 0.14
+  esl_h: 5.0e-07
+- name: FB1202 ferrite Net-(X1202-Vdd)
+  side_a:
+    ref: FB1202
+    net: +3.3V
+    pins: ['1']
+  side_b:
+    ref: FB1202
+    net: Net-(X1202-Vdd)
+    pins: ['2']
+  resistance: 0.14
+  esl_h: 5.0e-07
+- name: FB1301 ferrite +3.3VA_MZ
+  side_a:
+    ref: FB1301
+    net: +3.3V
+    pins: ['1']
+  side_b:
+    ref: FB1301
+    net: +3.3VA_MZ
+    pins: ['2']
+  resistance: 0.14
+  esl_h: 5.0e-07
+- name: FB1501 ferrite Net-(X1501-Vdd)
+  side_a:
+    ref: FB1501
+    net: +3.3V
+    pins: ['1']
+  side_b:
+    ref: FB1501
+    net: Net-(X1501-Vdd)
+    pins: ['2']
+  resistance: 0.14
+  esl_h: 5.0e-07
+- name: FB1502 ferrite +3.3VA_ETH
+  side_a:
+    ref: FB1502
+    net: +3.3V
+    pins: ['1']
+  side_b:
+    ref: FB1502
+    net: +3.3VA_ETH
+    pins: ['2']
+  resistance: 0.14
+  esl_h: 5.0e-07
+caps:
+- name: 0.1uF 0402 X7R 50V
+  capacitance_f: 1.0e-07
+  esl_h: 3.5e-10
+  esr_ohm: 0.02
+  refs: [C205, C401, C405, C603, C1101, C1201, C1202, C1203, C1301, C1302, C1303, C1304, C1305, C1306, C1307, C1308,
+    C1404, C1501, C1701, C1702, C1703, C1801, C1802, C1803, C1804, C2001, C2004, C2101, C2201, C2204, C2301, C2304,
+    C2401, C2404, C2501, C2504, C2601, C2604, C2701, C2704, C2801, C2804, C2901, C2904, C3001, C3004, C3101, C3104,
+    C3201, C3204, C3301, C3304, C3401, C3404, C3501, C3504, C3601, C3604, C3701, C3704, C3801, C3804, C3901, C3904,
+    C4001, C4004, C4101, C4104, C4201, C4204, C4301, C4304, C4401, C4404]
+  rated_v: 50.0
+  kept_at_rated_pct: 60
+  dielectric: X7R
+  aging_pct_per_decade: 2.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 0.1uF 1206 X7R 200V
+  capacitance_f: 1.0e-07
+  esl_h: 9.0e-10
+  esr_ohm: 0.03
+  refs: [C801]
+  rated_v: 200.0
+  kept_at_rated_pct: 70
+  dielectric: X7R
+  aging_pct_per_decade: 2.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 1000pF 0402 NP0 50V
+  capacitance_f: 1.0e-09
+  esl_h: 3.5e-10
+  esr_ohm: 0.2
+  refs: [C1503]
+  rated_v: null
+  kept_at_rated_pct: 100
+  dielectric: C0G
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: 5
+  spice: null
+- name: 100uF EIA-7343-43_Kemet-X Ta 25V
+  capacitance_f: 0.0001
+  esl_h: 2.5e-09
+  esr_ohm: 0.3
+  refs: [C204]
+  rated_v: null
+  kept_at_rated_pct: 100
+  dielectric: ''
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 10nF 0402 X7R 50V
+  capacitance_f: 1.0e-08
+  esl_h: 3.5e-10
+  esr_ohm: 0.07
+  refs: [C1502, C1506, C1508, C1509]
+  rated_v: 50.0
+  kept_at_rated_pct: 90
+  dielectric: X7R
+  aging_pct_per_decade: 2.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 10uF Elec_6.3x7.7 alum 100V
+  capacitance_f: 1.0e-05
+  esl_h: 3.0e-09
+  esr_ohm: 3.9
+  refs: [C803]
+  rated_v: null
+  kept_at_rated_pct: 100
+  dielectric: ''
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: 20
+  spice: null
+- name: 10uF 0402 X5R 10V
+  capacitance_f: 1.0e-05
+  esl_h: 3.5e-10
+  esr_ohm: 0.006
+  refs: [C601, C605, C606, C607, C608, C1204, C1205, C1405, C1504, C1505]
+  rated_v: 10.0
+  kept_at_rated_pct: 30
+  dielectric: X5R
+  aging_pct_per_decade: 3.0
+  mfg_tolerance_pct: 20
+  spice: null
+- name: 10uF 0805 X7R 10V
+  capacitance_f: 1.0e-05
+  esl_h: 6.5e-10
+  esr_ohm: 0.004
+  refs: [C406, C407, C409, C1309, C1310]
+  rated_v: 10.0
+  kept_at_rated_pct: 50
+  dielectric: X7R
+  aging_pct_per_decade: 2.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 10uF 1206 X5R 25V
+  capacitance_f: 1.0e-05
+  esl_h: 9.0e-10
+  esr_ohm: 0.004
+  refs: [C402, C403]
+  rated_v: 25.0
+  kept_at_rated_pct: 40
+  dielectric: X5R
+  aging_pct_per_decade: 3.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 1uF 0402 X7S 10V
+  capacitance_f: 1.0e-06
+  esl_h: 3.5e-10
+  esr_ohm: 0.01
+  refs: [C1507, C2005, C2202, C2302, C2402, C2502, C2602, C2702, C2802, C2902, C3002, C3102, C3202, C3302, C3402,
+    C3502, C3602, C3702, C3802, C3902, C4002, C4102, C4202, C4302, C4402]
+  rated_v: 10.0
+  kept_at_rated_pct: 40
+  dielectric: X7S
+  aging_pct_per_decade: 2.5
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 2.2uF 1206 X7R 100V
+  capacitance_f: 2.2e-06
+  esl_h: 9.0e-10
+  esr_ohm: 0.006
+  refs: [C804, C805, C808]
+  rated_v: 100.0
+  kept_at_rated_pct: 45
+  dielectric: X7R
+  aging_pct_per_decade: 2.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 2200pF 1812 X7R 2kV
+  capacitance_f: 2.2e-09
+  esl_h: 1.2e-09
+  esr_ohm: 0.1
+  refs: [C806, C811, C814, C815]
+  rated_v: 2000.0
+  kept_at_rated_pct: 90
+  dielectric: X7R
+  aging_pct_per_decade: 2.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 22nF 0402 X7R 50V
+  capacitance_f: 2.2e-08
+  esl_h: 3.5e-10
+  esr_ohm: 0.05
+  refs: [C1001]
+  rated_v: 50.0
+  kept_at_rated_pct: 80
+  dielectric: X7R
+  aging_pct_per_decade: 2.0
+  mfg_tolerance_pct: 10
+  spice: null
+- name: 22uF 1206 X6S 25V
+  capacitance_f: 2.2e-05
+  esl_h: 9.0e-10
+  esr_ohm: 0.003
+  refs: [C816, C817]
+  rated_v: 25.0
+  kept_at_rated_pct: 35
+  dielectric: X6S
+  aging_pct_per_decade: 3.0
+  mfg_tolerance_pct: 20
+  spice: null
+- name: 470pF 0402 NP0 50V
+  capacitance_f: 4.7e-10
+  esl_h: 3.5e-10
+  esr_ohm: 0.3
+  refs: [C1510]
+  rated_v: null
+  kept_at_rated_pct: 100
+  dielectric: C0G
+  aging_pct_per_decade: 0.0
+  mfg_tolerance_pct: 5
+  spice: null
+probes:
+- name: +12V at U402 VIN
+  rail:
+    ref: U402
+    net: +12V
+    pins: ['10', '11', '12']
+  ground:
+    ref: U402
+    net: GND
+    pins: ['15', '16', '17']
+  target_ohm: 3.6
+  target_hz: 1000000.0
+  step_a: 0.07
+  slew_a_per_us: 0.2
+  target_custom: false
+  target_points: []
+- name: +3V3 at PIC32MZ VDD
+  rail:
+    ref: U1301
+    net: +3.3V
+    pins: []
+  ground:
+    ref: U1301
+    net: GND
+    pins: []
+  target_ohm: 0.44
+  target_hz: 3000000.0
+  step_a: 0.075
+  slew_a_per_us: 0.75
+  target_custom: false
+  target_points: []
+- name: +3V3A at PIC32MZ AVDD
+  rail:
+    ref: U1301
+    net: +3.3VA_MZ
+    pins: [D1]
+  ground:
+    ref: U1301
+    net: GND
+    pins: []
+  target_ohm: 0.36
+  target_hz: 3000000.0
+  step_a: 0.0022
+  slew_a_per_us: 0.02
+  target_custom: false
+  target_points: []
+- name: +3V3 at QSPI flash
+  rail:
+    ref: U2101
+    net: +3.3V
+    pins: ['8']
+  ground:
+    ref: U2101
+    net: GND
+    pins: ['4', '9']
+  target_ohm: 2.7
+  target_hz: 5000000.0
+  step_a: 0.012
+  slew_a_per_us: 0.2
+  target_custom: false
+  target_points: []
+- name: +3V3 at 50 MHz oscillator
+  rail:
+    ref: X1501
+    net: Net-(X1501-Vdd)
+    pins: ['4']
+  ground:
+    ref: X1501
+    net: GND
+    pins: ['2']
+  target_ohm: 3.5
+  target_hz: 10000000.0
+  step_a: 0.0095
+  slew_a_per_us: 0.3
+  target_custom: false
+  target_points: []
+- name: +3V3A at LAN8720A
+  rail:
+    ref: U1501
+    net: +3.3VA_ETH
+    pins: ['1', '19']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  target_ohm: 0.6
+  target_hz: 5000000.0
+  step_a: 0.05
+  slew_a_per_us: 0.8
+  target_custom: false
+  target_points: []
+- name: +1V2 at LAN8720A core
+  rail:
+    ref: U1501
+    net: +1.2V_ETH
+    pins: ['6']
+  ground:
+    ref: U1501
+    net: GND
+    pins: ['25']
+  target_ohm: 2.4
+  target_hz: 10000000.0
+  step_a: 0.0105
+  slew_a_per_us: 0.3
+  target_custom: false
+  target_points: []
+- name: +1V6 REF at U2301
+  rail:
+    ref: U2301
+    net: +1.6V_REF
+    pins: ['5']
+  ground:
+    ref: U2301
+    net: GND
+    pins: ['4', '9']
+  target_ohm: 0.13
+  target_hz: 1000000.0
+  step_a: 0.0031
+  slew_a_per_us: 0.01
+  target_custom: false
+  target_points: []
+aggressors:
+- name: U402 buck
+  vrm: U402 +3V3 buck
+  topology: buck
+  fsw_hz: 2500000.0
+  rise_s: 2.0e-09
+  fall_s: 2.0e-09
+  vin_v: 12.0
+  duty: null
+  load_a: null
+  ripple_probes: [+3V3 at PIC32MZ VDD, +3V3A at PIC32MZ AVDD, +12V at U402 VIN]
+  min_ring_zeta: 0.05
+  soft_edge_zeta: 0.5
+  phases:
+  - inductor: L401
+    inductance_h: 2.2e-06
+    dcr_ohm: 0.08037
+    switch_net: Net-(L401-Pad1)
+    high_side:
+      ref: U402
+      net: +12V
+      pins: ['11', '12']
+    low_side:
+      ref: U402
+      net: GND
+      pins: ['15', '16']
+    input_caps: [C402, C403, C405]
+    output_caps: [C406, C407, C409]
+    coss_f: null
+    qrr_c: null
+    rds_on_hs_ohm: 0.17
+    rds_on_ls_ohm: 0.07
+    package_l_h: 0.0
+    inductor_axis: vertical
+    inductor_shielded: true
+victims:
+- net: /current_sense_16/CS16_VOUT
+  preset: analog
+  driver:
+    ref: U3901
+    net: /current_sense_16/CS16_VOUT
+    pins: ['6']
+  receiver:
+    ref: R3905
+    net: /current_sense_16/CS16_VOUT
+    pins: ['1']
+  logic_v: 3.3
+  driver_ohm: 100.0
+  driver_low_ohm: null
+  receiver_ohm: 10000000.0
+  receiver_pf: 5.0
+  termination_ohm: null
+  noise_margin_v: 0.01
+- net: /current_sense_17/CS17_VOUT
+  preset: analog
+  driver:
+    ref: U4001
+    net: /current_sense_17/CS17_VOUT
+    pins: ['6']
+  receiver:
+    ref: R4005
+    net: /current_sense_17/CS17_VOUT
+    pins: ['1']
+  logic_v: 3.3
+  driver_ohm: 100.0
+  driver_low_ohm: null
+  receiver_ohm: 10000000.0
+  receiver_pf: 5.0
+  termination_ohm: null
+  noise_margin_v: 0.01
+- net: /current_sense_18/CS18_VOUT
+  preset: analog
+  driver:
+    ref: U4101
+    net: /current_sense_18/CS18_VOUT
+    pins: ['6']
+  receiver:
+    ref: R4105
+    net: /current_sense_18/CS18_VOUT
+    pins: ['1']
+  logic_v: 3.3
+  driver_ohm: 100.0
+  driver_low_ohm: null
+  receiver_ohm: 10000000.0
+  receiver_pf: 5.0
+  termination_ohm: null
+  noise_margin_v: 0.01
+- net: /current_sense_19/CS19_VOUT
+  preset: analog
+  driver:
+    ref: U4201
+    net: /current_sense_19/CS19_VOUT
+    pins: ['6']
+  receiver:
+    ref: R4205
+    net: /current_sense_19/CS19_VOUT
+    pins: ['1']
+  logic_v: 3.3
+  driver_ohm: 100.0
+  driver_low_ohm: null
+  receiver_ohm: 10000000.0
+  receiver_pf: 5.0
+  termination_ohm: null
+  noise_margin_v: 0.01
+- net: /current_sense_20/CS20_VOUT
+  preset: analog
+  driver:
+    ref: U4301
+    net: /current_sense_20/CS20_VOUT
+    pins: ['6']
+  receiver:
+    ref: R4305
+    net: /current_sense_20/CS20_VOUT
+    pins: ['1']
+  logic_v: 3.3
+  driver_ohm: 100.0
+  driver_low_ohm: null
+  receiver_ohm: 10000000.0
+  receiver_pf: 5.0
+  termination_ohm: null
+  noise_margin_v: 0.01
+- net: /current_sense_21/CS21_VOUT
+  preset: analog
+  driver:
+    ref: U4401
+    net: /current_sense_21/CS21_VOUT
+    pins: ['6']
+  receiver:
+    ref: R4405
+    net: /current_sense_21/CS21_VOUT
+    pins: ['1']
+  logic_v: 3.3
+  driver_ohm: 100.0
+  driver_low_ohm: null
+  receiver_ohm: 10000000.0
+  receiver_pf: 5.0
+  termination_ohm: null
+  noise_margin_v: 0.01
+noise: {aggressor: U402 buck, board_model: true, scan: true, scan_radius_mm: 12.0, scan_top_n: 10}
+ac: {f_start_hz: 1000.0, f_stop_hz: 300000000.0, ground: GND}
+via_current_limit_a: 1.0
+report_format: html
