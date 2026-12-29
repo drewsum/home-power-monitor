@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOM consolidation checklist, 2026-12-03 — Home Power Monitor</title>
+<style>
+:root{--bg:#f6f6f3;--card:#fff;--ink:#1c1c1e;--mut:#6b6b70;--line:#e3e3df;--ok:#1a7f37;--warn:#a65300;--bad:#c62828;--acc:#2f5bd3;--fix:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header,main{max-width:1180px;margin:auto;padding:0 28px}
+header{padding-top:28px}
+h1{font-size:25px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 12px;max-width:920px}
+nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}
+nav a{color:var(--acc);text-decoration:none}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px 14px;margin:18px 0}
+h2{font-size:18px;margin:0 0 6px;display:flex;align-items:baseline;gap:10px}
+h2 .cnt{font-size:12px;font-weight:600;color:var(--mut)}
+p{margin:0 0 10px;max-width:920px}
+code{background:#f2f2ee;padding:0 4px;border-radius:3px;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em;border-top:none}
+td.c{width:34px;padding-top:8px}
+td.n{width:34px;color:var(--mut);font-variant-numeric:tabular-nums}
+td.pt{width:16%;font-weight:600}
+td.sv{width:62px;white-space:nowrap}
+td.nt{width:22%}
+td.nt input{width:100%;font:inherit;font-size:12px;border:1px solid var(--line);border-radius:5px;padding:3px 6px;background:#fbfbf9}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--ok);cursor:pointer}
+tr.done td:not(.c):not(.nt){color:var(--mut);text-decoration:line-through;text-decoration-color:#b9b9b4}
+tr.done td.pt{color:var(--mut)}
+body.hide tr.done{display:none}
+.b{display:inline-block;padding:1px 8px;border-radius:9px;font-size:11px;font-weight:700;white-space:nowrap}
+.fail{background:#fde8e8;color:var(--bad)}.warn{background:#fff0dc;color:var(--warn)}.ok{background:#e5f3e9;color:var(--ok)}.info{background:#e9effd;color:var(--acc)}
+.tally{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 10px}
+.tally div{border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:130px;background:#fafaf7}
+.tally b{display:block;font-size:22px}
+.bar{height:6px;background:#ecece7;border-radius:3px;overflow:hidden;margin:4px 0 10px;max-width:920px}
+.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .2s}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px}
+.tools button{font:inherit;font-size:12px;border:1px solid var(--line);background:#fafaf7;border-radius:6px;padding:4px 10px;cursor:pointer}
+.tools button:hover{border-color:#c9c9c4}
+.tools label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.note{color:var(--mut);font-size:12px}
+footer{color:var(--mut);font-size:12px;max-width:1180px;margin:0 auto 40px;padding:0 28px}
+@media print{body{background:#fff}nav,.tools{display:none}section{break-inside:avoid;border-color:#ccc}td.nt input{border:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>BOM consolidation checklist</h1>
+<p class="sub">Home Power Monitor rev A · <code>hdw</code> branch @ <code>938d614</code> (2026-12-02) · 627 placed BOM parts in 139 line items, grouped by Value + Footprint + Digi-Key PN as in <code>ci-config.json</code>. <code>power_over_ethernet.kicad_sch</code> is not placed in the root sheet and is excluded. Parts are named by sheet and value because the sheets are not annotated yet.</p>
+<nav><a href="#summary">Summary</a><a href="#s-errors">PN / data errors</a><a href="#s-pkg">Package</a><a href="#s-prop">Property / PN split</a><a href="#s-fp">Footprint library</a><a href="#s-func">Substitutions</a></nav>
+</header>
+<main>
+<section id="summary">
+<h2>Summary</h2>
+<div class="tally">
+  <div><b id="t-done">0</b>items checked</div>
+  <div><b id="t-left">0</b>items left</div>
+  <div><b id="t-lines">0</b>line items saved so far</div>
+  <div><b>~25–30</b>line items possible</div>
+</div>
+<div class="bar"><i id="bar"></i></div>
+<div class="tools">
+  <label><input type="checkbox" id="hide"> Hide checked items</label>
+  <button id="copy">Copy open items as text</button>
+  <button id="reset">Reset all</button>
+  <span class="note" id="savenote"></span>
+</div>
+<p class="note" style="margin-top:10px">Checks and notes are saved in this browser. Sections 1–3 need no design change; section 4 needs a design check. The data errors at the top would cause the wrong parts to be ordered, so fix them first.</p>
+</section>
+<div id="sections"></div>
+</main>
+<footer>Generated 2026-12-03 from the KiCad schematics on the <code>hdw</code> branch. Updated 2026-12-03: section 1 (p1–p7) applied to the schematics: 37 symbols on ethernet_jack, pgood_leds, pic32mz_clocking, platform_etc, status_leds and usb_uart. The same list is in the Claude project as <code>claude/bom-consolidation-rev-a.md</code>.</footer>
+
+<script>
+const SECTIONS = [
+ {id:"s-errors", title:"0. PN and data errors (fix first)", cols:["Issue","Where","Detail"], showSave:false, items:[
+  ["e1","10k with a 1k Digi-Key PN","current_sense_0–21 (22 parts)","The populated 10k resistor on every current-sense sheet carries <code>311-1.00KLRCT-ND</code>, which is 1k. Either the value or the PN is wrong.","fail"],
+  ["e2","Non-10k values with the 10k PN","pos12_input, power_over_ethernet_primary","1.15M, 10.5k and 34.8k (pos12_input) and 4.7k (PoE primary) all carry <code>311-10.0KLRCT-ND</code>.","fail"],
+  ["e3","0.1uF 200V X7R on C_0402","power_over_ethernet_primary","I don't think 100nF/200V is a stocked 0402 part. Expect 0805 or 1206, and use the same footprint for all three of these caps.","warn"],
+  ["e4","BSZ900N15NS3 footprint","power_over_ethernet_primary","Placed on <code>TDSON-8-1</code>, the 5×6 SuperSO8. BSZ parts are the 3.3×3.3 TSDSON-8. (TDSON-8-1 does fit the CSD19534Q5A.)","warn"],
+  ["e5","Malformed fields","various","511Ω Wattage = \"W\"; 2.2mH Ampacity = \"50m\"; ASE-8.000MHz Digi-Key PN starts with a tab; several PoE parts have Digi-Key PN = \"PN\".","info"],
+  ["e6","PoE parts with no footprint or PN","power_over_ethernet_primary / secondary","Assign them to existing lines where the items below say so.","info"]
+ ]},
+ {id:"s-pkg", title:"1. Same value, different package", cols:["Part","Now","Suggest"], items:[
+  ["p1","0.1uF 50V X7R","45× 0402 (1276-CL05B104KB5NNNC) + 9× 0603 (1276-1935: pgood_leds, pic32mz_clocking, status_leds…)","All 0402",1],
+  ["p2","10k 1%","~60× 0402 + 9× 0603 (pgood_leds, status_leds, pic32mz_clocking)","All 0402",1],
+  ["p3","1k 1%","5× 0402 + 5× 0603 (LED sheets)","All 0402 (LED current ~1–3 mA, well under 1/16 W)",1],
+  ["p4","10Ω 1%","23× 0402 + 2× 0603 (pic32mz_clocking)","All 0402",1],
+  ["p5","10uF 10V X5R","5× 0402 (usb_uart) + 5× 0603 (pic32mz_clocking / platform_etc, 3 DNP)","All 0402, or keep 0603 if DC-bias derating matters there",1],
+  ["p6","LEDs","Green 0402 ×2 + Yellow 0402 ×1 (usb_uart); Green 0603 ×2 + Red 0603 ×3","One package; make the USB yellow a green or red",2],
+  ["p7","0Ω jumper","0402 everywhere + one 1210 1 W (ethernet_jack)","0402/0603 if it's only a shield/chassis tie with no surge duty",1]
+ ]},
+ {id:"s-prop", title:"2. Same value and package, split by one property or PN", cols:["Part","Split","Suggest"], items:[
+  ["q1","10uF 0402 X5R","6.3V ×4 (ethernet_phy, 490-13211) vs 10V ×5 (usb_uart)","10V everywhere",1],
+  ["q2","1uF 0402","6.3V X7R ×1 (ethernet_phy, 490-9665) vs 10V X7S ×25","10V X7S",1],
+  ["q3","0.1uF 0402 50V X7R","490-10701 ×1 (ethernet_phy) vs 1276-CL05B104KB5NNNC ×45","Samsung PN",1],
+  ["q4","10nF 0402 50V X7R","490-13295 ×4 (ethernet_phy) vs 490-4516 ×3; plus PoE secondary 10nF (no footprint)","One PN; put the PoE cap on it",2],
+  ["q5","22nF X7R","0.022uF 10V (ethernet_jack, 311-3793) vs 22nF 50V (PoE secondary, no PN)","One 22nF 50V 0402",1],
+  ["q6","1nF","1nF X7R (ethernet_phy, 399-1032) vs 1000pF NP0 (pos12_input, 490-6190)","NP0 for both",1],
+  ["q7","10k 0402","311-10.0KLRCT, RMCF0402FT10K0 ×6 (ethernet_phy), no PN ×2 (PoE)","One PN",2],
+  ["q8","10Ω 0402","541-3964 ×15 vs 311-10.0LRCT ×8; PoE secondary ×2 (no footprint)","One PN",2],
+  ["q9","0Ω 0402","No PN ×48 vs 311-0.0LRCT ×4","311-0.0LRCT everywhere",1],
+  ["q10","5.1k 0402","311-5.10K ×3 (USB CC) vs PoE secondary ×2 (no PN)","One PN",1],
+  ["q11","1k (PoE secondary)","1k with no footprint","Put on 311-1.00K 0402",1],
+  ["q12","330 vs 332","330 ×44 (current_sense, no PN) vs 332 ×2 (ethernet_jack LEDs)","330 for the jack LEDs",1],
+  ["q13","0.1uF 200V X7R","One on C_0402, two with no footprint (PoE primary)","Same footprint/PN for all three (see error e3)",1]
+ ]},
+ {id:"s-fp", title:"3. Same part, split only by footprint library", cols:["Part","Split","Fix"], items:[
+  ["f1","BSS214NW","<code>Package_TO_SOT_SMD:SOT-323_SC-70</code> (ethernet_phy) vs <code>project_lib:SOT-323_SC-70</code>","One footprint",1],
+  ["f2","74LVC1G97","<code>Package_TO_SOT_SMD:SOT-363_SC-70-6</code> vs <code>project_lib:SOT-363_SC-70-6</code> (pos3p3_psu, usb_uart)","One footprint",1],
+  ["f3","Test points","<code>Custom Footprints Library:Test_Point</code>, <code>project_lib:Test_Point</code>, <code>PinHeader_1x01</code>; the TP_Pad in pos12_input has Value \"TP\"","One footprint and value per kind",2],
+  ["f4","Old KiCad libraries","<code>Capacitors_SMD:</code> / <code>Inductors_SMD:</code> / <code>Resistors_SMD:</code> in ethernet_jack / ethernet_phy; <code>SOT-23-6</code> vs <code>SOT-23-6_Legacy</code>","Move to project_lib so value merges actually group",0]
+ ]},
+ {id:"s-func", title:"4. Substitutions (need a design check)", cols:["Candidate","Idea","Watch"], items:[
+  ["x1","Ferrite 600Ω 0.5A 0402 (ethernet_phy, 490-5441)","Use the 220Ω 1.3A bead already used ×6 (490-16508)","LAN8720 analog-supply filtering",1],
+  ["x2","BAT54S (PoE secondary, 1×)","2× BAT43WS, already on the board ×91","30 V Vr and layout",1],
+  ["x3","8 MHz ASE + 25 MHz ASE oscillators","One 25 MHz oscillator fanned out to the PIC32 (POSC in EC mode, set the PLL input divider) and the LAN8720","PIC32 USB isn't used (CP2104), so its 12/24 MHz need doesn't apply; clock routing and loading",1],
+  ["x4","Shunts: 0.02Ω (pos3p3_psu, P16010) vs 0.01Ω ×2","Use 0.01Ω on +3.3V too","Halves INA231 resolution",1],
+  ["x5","pos12_input one-offs: 1.15M, 10.5k, 13k, 3.65k, 33.2k, 34.8k, 97.6k","Re-solve the TPS259474 / TPS3700 dividers around values already on the board (1M, 100k, 10k, 1k, 549)","Threshold error",3],
+  ["x6","PoE secondary one-offs: 2.52k, 2.80k, 2k, 7.5k, 511","Same idea for feedback/compensation once the PoE design settles","Loop stability",2]
+ ]}
+];
+
+// Items already applied to the schematics. Shown as checked unless you change them in this browser.
+const DEFAULTS = {
+  p1:{c:true,n:"Done 12-03: 9× 0603 → 0402, 1276-CL05B104KB5NNNCCT-ND"},
+  p2:{c:true,n:"Done 12-03: 9× 0603 → 0402, 311-10.0KLRCT-ND"},
+  p3:{c:true,n:"Done 12-03: 5× 0603 → 0402, 311-1.00KLRCT-ND"},
+  p4:{c:true,n:"Done 12-03: 2× 0603 → 0402, 311-10.0LRCT-ND"},
+  p5:{c:true,n:"Done 12-03: 5× 0603 → 0402, 1276-CL05A106MP6NUN8CT-ND"},
+  p6:{c:true,n:"Done 12-03: all LEDs Würth 0402 (G 732-11992, R 732-11991); USB RX yellow → green"},
+  p7:{c:true,n:"Done 12-03: 1210 → 0402, 311-0.0LRCT-ND"}
+};
+const KEY = "hpm-bom-consolidation-2026-12-03";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { state = {}; }
+for (const [id,d] of Object.entries(DEFAULTS)) state[id] = {...d, ...(state[id]||{})};
+function save(){
+  try { localStorage.setItem(KEY, JSON.stringify(state)); document.getElementById("savenote").textContent = ""; }
+  catch(e){ document.getElementById("savenote").textContent = "This browser isn't saving checks here; they'll reset on reload."; }
+}
+const esc = s => s;
+const host = document.getElementById("sections");
+const all = [];
+for (const sec of SECTIONS){
+  const isErr = sec.id === "s-errors";
+  const el = document.createElement("section"); el.id = sec.id;
+  let h = `<h2>${sec.title}<span class="cnt" id="cnt-${sec.id}"></span></h2><table><thead><tr><th></th><th>#</th><th>${sec.cols[0]}</th><th>${sec.cols[1]}</th><th>${sec.cols[2]}</th><th>${isErr?"Type":"Lines"}</th><th>Notes</th></tr></thead><tbody>`;
+  for (const it of sec.items){
+    const [id,a,b,c,x] = it;
+    all.push({id,sec:sec.id,a,b,c,lines:isErr?0:x});
+    const tag = isErr ? `<span class="b ${x}">${{fail:"Wrong PN",warn:"Check",info:"Cleanup"}[x]}</span>` : (x? `<span class="b ok">−${x}</span>` : `<span class="b info">enabler</span>`);
+    h += `<tr id="r-${id}"><td class="c"><input type="checkbox" data-id="${id}"></td><td class="n">${id}</td><td class="pt">${a}</td><td>${b}</td><td>${c}</td><td class="sv">${tag}</td><td class="nt"><input type="text" data-note="${id}" placeholder="note"></td></tr>`;
+  }
+  el.innerHTML = h + "</tbody></table>";
+  host.appendChild(el);
+}
+function refresh(){
+  let done=0, lines=0;
+  for (const it of all){
+    const s = state[it.id] || {};
+    document.getElementById("r-"+it.id).classList.toggle("done", !!s.c);
+    if (s.c){ done++; lines += it.lines; }
+  }
+  for (const sec of SECTIONS){
+    const items = all.filter(i=>i.sec===sec.id);
+    const d = items.filter(i=>(state[i.id]||{}).c).length;
+    document.getElementById("cnt-"+sec.id).textContent = `${d} / ${items.length} done`;
+  }
+  document.getElementById("t-done").textContent = done;
+  document.getElementById("t-left").textContent = all.length - done;
+  document.getElementById("t-lines").textContent = lines;
+  document.getElementById("bar").style.width = (100*done/all.length)+"%";
+}
+document.querySelectorAll("input[data-id]").forEach(cb=>{
+  const id = cb.dataset.id; cb.checked = !!(state[id]||{}).c;
+  cb.addEventListener("change",()=>{ state[id] = {...(state[id]||{}), c: cb.checked}; save(); refresh(); });
+});
+document.querySelectorAll("input[data-note]").forEach(inp=>{
+  const id = inp.dataset.note; inp.value = (state[id]||{}).n || "";
+  inp.addEventListener("input",()=>{ state[id] = {...(state[id]||{}), n: inp.value}; save(); });
+});
+const hide = document.getElementById("hide");
+try { hide.checked = localStorage.getItem(KEY+"-hide")==="1"; } catch(e){}
+document.body.classList.toggle("hide", hide.checked);
+hide.addEventListener("change",()=>{ document.body.classList.toggle("hide", hide.checked); try{localStorage.setItem(KEY+"-hide", hide.checked?"1":"0");}catch(e){} });
+document.getElementById("reset").addEventListener("click",()=>{
+  state = {}; save();
+  document.querySelectorAll("input[data-id]").forEach(cb=>cb.checked=false);
+  document.querySelectorAll("input[data-note]").forEach(i=>i.value="");
+  refresh();
+});
+const strip = s => s.replace(/<[^>]+>/g,"");
+document.getElementById("copy").addEventListener("click",()=>{
+  const lines = all.filter(i=>!(state[i.id]||{}).c).map(i=>{
+    const n = (state[i.id]||{}).n; return `[ ] ${i.id} ${strip(i.a)}: ${strip(i.c)}${n?"  — "+n:""}`;
+  });
+  const txt = lines.join("\n") || "All items checked.";
+  const btn = document.getElementById("copy");
+  const done = ()=>{ btn.textContent="Copied"; setTimeout(()=>btn.textContent="Copy open items as text",1500); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, ()=>fallback(txt,done)); else fallback(txt,done);
+});
+function fallback(txt,done){
+  const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); done(); }catch(e){} ta.remove();
+}
+refresh();
+</script>
+</body>
+</html>

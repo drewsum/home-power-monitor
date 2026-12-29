@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE Power Stage Design Sheet — Home Power Monitor</title>
+<style>
+:root{--bg:#f6f6f3;--card:#fff;--ink:#1c1c1e;--mut:#6b6b70;--line:#e3e3df;--ok:#1a7f37;--warn:#a65300;--bad:#c62828;--acc:#2f5bd3}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header,main{max-width:1180px;margin:auto;padding:0 28px}
+header{padding-top:28px}
+h1{font-size:25px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 14px}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 4px}
+button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid #c9c9c4;background:#fff;border-radius:6px;cursor:pointer}
+button:hover{background:#f0f0ec}
+nav{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;margin:10px 0 0}
+nav a{color:var(--acc);text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px 14px;margin:18px 0}
+h2{font-size:18px;margin:0 0 6px}
+h2 small{font-weight:500;color:var(--mut);font-size:13px;margin-left:6px}
+.intro{margin:0 0 10px;color:#333;max-width:900px}
+.intro code,td code{background:#f2f2ee;padding:0 4px;border-radius:3px;font-size:12px}
+.inputs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:6px 18px;margin:8px 0 14px;padding:12px 14px;background:#fafaf7;border:1px solid var(--line);border-radius:8px}
+.inputs label{display:flex;align-items:center;gap:8px;font-size:13px}
+.inputs label span.l{flex:1}
+.inputs input{width:84px;padding:3px 6px;border:1px solid #c9c9c4;border-radius:5px;font:inherit;font-size:13px;text-align:right;background:#fff}
+.inputs input:focus{outline:2px solid #b9c9f5;border-color:var(--acc)}
+.inputs .u{color:var(--mut);width:36px;font-size:12px}
+.inputs label[title]{cursor:help}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em;border-top:none}
+td.p{width:24%}
+td.eq{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;color:#4a4a4f;width:24%}
+td.v{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:650;width:13%}
+td.s{width:7%}
+td.n{color:#3b3b40}
+.b{display:inline-block;padding:1px 8px;border-radius:9px;font-size:11px;font-weight:700}
+.ok{background:#e5f3e9;color:var(--ok)}.warn{background:#fff0dc;color:var(--warn)}.bad{background:#fde8e8;color:var(--bad)}.info{background:#e9effd;color:var(--acc)}
+.find{margin:6px 0 0;padding-left:20px}
+.find li{margin:5px 0}
+.legend{font-size:12px;color:var(--mut)}
+.sumtbl td.v{width:auto}
+footer{color:var(--mut);font-size:12px;max-width:1180px;margin:0 auto 40px;padding:0 28px}
+@media print{body{background:#fff}.bar,nav{display:none}section{break-inside:avoid;border-color:#ccc}.inputs input{border:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>PoE power stage design sheet</h1>
+<p class="sub">Home Power Monitor, rev A · <code>power_over_ethernet_primary</code> + <code>power_over_ethernet_secondary</code> · TPS23734 active-clamp forward, Würth 750311320, dual NCP4305 synchronous rectifiers, TL431 + TCMT1107 feedback</p>
+<p class="intro">Work top to bottom. Each block has its inputs (editable, blue outline when focused) and a table of results with the equation used, a suggested standard value, and a pass/warn/fail check. Changing any input updates the whole sheet. Inputs are remembered in this browser. The <b>Summary</b> at the bottom collects every part value and rating for back-annotating the schematic.</p>
+<div class="bar"><button id="reset">Reset to defaults</button><button onclick="window.print()">Print / PDF</button><span class="legend"><span class="b ok">OK</span> meets the check · <span class="b warn">WARN</span> marginal, review · <span class="b bad">FAIL</span> change something · <span class="b info">INFO</span> reference</span></div>
+<nav id="nav"></nav>
+</header>
+<main>
+<section id="findings">
+<h2>Schematic review findings <small>from the sheets as drawn, 2026-11-29</small></h2>
+<p class="intro">Items found while reading the two KiCad sheets. The numbered blocks below give the supporting numbers.</p>
+<ol class="find">
+<li><span class="b bad">FAIL</span> <b>Active-clamp capacitor is marked 0402 / 50 V.</b> With the clamp MOSFET referenced to ground (low-side clamp), this capacitor charges to the full off-state drain voltage, V<sub>in</sub>/(1−D) ≈ 90–107 V. Use a 200 V (min 150 V) X7R in 1206/1210 and check its DC-bias capacitance. See block 7.</li>
+<li><span class="b bad">FAIL</span> <b>BAT43WS diodes in the VCC bias rectifier are rated 30 V.</b> The forward and freewheel diodes on the N3 winding see about 32 V (freewheel) and up to 42 V (forward, at low line) reverse, before ringing. Use 100 V parts (e.g. BAT46W or 1N4148W). The BAT43WS on the clamp-MOSFET gate only sees VCC and is fine. See block 10.</li>
+<li><span class="b bad">FAIL</span> <b>REF (pin 17) is unconnected.</b> The datasheet calls for 49.9 kΩ 1 % from REF to <u>VSS</u> (not RTN). See block 2.</li>
+<li><span class="b bad">FAIL</span> <b>FRS / DTHR network is incomplete.</b> The sheet has one resistor between FRS and DTHR plus a capacitor from DTHR to ground, with no R<sub>FRS</sub> to RTN. For dithering you need R<sub>FRS</sub> (FRS→RTN), R<sub>DTR</sub> (DTHR→FRS) and C<sub>DTR</sub> (DTHR→RTN). Without dithering, use R<sub>FRS</sub> only and tie DTHR to VB. See block 4.</li>
+<li><span class="b warn">WARN</span> <b>LINEUV (pin 38) is unconnected.</b> If you don't use it, tie it to VB (per the datasheet).</li>
+<li><span class="b warn">WARN</span> <b>VCC bias may run high at light load.</b> The N3 winding feeds a forward (buck-type) LC rectifier. VCC only draws a few mA, so the bias inductor runs discontinuous and VCC peak-charges toward V<sub>in</sub>·N3/N1 (≈ 31 V at 57 V input). VCC is rated 16 V recommended, 19 V absolute max. Block 10 estimates this. Compare with how PMP23278 handles VCC, then fix with a larger L, a clamp/regulator (Zener + series R, or a Zener-referenced emitter follower), or a different bias arrangement, and measure VCC at no load and 57 V on the bench.</li>
+<li><span class="b warn">WARN</span> <b>63 V input electrolytic</b> leaves about 10 % margin over 57 V, and surges go up to the TVS clamp. 80–100 V is the usual choice. See block 3.</li>
+<li><span class="b warn">WARN</span> <b>TVS SMF58A is a 200 W part.</b> TI's design example uses SMAJ58A (400 W). Choose based on the surge level you need.</li>
+<li><span class="b info">INFO</span> <b>Use the TL431 (36 V), not the TLV431</b> (7 V absolute max cathode voltage). The sheet uses TL431DCK, which is correct. Block 13 checks that its minimum cathode current is still met at full load.</li>
+<li><span class="b ok">OK</span> FB tied to VB, EA_DIS open, PSRS to RTN, APD to RTN, CP unused, TEST open: correct for opto (secondary-side) feedback with no aux power adapter.</li>
+</ol>
+</section>
+<div id="sheet"></div>
+<section id="summary"><h2>Summary — values and ratings for the schematic</h2><p class="intro">Collected from the blocks above. "Rating" is the minimum to specify, already including derating.</p><table class="sumtbl"><thead><tr><th>Part / location</th><th>Value</th><th>Minimum rating / spec</th><th>Status</th></tr></thead><tbody id="sumbody"></tbody></table></section>
+</main>
+<footer>Equations: TI TPS23734 datasheet (SLVSG97 family) §8–9, onsemi NCP4305 datasheet, TI TL431 datasheet, Vishay TCMT1100 series datasheet, standard forward-converter relations. Loop-gain figures are first-order estimates; confirm with a Bode measurement at the 0 Ω injection resistor and a load-step test.</footer>
+<script>
+"use strict";
+/* ---------- helpers ---------- */
+const E12=[1.0,1.2,1.5,1.8,2.2,2.7,3.3,3.9,4.7,5.6,6.8,8.2];
+const E24=[1.0,1.1,1.2,1.3,1.5,1.6,1.8,2.0,2.2,2.4,2.7,3.0,3.3,3.6,3.9,4.3,4.7,5.1,5.6,6.2,6.8,7.5,8.2,9.1];
+const E96=Array.from({length:96},(_,i)=>Math.round(Math.pow(10,i/96)*100)/100);
+function std(x,ser,mode){
+  if(!(x>0)||!isFinite(x))return NaN;
+  const e=Math.floor(Math.log10(x)),m=x/Math.pow(10,e),c=ser.concat([10]);
+  let b;
+  if(mode==='up')b=c.find(v=>v>=m*0.9999);
+  else if(mode==='down')b=c.slice().reverse().find(v=>v<=m*1.0001);
+  else b=c.reduce((a,v)=>Math.abs(Math.log(v/m))<Math.abs(Math.log(a/m))?v:a);
+  return parseFloat((b*Math.pow(10,e)).toPrecision(4));
+}
+function si(x,u,dig){
+  u=u||'';dig=dig||3;
+  if(x===undefined||x===null||Number.isNaN(x))return '—';
+  if(!isFinite(x))return '∞';
+  if(x===0)return '0 '+u;
+  const pf=[[1e9,'G'],[1e6,'M'],[1e3,'k'],[1,''],[1e-3,'m'],[1e-6,'µ'],[1e-9,'n'],[1e-12,'p']];
+  const a=Math.abs(x),p=pf.find(q=>a>=q[0]*0.9995)||pf[pf.length-1];
+  return String(+(x/p[0]).toPrecision(dig))+' '+p[1]+u;
+}
+const pct=x=>isFinite(x)?(x*100).toFixed(1)+' %':'—';
+const VR=[10,16,25,35,50,63,80,100,150,200,250,450,630];
+const vr=v=>VR.find(r=>r>=v)||630;
+const R=(p,eq,v,s,n,b)=>({p,eq,v,s,n,b});
+const okIf=(c,w)=>c?'ok':(w?'warn':'bad');
+
+/* ---------- inputs: [key, label, default, unit, tooltip] grouped by block ---------- */
+const IN={
+op:[['vinUv','V<sub>in</sub> at PD UVLO falling (min)',30.5,'V','TPS23734 VDD UVLO falling, min 30.5 V. Converter must still regulate here.'],
+ ['vinMin','V<sub>in</sub> min, steady state',36,'V','Lowest steady-state voltage at the PD after cable drop and jack bridges.'],
+ ['vinMax','V<sub>in</sub> max',57,'V','802.3 maximum PSE voltage.'],
+ ['vout','V<sub>out</sub>',12,'V',''],
+ ['iout','I<sub>out</sub> max continuous',1.25,'A','Board load at worst case. Transformer rated 2.5 A.'],
+ ['olf','Current-limit headroom (× I<sub>out</sub>)',1.3,'×','Peak current limit target relative to full load.'],
+ ['eff','Efficiency (PD input → V<sub>out</sub>)',88,'%',''],
+ ['fsw','Switching frequency',250,'kHz','Transformer is specified at 250 kHz.'],
+ ['n','Turns ratio N1:N2',1.8,':1','750311320: 1.8 : 1 : 1'],
+ ['naux','Turns ratio N3:N2',1.0,':1',''],
+ ['lm','Magnetizing inductance L<sub>m</sub>',100,'µH','750311320: 100 µH ±10 %'],
+ ['lmTol','L<sub>m</sub> tolerance',10,'%',''],
+ ['llk','Leakage inductance',0.875,'µH','750311320: 875 nH max'],
+ ['vsec','Secondary drops (SR + DCR) at I<sub>out</sub>',0.1,'V','Rds(on)·I + winding and inductor DCR. Raises the required duty cycle.']],
+pd:[['pdMargin','Class power margin',10,'%','Margin on input power before picking a class.'],
+ ['tvsVc','TVS clamp voltage at I<sub>pp</sub>',93.6,'V','SMF58A / SMAJ58A: V<sub>C</sub> = 93.6 V max']],
+inf:[['lin','Input filter inductor',4.7,'µH','Inductor between bulk electrolytic and the ceramic caps at the transformer.'],
+ ['ldcr','Filter inductor DCR',0.1,'Ω',''],
+ ['ccer','Ceramic C after filter (effective)',2,'µF','Sum of the ceramics at the transformer side, after DC-bias derating.'],
+ ['cbulk','Bulk electrolytic',47,'µF',''],
+ ['esrb','Bulk ESR',0.5,'Ω','Supplies the damping for the filter. Read it from the electrolytic datasheet at ~100 kHz.']],
+frq:[['dither','Use dithering (1 = yes, 0 = no)',1,'',''],
+ ['dpct','Dither amount',10,'%','± frequency deviation'],
+ ['fm','Dither modulation frequency',11,'kHz','Datasheet: about 11 kHz, keep above 9 kHz']],
+ss:[['tss','Primary soft-start time',4,'ms',''],
+ ['tstop','Soft-stop time',10,'ms','Sets R on I_STP']],
+cs:[['vcsMin','V<sub>CSMAX</sub> min',0.227,'V',''],['vcsTyp','V<sub>CSMAX</sub> typ',0.25,'V',''],['vcsMax','V<sub>CSMAX</sub> max',0.273,'V',''],
+ ['vslope','Internal slope ramp V<sub>SLOPE</sub>',0.066,'V','66 mV typ, treated here as amplitude per switching period']],
+cl:[['ccl','Clamp capacitor (nominal)',100,'nF',''],
+ ['cclDer','Clamp C remaining at ~100 V bias',60,'%','DC-bias derating from the capacitor maker\'s curve'],
+ ['kcl','Resonant half-period ÷ max off-time',3,'×','Rule of thumb: 2–4. Larger = flatter clamp voltage, slower transient response.'],
+ ['cissC','Clamp PMOS C<sub>iss</sub>',1,'nF',''],
+ ['cg','Clamp gate coupling cap',100,'nF',''],
+ ['rgp','Clamp gate pull resistor',10,'kΩ','']],
+dt:[['cossM','Main NMOS C<sub>oss</sub> (at ~50 V)',100,'pF',''],
+ ['cossC','Clamp PMOS C<sub>oss</sub>',100,'pF',''],
+ ['cx','Transformer + layout capacitance',20,'pF',''],
+ ['tdt','Chosen dead time',100,'ns','TI example uses 100 ns (49.9 kΩ)']],
+sw:[['qgm','Main NMOS Q<sub>g</sub> at VCC',10,'nC',''],['qgc','Clamp PMOS Q<sub>g</sub>',10,'nC',''],['rg','Main gate resistor',10,'Ω','']],
+bias:[['lbias','Bias rectifier inductor',100,'µH','L between the N3 rectifier and VCC'],
+ ['vfa','Bias diode forward drop',0.5,'V',''],
+ ['irun','TPS23734 run current (excl. gate drive)',2.4,'mA','IRUN max 2.4 mA']],
+out:[['lout','Output inductor',56,'µH',''],
+ ['ripple','Target inductor ripple',40,'% I<sub>out</sub>','Used to suggest L'],
+ ['cout','Output ceramics total (nominal)',88,'µF','e.g. 4 × 22 µF'],
+ ['cder','Remaining at 12 V bias',45,'%','25 V X7R 1210 typically 40–50 % at 12 V'],
+ ['esr','Output ESR (combined)',3,'mΩ',''],
+ ['vripT','Ripple target (p-p)',60,'mV',''],
+ ['istep','Load step',0.6,'A',''],
+ ['vstepT','Load-step deviation target',240,'mV','2 % of 12 V'],
+ ['fc','Expected loop crossover',8,'kHz','Use the estimate from block 13'],
+ ['rsh','Telemetry shunt',10,'mΩ','']],
+sr:[['rds','SR MOSFET R<sub>ds(on)</sub> at V<sub>gs</sub>≈9.5 V',13,'mΩ','CSD19534Q5A ≈ 12.6 mΩ typ at 10 V; check its datasheet'],
+ ['qgsr','SR MOSFET Q<sub>g</sub> at 9.5 V',16,'nC',''],
+ ['rton','MIN_TON resistor',5.1,'kΩ','0.1 µs per kΩ'],
+ ['rtoff','MIN_TOFF resistor',7.5,'kΩ','0.1 µs per kΩ'],
+ ['tring','Drain ringing duration after turn-off',0.3,'µs','Measure on the bench, then revisit MIN_TOFF'],
+ ['rvcc','NCP4305 VCC series R',10,'Ω',''],['csrv','NCP4305 VCC cap',1,'µF','']],
+fb:[['rup','Divider top resistor',10,'kΩ',''],['vref','TL431 V<sub>ref</sub>',2.495,'V',''],
+ ['rpull','COMP pull-up to VB',2,'kΩ',''],['rinC','COMP internal R (EA disabled)',100,'kΩ','70/100/130 kΩ'],
+ ['vbMin','VB min',4.75,'V',''],['vbMax','VB max',5.25,'V',''],['vzdc','V<sub>ZDC</sub> typ',1.5,'V','Zero-duty COMP threshold'],['vzdcMin','V<sub>ZDC</sub> min',1.35,'V',''],
+ ['ctrMin','Opto CTR min',0.8,'','TCMT1107: 80–160 % at 5 mA'],['ctrTyp','Opto CTR typ',1.2,'',''],['ctrMax','Opto CTR max',1.6,'',''],
+ ['ctrDer','CTR derating (low I<sub>F</sub>, aging, temp)',70,'%','CTR falls at 1–2 mA and with LED aging'],
+ ['rled','LED series resistor',2,'kΩ',''],['vfLed','LED V<sub>F</sub> typ',1.2,'V',''],['vfLedMax','LED V<sub>F</sub> max',1.4,'V',''],['vfLedLo','LED V<sub>F</sub> at ~0.5 mA',1.0,'V',''],
+ ['rbias','TL431 bias resistor (V<sub>out</sub> → cathode)',4.99,'kΩ',''],['ikaMin','TL431 I<sub>KA(min)</sub>',1.0,'mA','TL431 max spec 1 mA'],
+ ['rz','Comp R (cathode→REF, series)',1,'kΩ',''],['cint','Comp C (series with R)',22,'nF',''],['chf','HF comp C (cathode→REF)',100,'pF',''],
+ ['r44','COMP RC: series R',511,'Ω','Primary side, from VB to COMP'],['c25','COMP RC: C',10,'nF',''],
+ ['rss','Secondary soft-start R',10,'kΩ',''],['css','Secondary soft-start C',1,'µF','']]
+};
+const V={};
+for(const g in IN)for(const i of IN[g])V[i[0]]=i[2];
+try{const s=JSON.parse(localStorage.getItem('hpm_poe_sheet')||'{}');for(const k in s)if(k in V&&isFinite(s[k]))V[k]=+s[k];}catch(e){}
+
+/* ---------- calculations (SI units internally) ---------- */
+function calc(){
+  const d={},PI=Math.PI;
+  const fsw=V.fsw*1e3,Ts=1/fsw;d.fsw=fsw;d.Ts=Ts;
+  // operating point
+  d.pout=V.vout*V.iout;d.pin=d.pout/(V.eff/100);
+  d.iinMin=d.pin/V.vinMin;d.iinUv=d.pin/V.vinUv;
+  d.K=V.n*(V.vout+V.vsec);                       // Vin·D (volt-second balance)
+  const D=v=>Math.min(d.K/v,0.999);d.D=D;
+  d.Dmin=D(V.vinMax);d.Dnom=D(V.vinMin);d.Duv=D(V.vinUv);
+  const vds=v=>v/(1-D(v));
+  const VINS=[V.vinUv,V.vinMin,V.vinMax];
+  d.vdsMax=Math.max(...VINS.map(vds));d.vdsNom=vds(V.vinMin);
+  d.lmMin=V.lm*1e-6*(1-V.lmTol/100);d.lmMax=V.lm*1e-6*(1+V.lmTol/100);
+  d.dIm=d.K/(d.lmMin*fsw);d.imPk=d.dIm/2;d.imPkLo=d.K/(d.lmMax*fsw)/2;
+  // output inductor and primary currents
+  const L=V.lout*1e-6;
+  const dILv=v=>(V.vout+V.vsec)*(1-D(v))/(L*fsw);
+  d.dIL=dILv(V.vinMax);
+  d.Lsug=(V.vout+V.vsec)*(1-d.Dmin)/((V.ripple/100)*V.iout*fsw);
+  d.iol=V.iout*V.olf;
+  d.ipk=(V.iout+d.dIL/2)/V.n+d.imPk;
+  d.ilimT=(d.iol+d.dIL/2)/V.n+d.imPk;
+  d.rcs=V.vcsMin/d.ilimT;d.rcsStd=std(d.rcs,E24,'down');
+  d.ilimMin=V.vcsMin/d.rcsStd;d.ilimMax=V.vcsMax/d.rcsStd;
+  d.ioLimMax=(d.ilimMax-d.imPkLo)*V.n-d.dIL/2;
+  d.ilPkLim=d.ioLimMax+d.dIL/2;
+  const iprms=v=>{const Dv=D(v);return Math.sqrt(Dv*((V.iout/V.n)**2+((dILv(v)/V.n+d.dIm)**2)/12));};
+  d.iprms=Math.max(...VINS.map(iprms));
+  d.pcs=d.iprms**2*d.rcsStd;
+  d.icerRms=Math.sqrt(Math.max(iprms(V.vinMin)**2-d.iinMin**2,0));
+  d.compMax=V.vzdc+5*(V.vcsTyp+V.vslope);
+  // slope compensation (all referred to CS, V/s)
+  d.sf=((V.vout+V.vsec)/L)/V.n*d.rcsStd;
+  d.se=V.vslope*fsw;
+  d.sm=V.vinUv/d.lmMax*d.rcsStd;
+  d.slopeRatio=(d.se+d.sm)/d.sf;
+  // PD class
+  const CL=[[3.84,1,130],[6.49,2,69.8],[12.95,3,46.4],[25.5,4,32]];
+  const c=CL.find(x=>d.pin*(1+V.pdMargin/100)<=x[0]);
+  d.cls=c?c[1]:null;d.rcls=c?c[2]:NaN;d.clsMax=c?c[0]:NaN;
+  // input filter
+  const Lin=V.lin*1e-6,Cc=V.ccer*1e-6,Cb=V.cbulk*1e-6;
+  d.zin=V.vinMin**2/d.pin;d.f0=1/(2*PI*Math.sqrt(Lin*Cc));d.z0=Math.sqrt(Lin/Cc);
+  d.att=40*Math.log10(fsw/d.f0);
+  d.rsAct=V.esrb+V.ldcr;d.q=d.z0/d.rsAct;d.zpk=d.z0*Math.max(1,d.q);
+  d.cratio=Cb/Cc;d.tchg=(Cb+Cc+0.1e-6)*V.vinMax/0.1;
+  d.cmaxInrush=0.1*0.08/V.vinMax;
+  // frequency and dithering
+  d.rfrs=15000/V.fsw;d.rfrsStd=std(d.rfrs,E96);d.fAct=15000/d.rfrsStd*1e3;
+  d.rdtr=0.513*d.rfrsStd/(V.dpct/100);d.rdtrStd=std(d.rdtr,E96);
+  d.cdtr=3/(d.rfrsStd*1e3*2.052*V.fm*1e3);d.cdtrStd=std(d.cdtr,E12);
+  // soft start / soft stop
+  d.css=10e-6*V.tss*1e-3/0.6;d.cssStd=std(d.css,E12);
+  d.issd=d.cssStd*0.6/(V.tstop*1e-3);
+  d.rstp=1e-3/d.issd;                         // kΩ = 1000/ISSD(µA)
+  d.rstpStd=std(Math.min(Math.max(d.rstp,16.5),499),E96);
+  // active clamp
+  d.toff=(1-d.Dmin)*Ts;
+  d.cclMin=(V.kcl*d.toff/PI)**2/d.lmMin;
+  const Ccl=V.ccl*1e-9*V.cclDer/100;d.cclEff=Ccl;
+  d.thp=PI*Math.sqrt(d.lmMin*Ccl);d.dVc=d.dIm*d.toff/(8*Ccl);
+  d.iclRms=d.dIm/Math.sqrt(12)*Math.sqrt(1-d.Dmin);
+  d.cgMin=20*V.cissC*1e-9;d.tauG=V.rgp*1e3*V.cg*1e-9;
+  // dead time / ZVS
+  const Ceq=(V.cossM+V.cossC+V.cx)*1e-12;d.ceq=Ceq;
+  d.t1=Ceq*d.vdsMax/d.ipk;d.t2=Ceq*d.vdsMax/d.imPkLo;
+  d.eL=0.5*d.lmMax*d.imPkLo**2;d.eC=0.5*Ceq*d.vdsMax**2;
+  d.tdtSug=Math.min(Math.max(1.3*Math.max(d.t1,d.t2),50e-9),150e-9);
+  d.rdt=V.tdt/2;d.rdtStd=std(d.rdt,E96);
+  // bias winding
+  d.iccG=(V.qgm+V.qgc)*1e-9*fsw;d.icc=V.irun*1e-3+d.iccG;
+  d.vaux=(V.vout+V.vsec)*V.naux-V.vfa;
+  const Lb=V.lbias*1e-6;
+  d.lcrit=(d.vaux+V.vfa)*(1-d.Dmin)/(2*d.icc*fsw);
+  const vccAt=v=>{const Dv=D(v),ve=v*V.naux/V.n-V.vfa,ccm=Dv*ve,
+    dcm=Dv*Dv*Ts*ve*ve/(2*Lb*d.icc+Dv*Dv*Ts*ve);return Math.max(ccm,dcm);};
+  d.vccHi=vccAt(V.vinMax);d.vccLo=vccAt(V.vinMin);d.vccMax=Math.max(...VINS.map(vccAt));
+  d.vrFwdAux=Math.max(...VINS.map(v=>(vds(v)-v)*V.naux/V.n));
+  d.vrFwAux=V.vinMax*V.naux/V.n;d.vrAux=Math.max(d.vrFwdAux,d.vrFwAux);
+  d.prg=V.qgm*1e-9*Math.min(d.vccMax,16)*fsw;
+  // output filter
+  const Ceff=V.cout*1e-6*V.cder/100;d.ceff=Ceff;
+  d.vrip=d.dIL/(8*fsw*Ceff)+d.dIL*V.esr*1e-3;
+  d.vstep=V.istep/(2*PI*V.fc*1e3*Ceff);
+  d.coutStep=V.istep/(2*PI*V.fc*1e3*V.vstepT*1e-3);
+  d.coutRip=d.dIL/(8*fsw*V.vripT*1e-3);
+  d.icoutRms=d.dIL/Math.sqrt(12);
+  d.lIsat=1.2*d.ilPkLim;
+  d.psh=d.iol**2*V.rsh*1e-3;d.vsh=V.iout*V.rsh*1e-3;
+  // synchronous rectifiers
+  d.vdsFwd=Math.max(...VINS.map(v=>(vds(v)-v)/V.n));d.vdsFw=V.vinMax/V.n;
+  d.irFwd=V.iout*Math.sqrt(d.Duv);d.irFw=V.iout*Math.sqrt(1-d.Dmin);
+  d.pFwd=d.irFwd**2*V.rds*1e-3;d.pFw=d.irFw**2*V.rds*1e-3;
+  d.ton=V.rton*0.1e-6;d.toffm=V.rtoff*0.1e-6;
+  d.condFwdMin=d.Dmin*Ts;d.condFwMin=(1-d.Duv)*Ts;
+  d.offFwdMin=(1-d.Duv)*Ts;d.offFwMin=d.Dmin*Ts;
+  d.isrv=V.qgsr*1e-9*fsw+1e-3;d.vdropSr=d.isrv*V.rvcc;
+  d.fsrv=1/(2*PI*V.rvcc*V.csrv*1e-6);
+  // feedback
+  d.rlow=V.rup*V.vref/(V.vout-V.vref);d.rlowStd=std(d.rlow,E96);
+  d.voutAct=V.vref*(1+V.rup/d.rlowStd);
+  d.idiv=V.vout/((V.rup+d.rlowStd)*1e3);
+  d.icZero=(V.vbMax-V.vzdcMin)/(V.rpull*1e3)-V.vzdcMin/(V.rinC*0.7*1e3);
+  d.ctrEff=V.ctrMin*V.ctrDer/100;d.ifReq=d.icZero/d.ctrEff;
+  d.rledMax=(V.vout-V.vfLedMax-V.vref)/d.ifReq;
+  d.ifMax=(V.vout-V.vfLed-V.vref)/(V.rled*1e3);
+  d.icMin=Math.max((V.vbMin-d.compMax)/(V.rpull*1e3)-d.compMax/(V.rinC*1.3*1e3),0);
+  d.ifMin=d.icMin/V.ctrMax;
+  d.vk=V.vout-V.vfLedLo-d.ifMin*V.rled*1e3;
+  d.ibias=(V.vout-d.vk)/(V.rbias*1e3);d.ikaMinAct=d.ifMin+d.ibias;
+  d.rbiasMax=(V.vfLedLo+d.ifMin*V.rled*1e3)/Math.max(V.ikaMin*1e-3*1.2-d.ifMin,1e-6);
+  d.ikaMaxAct=d.ifMax+(V.vout-V.vref)/(V.rbias*1e3);
+  d.fzInt=1/(2*PI*V.rz*1e3*V.cint*1e-9);
+  d.fpHf=1/(2*PI*V.rz*1e3*V.chf*1e-12);
+  const rpe=1/(1/(V.rpull*1e3)+1/(V.rinC*1e3));d.rpe=rpe;
+  d.fpC25=1/(2*PI*(rpe+V.r44)*V.c25*1e-9);d.fzC25=1/(2*PI*V.r44*V.c25*1e-9);
+  d.rload=V.vout/V.iout;d.fpLoad=1/(2*PI*d.rload*Ceff);d.fzEsr=1/(2*PI*V.esr*1e-3*Ceff);
+  d.gps=d.rload*V.n/(5*d.rcsStd);
+  d.gfb=V.ctrTyp*rpe*(1+V.rz/V.rup)/(V.rled*1e3);
+  d.fcEst=d.fpLoad*d.gps*d.gfb;
+  d.tss2=1.2*V.rss*1e3*V.css*1e-6;
+  return d;
+}
+
+/* ---------- blocks ---------- */
+const SEC=[
+{id:'op',t:'1 · Operating point, duty cycle and transformer',
+ i:'Sets the numbers everything else uses. In a forward converter V<sub>out</sub> = V<sub>in</sub>·D/n, so V<sub>in</sub>·D is fixed by the output, and D rises as V<sub>in</sub> falls. With a ground-referenced (low-side) active clamp, the main switch, clamp switch and clamp capacitor all see V<sub>in</sub>/(1−D) when off.',
+ r:d=>[
+ R('Output power','V<sub>out</sub>·I<sub>out</sub>',si(d.pout,'W'),'info',''),
+ R('PD input power','P<sub>out</sub>/η',si(d.pin,'W'),'info','Sets the PoE class in block 2.'),
+ R('Input current at V<sub>in</sub> min / UVLO','P<sub>in</sub>/V<sub>in</sub>',si(d.iinMin,'A')+' / '+si(d.iinUv,'A'),okIf(d.iinUv<0.65,d.iinUv<0.75),'TPS23734 RTN recommended ≤ 0.65 A; hotswap current limit is 0.75 A min.'),
+ R('Duty at V<sub>in</sub> max','n(V<sub>out</sub>+V<sub>drop</sub>)/V<sub>in</sub>',pct(d.Dmin),'info',''),
+ R('Duty at V<sub>in</sub> min','',pct(d.Dnom),okIf(d.Dnom<0.7,d.Dnom<0.745),''),
+ R('Duty at UVLO falling','',pct(d.Duv),okIf(d.Duv<0.72,d.Duv<0.745),'Must stay below D<sub>MAX</sub> min = 74.5 % or the output drops out before the PD turns off.'),
+ R('Off-state switch voltage (worst)','max V<sub>in</sub>/(1−D)',si(d.vdsMax,'V'),'info','Applies to the main NMOS, clamp PMOS and clamp capacitor. Before ringing.'),
+ R('Magnetizing ripple ΔI<sub>m</sub> (L<sub>m</sub> min)','V<sub>in</sub>·D/(L<sub>m</sub>·f<sub>sw</sub>)',si(d.dIm,'A'),'info','Independent of V<sub>in</sub> and load. The clamp makes it swing ±ΔI<sub>m</sub>/2, which drives ZVS.'),
+ R('Peak magnetizing current vs I<sub>sat</sub>','ΔI<sub>m</sub>/2 vs 1.3 A',si(d.imPk,'A'),okIf(d.imPk<0.65,d.imPk<1.0),'Leave room for flux walking during load steps and start-up.'),
+ R('Peak primary current at full load','(I<sub>out</sub>+ΔI<sub>L</sub>/2)/n + ΔI<sub>m</sub>/2',si(d.ipk,'A'),'info','')]},
+{id:'pd',t:'2 · PD interface: detection, classification, REF, TVS, input cap',
+ i:'Parts around the TPS23734 PoE front end on the VSS side.',
+ r:d=>[
+ R('R<sub>DEN</sub> (DEN → VDD)','IEEE 23.7–26.3 kΩ','25.5 kΩ','ok','1 %. Sees almost no voltage in normal operation; 0402 is fine.',['R<sub>DEN</sub> DEN→VDD','25.5 kΩ 1 %','1/16 W, 0402']),
+ R('PoE class','P<sub>in</sub>·(1+margin)',d.cls?('Class '+d.cls+' (≤ '+d.clsMax+' W at PD)'):'> 25.5 W',d.cls?(d.cls===4?'warn':'ok'):'bad',d.cls===4?'Class 4 needs an 802.3at (Type 2) PSE port. Type 1 ports supply only 12.95 W at the PD.':''),
+ R('R<sub>CLS</sub> (CLS → VSS)','datasheet table 8-1',d.cls?si(d.rcls,'Ω'):'—',d.cls?'ok':'bad','1 %. Class current flows only during classification.',['R<sub>CLS</sub> CLS→VSS',d.cls?si(d.rcls,'Ω')+' 1 %':'—','1/16 W, 1 %']),
+ R('R<sub>REF</sub> (REF → VSS)','datasheet','49.9 kΩ','bad','<b>Missing on the sheet.</b> Must go to VSS, not RTN.',['R<sub>REF</sub> REF→VSS','49.9 kΩ 1 %','1/16 W, 1 %']),
+ R('Input capacitor VDD–VSS','IEEE 0.05–0.12 µF','0.1 µF','ok','100 V X7R, 10 %. Before the hotswap switch.',['C VDD–VSS','0.1 µF','100 V X7R']),
+ R('TVS clamp vs VDD abs max (100 V)','V<sub>C</sub> < 100 V',si(V.tvsVc,'V'),okIf(V.tvsVc<95,V.tvsVc<100),'SMF58A is 200 W; SMAJ58A (TI\'s pick) is 400 W.',['TVS across VDD–VSS','58 V V<sub>RWM</sub>','V<sub>C</sub> < 100 V; SMAJ58A for 400 W']),
+ R('Total input power budget','PD limit for chosen class',d.cls?si(d.clsMax,'W'):'—','info','')]},
+{id:'inf',t:'3 · Input filter and bulk capacitance',
+ i:'From the PoE input: 0.1 µF and bulk electrolytic → filter inductor → ceramics at the transformer. The ceramics carry the pulsed primary current, and the electrolytic\'s ESR damps the LC so it does not interact with the converter\'s negative input impedance (Middlebrook criterion).',
+ r:d=>[
+ R('Converter input impedance |Z<sub>in</sub>|','V<sub>in,min</sub>²/P<sub>in</sub>',si(d.zin,'Ω'),'info',''),
+ R('Filter resonance f<sub>0</sub>','1/(2π√(L·C<sub>cer</sub>))',si(d.f0,'Hz'),okIf(d.f0<d.fsw/10,d.f0<d.fsw/5),'Keep at least 10× below f<sub>sw</sub>.'),
+ R('Attenuation at f<sub>sw</sub>','40·log(f<sub>sw</sub>/f<sub>0</sub>)',d.att.toFixed(0)+' dB','info',''),
+ R('Characteristic impedance Z<sub>0</sub>','√(L/C<sub>cer</sub>)',si(d.z0,'Ω'),'info',''),
+ R('Peak filter output impedance','Z<sub>0</sub>·max(1,Q), Q = Z<sub>0</sub>/(ESR+DCR)',si(d.zpk,'Ω'),okIf(d.zpk<d.zin/3,d.zpk<d.zin/2),'Must be well below |Z<sub>in</sub>| (≤ 1/3). If not, add damping (more ESR, or an R+C across the ceramics) or lower Z<sub>0</sub>.'),
+ R('C<sub>bulk</sub> / C<sub>cer</sub>','≥ 4',d.cratio.toFixed(1)+' ×',okIf(d.cratio>=4,d.cratio>=2),'The bulk cap must be a stiff source at f<sub>0</sub> for its ESR to damp the filter.'),
+ R('Bulk charge time at min inrush (100 mA)','ΣC·V<sub>in</sub>/0.1 A',si(d.tchg,'s'),okIf(d.tchg<0.06,d.tchg<0.08),'Must finish inside the 80 ms inrush delay. Max total C ≈ '+si(d.cmaxInrush,'F')+'.'),
+ R('Bulk electrolytic voltage rating','≥ 1.25·V<sub>in,max</sub>',vr(1.25*V.vinMax)+' V','warn','63 V on the sheet is about 10 % over 57 V. Choose 80–100 V.',['C<sub>bulk</sub> electrolytic',V.cbulk+' µF','≥ '+vr(1.25*V.vinMax)+' V, ESR ≈ '+V.esrb+' Ω']),
+ R('Ceramic RMS ripple current','√(I<sub>pri,rms</sub>² − I<sub>in</sub>²)',si(d.icerRms,'A'),'info','Share across the ceramics; X7R 1210 handles ~1–2 A each.',['C<sub>cer</sub> at transformer',V.ccer+' µF effective','100 V X7R, '+si(d.icerRms,'A')+' RMS total']),
+ R('Filter inductor current rating','I<sub>sat</sub> ≥ hotswap I<sub>LIM</sub> max',si(1.1,'A'),'info','I<sub>rms</sub> ≈ '+si(d.iinUv,'A')+'. Hotswap limit 1.1 A max sets the fault current.',['L<sub>in</sub> filter',V.lin+' µH','I<sub>sat</sub> ≥ 1.1 A, I<sub>rms</sub> ≥ '+si(d.iinUv*1.2,'A')])]},
+{id:'frq',t:'4 · Switching frequency and spread-spectrum dithering',
+ i:'R<sub>FRS</sub> from FRS to RTN sets f<sub>sw</sub>. For dithering, add R<sub>DTR</sub> from DTHR to FRS (amount) and C<sub>DTR</sub> from DTHR to RTN (modulation rate). Without dithering, tie DTHR to VB and fit R<sub>FRS</sub> only.',
+ r:d=>{const on=V.dither>0.5;const a=[
+ R('R<sub>FRS</sub> (FRS → RTN)','15000/f<sub>sw</sub>(kHz) kΩ',si(d.rfrsStd*1e3,'Ω'),'bad','Calc '+si(d.rfrs*1e3,'Ω')+' → f<sub>sw</sub> = '+si(d.fAct,'Hz')+'. <b>Missing on the sheet.</b>',['R<sub>FRS</sub> FRS→RTN',si(d.rfrsStd*1e3,'Ω')+' 1 %','1/16 W, 1 %'])];
+ if(on)a.push(
+ R('R<sub>DTR</sub> (DTHR → FRS)','0.513·R<sub>FRS</sub>/%dither',si(d.rdtrStd*1e3,'Ω'),'ok','±'+V.dpct+' % → '+si(d.fAct*(1-V.dpct/100),'Hz')+' to '+si(d.fAct*(1+V.dpct/100),'Hz'),['R<sub>DTR</sub> DTHR→FRS',si(d.rdtrStd*1e3,'Ω')+' 1 %','1/16 W']),
+ R('C<sub>DTR</sub> (DTHR → RTN)','3/(R<sub>FRS</sub>·2.052·f<sub>m</sub>)',si(d.cdtrStd,'F'),okIf(V.fm>=9),'Calc '+si(d.cdtr,'F')+'. f<sub>m</sub> must be above 9 kHz.',['C<sub>DTR</sub> DTHR→RTN',si(d.cdtrStd,'F'),'≥ 10 V C0G/X7R']),
+ R('Dithering effect on design','','check','info','Ripple and dead-time numbers here use nominal f<sub>sw</sub>. At the low end of the spread, inductor ripple grows by ~'+V.dpct+' %.'));
+ else a.push(R('DTHR','tie to VB','—','info','Dithering disabled.',['DTHR','tie to VB','—']));
+ return a;}},
+{id:'ss',t:'5 · Soft-start (SST) and soft-stop (I_STP)',
+ i:'SST charges at I<sub>SSC</sub> = 10 µA. With opto feedback, switching starts at about 0.6 V and the soft-start window ends near 1.2 V. The secondary soft-start (block 13) is slower and takes over.',
+ r:d=>[
+ R('C<sub>SS</sub> (SST → RTN)','I<sub>SSC</sub>·t<sub>ss</sub>/(1.2−0.6)',si(d.cssStd,'F'),'ok','Calc '+si(d.css,'F')+'.',['C<sub>SS</sub> SST→RTN',si(d.cssStd,'F'),'≥ 10 V X7R']),
+ R('Soft-stop discharge current','C<sub>SS</sub>·0.6 V/t<sub>stop</sub>',si(d.issd,'A'),'info',''),
+ R('R<sub>I_STP</sub> (I_STP → RTN)','1000/I<sub>SSD</sub>(µA) kΩ, 16.5–499 kΩ',si(d.rstpStd*1e3,'Ω'),okIf(d.rstp>=16.5&&d.rstp<=499),'Calc '+si(d.rstp*1e3,'Ω')+(d.rstp<16.5||d.rstp>499?' (out of range, clamped).':'.'),['R<sub>I_STP</sub>',si(d.rstpStd*1e3,'Ω')+' 1 %','1/16 W'])]},
+{id:'cs',t:'6 · Current sense resistor and slope compensation',
+ i:'R<sub>CS</sub> sits in the main NMOS source. Size it from the <i>minimum</i> V<sub>CSMAX</sub> so the limit never trips below the target. Then check the <i>maximum</i> limit stays safe for the transformer, inductor and SR FETs. In a forward converter the magnetizing current is a free compensating ramp, which helps above 50 % duty.',
+ r:d=>[
+ R('Peak primary at full load','',si(d.ipk,'A'),'info',''),
+ R('Target current-limit peak','(k·I<sub>out</sub>+ΔI<sub>L</sub>/2)/n + ΔI<sub>m</sub>/2',si(d.ilimT,'A'),'info',''),
+ R('R<sub>CS</sub>','V<sub>CSMAX,min</sub>/I<sub>lim</sub> → E24 down',si(d.rcsStd,'Ω'),'ok','Calc '+si(d.rcs,'Ω')+'.',['R<sub>CS</sub> main FET source',si(d.rcsStd,'Ω')+' 1 %',si(Math.max(2*d.pcs,0.1),'W')+' min, low-inductance (0805/1206)']),
+ R('Current limit range (primary peak)','V<sub>CSMAX</sub>/R<sub>CS</sub>',si(d.ilimMin,'A')+' – '+si(d.ilimMax,'A'),'info',''),
+ R('Output current at max limit','(I<sub>lim,max</sub>−ΔI<sub>m</sub>/2)·n − ΔI<sub>L</sub>/2',si(d.ioLimMax,'A'),okIf(d.ioLimMax<2.5,d.ioLimMax<3),'Compare with transformer (2.5 A), output inductor I<sub>sat</sub> and the PSE power.'),
+ R('R<sub>CS</sub> dissipation','I<sub>pri,rms</sub>²·R<sub>CS</sub>',si(d.pcs,'W'),'info','I<sub>pri,rms</sub> = '+si(d.iprms,'A')+'.'),
+ R('Slope ratio (S<sub>e</sub>+S<sub>m</sub>)/S<sub>f</sub>','need ≥ 0.5 for D > 50 %',d.slopeRatio.toFixed(2),okIf(d.slopeRatio>=0.5),'S<sub>e</sub> internal = '+si(d.se*1e-6,'V/µs')+', magnetizing = '+si(d.sm*1e-6,'V/µs')+', inductor down-slope = '+si(d.sf*1e-6,'V/µs')+'. If short, add external R<sub>S</sub> per datasheet Eq. 1.'),
+ R('COMP at peak-current saturation','V<sub>ZDC</sub>+5(V<sub>CSMAX</sub>+V<sub>SLOPE</sub>)',si(d.compMax,'V'),'info','Used in block 13 for the TL431 minimum-current check.'),
+ R('CS filter','','none','info','Datasheet: leading-edge blanking (95 ns) is precise enough that an RC filter on CS can be omitted.')]},
+{id:'cl',t:'7 · Active clamp: capacitor, PMOS and gate level shift',
+ i:'Low-side clamp: the PMOS source is at RTN, and its drain goes through C<sub>clamp</sub> to the main switch drain. GAT2 drives the PMOS gate through a coupling capacitor. The BAT43 and pull resistor restore the gate to about 0 V, so the gate swings 0 to −VCC. C<sub>clamp</sub> resonates with L<sub>m</sub>; keep that resonance slow compared with the off-time so the clamp voltage stays flat.',
+ r:d=>[
+ R('Clamp capacitor voltage','V<sub>in</sub>/(1−D) worst',si(d.vdsMax,'V'),'info','Same as the main switch off-state voltage (low-side clamp).'),
+ R('Clamp C voltage rating','≥ 1.5 × V<sub>clamp</sub>',vr(1.5*d.vdsMax)+' V','bad','<b>Sheet shows 0402 / 50 V.</b> Use 1206 or 1210 X7R.',['C<sub>clamp</sub>',V.ccl+' nF',vr(1.5*d.vdsMax)+' V X7R 1206/1210, '+si(d.iclRms,'A')+' RMS']),
+ R('Minimum effective C<sub>clamp</sub>','(k·t<sub>off</sub>/π)²/L<sub>m,min</sub>',si(d.cclMin,'F'),okIf(d.cclEff>=d.cclMin,d.cclEff>=0.6*d.cclMin),'Effective after DC bias: '+si(d.cclEff,'F')+'. Max off-time '+si(d.toff,'s')+'.'),
+ R('L<sub>m</sub>–C<sub>clamp</sub> half-period / off-time','π√(L<sub>m</sub>C)/t<sub>off</sub>',(d.thp/d.toff).toFixed(1)+' ×',okIf(d.thp/d.toff>=2,d.thp/d.toff>=1.5),'Much larger than ~5× makes the clamp voltage slow to follow duty changes during load steps.'),
+ R('Clamp voltage ripple','ΔI<sub>m</sub>·t<sub>off</sub>/(8C)',si(d.dVc,'V'),'info',''),
+ R('Clamp cap RMS current','ΔI<sub>m</sub>/√12·√(1−D)',si(d.iclRms,'A'),'info',''),
+ R('Clamp PMOS V<sub>ds</sub> rating','≥ 1.3 × V<sub>clamp</sub>, round up',vr(1.3*d.vdsMax)+' V','info','I<sub>rms</sub> ≈ '+si(d.iclRms,'A')+', so a small part works. V<sub>gs</sub> swings to about −VCC: need |V<sub>gs,max</sub>| ≥ 20 V.',['Q clamp PMOS',vr(1.3*d.vdsMax)+' V','V<sub>gs</sub> ±20 V, I<sub>d</sub> ≥ 1 A']),
+ R('Gate coupling cap','≥ 20 × C<sub>iss</sub>',si(V.cg*1e-9,'F'),okIf(V.cg*1e-9>=d.cgMin,V.cg*1e-9>=d.cgMin/2),'Min '+si(d.cgMin,'F')+'. Sees ≈ VCC.',['C gate coupling (GAT2→PMOS)',si(V.cg*1e-9,'F'),'≥ 25 V X7R (VCC can reach '+si(Math.min(d.vccMax,19),'V')+')']),
+ R('Gate DC-restore time constant','R·C ≥ 100·T<sub>sw</sub>',si(d.tauG,'s'),okIf(d.tauG>=100*d.Ts,d.tauG>=20*d.Ts),'Pull resistor '+V.rgp+' kΩ, PMOS gate to source (RTN).',['R gate pull (PMOS G→S)',V.rgp+' kΩ','1/16 W']),
+ R('Gate clamp diode','V<sub>R</sub> ≥ VCC','BAT43WS','ok','Reverse voltage about VCC; 30 V is fine here.',['D gate restore','BAT43WS','30 V OK'])]},
+{id:'dt',t:'8 · Dead time (DT) and zero-voltage switching',
+ i:'Two transitions per cycle. Main off → clamp on: reflected load plus magnetizing current charge the node quickly. Clamp off → main on: only the negative magnetizing peak (−ΔI<sub>m</sub>/2) discharges the node, so this one sets the dead time. Because this current does not depend on load, ZVS holds at light load.',
+ r:d=>[
+ R('Node capacitance','C<sub>oss,M</sub>+C<sub>oss,C</sub>+C<sub>x</sub>',si(d.ceq,'F'),'info',''),
+ R('Transition 1 (main off → clamp on)','C·V<sub>clamp</sub>/I<sub>pk</sub>',si(d.t1,'s'),'info',''),
+ R('Transition 2 (clamp off → main on)','C·V<sub>clamp</sub>/(ΔI<sub>m</sub>/2), L<sub>m</sub> max',si(d.t2,'s'),okIf(V.tdt*1e-9>=d.t2,V.tdt*1e-9>=0.8*d.t2),'Dead time should be at least this.'),
+ R('ZVS energy check','½L<sub>m</sub>I<sub>m</sub>² vs ½CV²',si(d.eL,'J')+' vs '+si(d.eC,'J'),okIf(d.eL>=2*d.eC,d.eL>=d.eC),''),
+ R('Suggested dead time','1.3 × max(t<sub>1</sub>,t<sub>2</sub>), 50–150 ns',si(d.tdtSug,'s'),'info','Too long wastes duty and lets the node ring back. Tune on the bench by watching the main FET V<sub>ds</sub> reach ~0 before GATE rises.'),
+ R('R<sub>DT</sub> (DT → RTN)','t<sub>DT</sub>(ns)/2 kΩ',si(d.rdtStd*1e3,'Ω'),'ok','For the chosen '+V.tdt+' ns. 24.9 kΩ ≈ 50 ns, 75 kΩ ≈ 150 ns.',['R<sub>DT</sub> DT→RTN',si(d.rdtStd*1e3,'Ω')+' 1 %','1/16 W'])]},
+{id:'sw',t:'9 · Main switch and gate drive',
+ i:'Main NMOS with R<sub>CS</sub> in its source. GATE drives it through a small series resistor.',
+ r:d=>[
+ R('Main NMOS V<sub>ds</sub> rating','≥ 1.3 × V<sub>in</sub>/(1−D), round up',vr(1.3*d.vdsMax)+' V','info','150 V is the minimum sensible choice; 200 V gives surge margin.',['Q main NMOS',vr(1.3*d.vdsMax)+' V','I<sub>d</sub> ≥ 3 A, low Q<sub>g</sub> (≤ 15 nC), logic or 10 V drive']),
+ R('Main NMOS RMS current','',si(d.iprms,'A'),'info','Conduction loss = I<sub>rms</sub>²·R<sub>ds(on)</sub>. ZVS removes most turn-on loss.'),
+ R('Gate drive current from VCC','(Q<sub>g,M</sub>+Q<sub>g,C</sub>)·f<sub>sw</sub>',si(d.iccG,'A'),'info',''),
+ R('Gate resistor dissipation (worst)','Q<sub>g</sub>·V<sub>CC</sub>·f<sub>sw</sub>',si(d.prg,'W'),okIf(d.prg<0.03,d.prg<0.05),'Upper bound assumes all gate loss is in R<sub>g</sub>.',['R<sub>g</sub> main gate',V.rg+' Ω',d.prg<0.03?'1/16 W, 0402':'≥ 1/10 W, 0603'])]},
+{id:'bias',t:'10 · VCC bias winding (N3)',
+ i:'N3 has the same polarity as the secondary, so it works as a small forward converter: diode → freewheel diode → L → VCC. With an LC, VCC tracks V<sub>out</sub>·N3/N2 <i>only while the inductor stays in continuous conduction</i>. VCC draws only a few mA, so the inductor usually runs discontinuous and VCC rises toward the peak V<sub>in</sub>·N3/N1.',
+ r:d=>[
+ R('VCC load current','I<sub>RUN</sub> + gate charge',si(d.icc,'A'),'info',''),
+ R('VCC if continuous (ideal)','V<sub>out</sub>·N3/N2 − V<sub>F</sub>',si(d.vaux,'V'),okIf(d.vaux>9&&d.vaux<16),'Must sit between 8.5 V (VCC UVLO rising max) and 16 V.'),
+ R('Critical L for continuous conduction','V<sub>cc</sub>(1−D<sub>min</sub>)/(2·I<sub>cc</sub>·f<sub>sw</sub>)',si(d.lcrit,'H'),okIf(V.lbias*1e-6>=d.lcrit,V.lbias*1e-6>=0.5*d.lcrit),'Bias L entered: '+si(V.lbias*1e-6,'H')+'.'),
+ R('Estimated VCC at V<sub>in</sub> max (DCM-aware)','D²T V<sub>e</sub>²/(2L I<sub>cc</sub>+D²T V<sub>e</sub>)',si(d.vccHi,'V'),okIf(d.vccMax<=16,d.vccMax<=19),'Worst over input range: '+si(d.vccMax,'V')+'. Over 16 V needs a fix: much larger L, a VCC clamp/regulator (e.g. Zener-referenced NPN follower ~12 V), or a resistive preload. Confirm against PMP23278 and measure on the bench.'),
+ R('Forward bias diode reverse voltage','(V<sub>clamp</sub>−V<sub>in</sub>)·N3/N1',si(d.vrFwdAux,'V'),okIf(d.vrFwdAux<20,d.vrFwdAux<25),'BAT43WS on the sheet is rated 30 V.',['D bias forward (N3)','100 V Schottky/switching','V<sub>R</sub> ≥ '+vr(1.5*d.vrAux)+' V, I<sub>F</sub> ≥ 100 mA']),
+ R('Freewheel bias diode reverse voltage','V<sub>in,max</sub>·N3/N1',si(d.vrFwAux,'V'),okIf(d.vrFwAux<20,d.vrFwAux<25),'Before ringing. Specify ≥ '+vr(1.5*d.vrAux)+' V, e.g. BAT46W or 1N4148W.',['D bias freewheel','100 V Schottky/switching','V<sub>R</sub> ≥ '+vr(1.5*d.vrAux)+' V']),
+ R('VCC capacitor','datasheet: 0.7–100 µF, 1 µF nominal','1 µF','ok','Rate for the highest VCC it can see.',['C<sub>VCC</sub>','1 µF',(d.vccMax>16?'50 V':'25 V')+' X7R']),
+ R('VB, VBG bypass','datasheet','0.1 µF each','ok','',['C VB, C VBG','0.1 µF','16 V+ X7R'])]},
+{id:'out',t:'11 · Output inductor, output capacitors and telemetry shunt',
+ i:'L<sub>out</sub> sees V<sub>out</sub> across it during the off-time, so ripple is largest at V<sub>in</sub> max (lowest D). Ceramic output caps lose much of their capacitance at 12 V, so all output calculations use the effective value.',
+ r:d=>[
+ R('Suggested L<sub>out</sub>','V<sub>out</sub>(1−D<sub>min</sub>)/(r·I<sub>out</sub>·f<sub>sw</sub>)',si(d.Lsug,'H'),'info','For '+V.ripple+' % ripple.'),
+ R('Inductor ripple with chosen L','',si(d.dIL,'A')+' ('+pct(d.dIL/V.iout)+')',okIf(d.dIL/V.iout<=0.5,d.dIL/V.iout<=0.7),''),
+ R('Inductor I<sub>sat</sub> requirement','1.2 × peak at max current limit',si(d.lIsat,'A'),'info','I<sub>rms</sub> ≈ I<sub>out</sub> = '+si(V.iout,'A')+'.',['L<sub>out</sub>',V.lout+' µH','I<sub>sat</sub> ≥ '+si(d.lIsat,'A')+', I<sub>rms</sub> ≥ '+si(V.iout*1.2,'A')]),
+ R('Effective C<sub>out</sub>','C·derating',si(d.ceff,'F'),'info',''),
+ R('Output ripple','ΔI<sub>L</sub>/(8f C) + ΔI<sub>L</sub>·ESR',si(d.vrip,'V'),okIf(d.vrip<=V.vripT*1e-3,d.vrip<=1.5*V.vripT*1e-3),'Needs ≥ '+si(d.coutRip,'F')+' effective.'),
+ R('Load-step deviation','ΔI/(2π f<sub>c</sub> C)',si(d.vstep,'V'),okIf(d.vstep<=V.vstepT*1e-3,d.vstep<=1.5*V.vstepT*1e-3),'Needs ≥ '+si(d.coutStep,'F')+' effective at f<sub>c</sub> = '+V.fc+' kHz.'),
+ R('Output cap voltage rating','≥ 2 × V<sub>out</sub> for ceramics',vr(2*V.vout)+' V','info','RMS ripple current '+si(d.icoutRms,'A')+' total.',['C<sub>out</sub> ceramics',V.cout+' µF total',vr(2*V.vout)+' V X7R']),
+ R('Telemetry shunt dissipation','(k·I<sub>out</sub>)²·R',si(d.psh,'W'),'ok','Drop at I<sub>out</sub> = '+si(d.vsh,'V')+'. A 1 W 0612 is generous.',['R<sub>shunt</sub> telemetry',V.rsh+' mΩ 1 %','≥ '+si(Math.max(2*d.psh,0.125),'W')+', Kelvin pads'])]},
+{id:'sr',t:'12 · Synchronous rectifiers (NCP4305D ×2, low-side)',
+ i:'Forward SR: from the winding return end to GND, conducts during the on-time. Freewheel SR: from the switch node (before L<sub>out</sub>) to GND, conducts during the off-time. Both are ground-referenced, so each NCP4305 runs from +12 V and needs nothing from the primary. MIN_TON blanks turn-on ringing; MIN_TOFF blanks re-triggering after turn-off.',
+ r:d=>[
+ R('Forward SR V<sub>ds</sub> (off, during reset)','(V<sub>clamp</sub>−V<sub>in</sub>)/n',si(d.vdsFwd,'V'),'info',''),
+ R('Freewheel SR V<sub>ds</sub> (off, during on-time)','V<sub>in,max</sub>/n',si(d.vdsFw,'V'),'info',''),
+ R('SR V<sub>ds</sub> rating','≥ 2 × worst (ringing)',vr(2*Math.max(d.vdsFwd,d.vdsFw))+' V',okIf(100>=2*Math.max(d.vdsFwd,d.vdsFw)),'CSD19534Q5A is 100 V. The DNP V10P10 backup diodes are 100 V.',['Q SR ×2','CSD19534Q5A','≥ '+vr(2*Math.max(d.vdsFwd,d.vdsFw))+' V; 100 V fitted']),
+ R('Forward SR I<sub>rms</sub> / loss','I<sub>out</sub>√D<sub>max</sub>',si(d.irFwd,'A')+' / '+si(d.pFwd,'W'),'info',''),
+ R('Freewheel SR I<sub>rms</sub> / loss','I<sub>out</sub>√(1−D<sub>min</sub>)',si(d.irFw,'A')+' / '+si(d.pFw,'W'),'info',''),
+ R('MIN_TON','R(kΩ)·0.1 µs',si(d.ton,'s'),okIf(d.ton<0.6*Math.min(d.condFwdMin,d.condFwMin),d.ton<Math.min(d.condFwdMin,d.condFwMin)),'Must be shorter than the shortest conduction: forward '+si(d.condFwdMin,'s')+', freewheel '+si(d.condFwMin,'s')+'. Long enough to ride over turn-on ringing.',['R MIN_TON ×2',V.rton+' kΩ 1 %','1/16 W']),
+ R('MIN_TOFF','R(kΩ)·0.1 µs',si(d.toffm,'s'),okIf(d.toffm>V.tring*1e-6&&d.toffm<0.8*Math.min(d.offFwdMin,d.offFwMin),d.toffm<Math.min(d.offFwdMin,d.offFwMin)),'Longer than ringing ('+V.tring+' µs), shorter than the shortest non-conduction time: forward '+si(d.offFwdMin,'s')+', freewheel '+si(d.offFwMin,'s')+'.',['R MIN_TOFF ×2',V.rtoff+' kΩ 1 %','1/16 W']),
+ R('NCP4305 VCC: current and drop','Q<sub>g</sub>f<sub>sw</sub>+1 mA',si(d.isrv,'A')+' / '+si(d.vdropSr,'V'),'ok','RC corner '+si(d.fsrv,'Hz')+'. The SRs start once +12 V passes ~4 V; until then the body diodes rectify.',['R+C NCP4305 VCC ×2',V.rvcc+' Ω + '+V.csrv+' µF','25 V X7R; R 1/16 W']),
+ R('LLD, TRIG/DIS','tied to GND','—','ok','Light-load detection off, no external trigger: nothing crosses the isolation barrier.')]},
+{id:'fb',t:'13 · Feedback: TL431, TCMT1107, compensation, secondary soft-start',
+ i:'The TL431 compares V<sub>out</sub>/divider with 2.495 V and sinks the opto LED current. The opto transistor pulls COMP down against the VB pull-up: more LED current means a lower COMP voltage and less duty. Because the LED resistor goes straight to V<sub>out</sub>, there is also a "fast lane" path that usually sets crossover.',
+ r:d=>[
+ R('Divider bottom resistor','R<sub>up</sub>·V<sub>ref</sub>/(V<sub>out</sub>−V<sub>ref</sub>)',si(d.rlowStd*1e3,'Ω'),'ok','Calc '+si(d.rlow*1e3,'Ω')+' → V<sub>out</sub> = '+d.voutAct.toFixed(3)+' V. Divider current '+si(d.idiv,'A')+' (≫ I<sub>ref</sub> 4 µA).',['R divider top / bottom',V.rup+' kΩ / '+si(d.rlowStd*1e3,'Ω'),'1 % (0.5 % for tighter V<sub>out</sub>)']),
+ R('Opto current needed to reach zero duty','(VB<sub>max</sub>−V<sub>ZDC,min</sub>)/R<sub>pull</sub> − V<sub>ZDC</sub>/R<sub>in</sub>',si(d.icZero,'A'),'info','The opto must be able to pull COMP to V<sub>ZDC</sub> at no load.',['R<sub>pull</sub> COMP→VB',V.rpull+' kΩ','1/16 W']),
+ R('LED current needed (derated CTR)','I<sub>C</sub>/(CTR<sub>min</sub>·derate)',si(d.ifReq,'A'),'info','Derated CTR = '+d.ctrEff.toFixed(2)+'.'),
+ R('Max LED series resistor','(V<sub>out</sub>−V<sub>F,max</sub>−V<sub>ref</sub>)/I<sub>F,req</sub>',si(d.rledMax,'Ω'),okIf(V.rled*1e3<=d.rledMax/1.2,V.rled*1e3<=d.rledMax),'Chosen '+V.rled+' kΩ. Max LED current '+si(d.ifMax,'A')+' (TCMT1107 max 60 mA).',['R<sub>LED</sub> V<sub>out</sub>→LED anode',V.rled+' kΩ','1/16 W']),
+ R('TL431 min cathode current at full load','I<sub>F,min</sub> + (V<sub>out</sub>−V<sub>K</sub>)/R<sub>bias</sub>',si(d.ikaMinAct,'A'),okIf(d.ikaMinAct>=1.2*V.ikaMin*1e-3,d.ikaMinAct>=V.ikaMin*1e-3),'Worst case: COMP high (max power), CTR max. Bias R that keeps 1.2× margin: ≤ '+si(d.rbiasMax,'Ω')+'.',['R<sub>bias</sub> V<sub>out</sub>→TL431 K',V.rbias+' kΩ','1/16 W']),
+ R('TL431 max cathode current','',si(d.ikaMaxAct,'A'),okIf(d.ikaMaxAct<0.015),'Recommended ≤ 15 mA. Use the TL431 (36 V), not the TLV431 (7 V absolute max).',['U TL431','TL431 (SOT-23/SC-70)','V<sub>KA</sub> ≥ 15 V; not TLV431']),
+ R('Integrator zero','1/(2π R<sub>z</sub> C<sub>int</sub>)',si(d.fzInt,'Hz'),okIf(d.fzInt<d.fcEst/2,d.fzInt<d.fcEst),'Place at or below f<sub>c</sub>/3 for phase margin.',['R<sub>z</sub>+C<sub>int</sub> K→REF',V.rz+' kΩ + '+V.cint+' nF','C ≥ 25 V X7R']),
+ R('HF pole (C<sub>hf</sub> across)','1/(2π R<sub>z</sub> C<sub>hf</sub>)',si(d.fpHf,'Hz'),'info','Noise filter; well above f<sub>c</sub>.',['C<sub>hf</sub> K→REF',V.chf+' pF','C0G 50 V']),
+ R('COMP RC pole / zero (primary)','1/(2π(R<sub>pull</sub>‖R<sub>in</sub>+R)C), 1/(2πRC)',si(d.fpC25,'Hz')+' / '+si(d.fzC25,'Hz'),okIf(d.fpC25>d.fcEst,true),'If this pole is below the crossover estimate, the real crossover will be lower and phase margin smaller than the estimate suggests. Place it at or above crossover, or near the output-cap ESR zero ('+si(d.fzEsr,'Hz')+').',['R+C COMP→VB',V.r44+' Ω + '+V.c25+' nF','C ≥ 16 V X7R']),
+ R('Power-stage pole','1/(2π R<sub>load</sub> C<sub>eff</sub>)',si(d.fpLoad,'Hz'),'info','Peak current mode: single dominant pole. ESR zero at '+si(d.fzEsr,'Hz')+'.'),
+ R('DC gain, COMP → V<sub>out</sub>','R<sub>load</sub>·n/(5·R<sub>CS</sub>)',d.gps.toFixed(1)+' V/V','info','COMP is divided by 5 before the CS comparator.'),
+ R('Fast-lane gain, V<sub>out</sub> → COMP','CTR·(R<sub>pull</sub>‖R<sub>in</sub>)(1+R<sub>z</sub>/R<sub>up</sub>)/R<sub>LED</sub>',d.gfb.toFixed(2)+' V/V','info',''),
+ R('Estimated crossover','f<sub>p,load</sub>·G<sub>ps</sub>·G<sub>fb</sub>',si(d.fcEst,'Hz'),okIf(d.fcEst<d.fsw/10&&d.fcEst>2e3,d.fcEst<d.fsw/5),'First-order estimate ignoring the opto pole. Target ≤ f<sub>sw</sub>/10. Copy it into block 11 as f<sub>c</sub>, then measure with a Bode injection across the 0 Ω resistor.',['R 0 Ω injection (V<sub>out</sub> sense)','0 Ω','—']),
+ R('Secondary soft-start time','≈ 1.2·R<sub>ss</sub>·C<sub>ss</sub>',si(d.tss2,'s'),okIf(d.tss2>V.tss*1e-3,d.tss2>0.5*V.tss*1e-3),'Should be longer than the primary soft-start so it takes over.',['R<sub>ss</sub> + C<sub>ss</sub>',V.rss+' kΩ + '+V.css+' µF','C ≥ 25 V X7R']),
+ R('Soft-start diode','BAT54S',V.vout+' V reverse','ok','Bottom diode clamps the TL431 cathode to C<sub>ss</sub>; top diode discharges C<sub>ss</sub> when V<sub>out</sub> collapses.',['D soft-start','BAT54S','30 V OK'])]}
+];
+
+/* ---------- rendering ---------- */
+const $=s=>document.querySelector(s);
+function build(){
+  const sheet=$('#sheet'),nav=$('#nav');
+  nav.innerHTML='<a href="#findings">Findings</a>'+SEC.map(s=>'<a href="#'+s.id+'">'+s.t.split(' · ')[0]+' '+s.t.split(' · ')[1].split(':')[0].split(',')[0]+'</a>').join('')+'<a href="#summary">Summary</a>';
+  sheet.innerHTML=SEC.map(s=>{
+    const ins=(IN[s.id]||[]).map(i=>'<label title="'+(i[4]||'').replace(/"/g,'&quot;')+'"><span class="l">'+i[1]+'</span><input type="number" step="any" data-k="'+i[0]+'" value="'+V[i[0]]+'"><span class="u">'+i[3]+'</span></label>').join('');
+    return '<section id="'+s.id+'"><h2>'+s.t+'</h2><p class="intro">'+s.i+'</p>'+(ins?'<div class="inputs">'+ins+'</div>':'')+
+      '<table><thead><tr><th>Parameter</th><th>Equation</th><th>Value</th><th>Check</th><th>Notes</th></tr></thead><tbody id="tb_'+s.id+'"></tbody></table></section>';
+  }).join('');
+  sheet.addEventListener('input',e=>{const k=e.target.dataset.k;if(!k)return;const x=parseFloat(e.target.value);if(isFinite(x)){V[k]=x;save();update();}});
+  $('#reset').onclick=()=>{try{localStorage.removeItem('hpm_poe_sheet');}catch(e){}for(const g in IN)for(const i of IN[g])V[i[0]]=i[2];document.querySelectorAll('input[data-k]').forEach(el=>el.value=V[el.dataset.k]);update();};
+}
+function save(){try{localStorage.setItem('hpm_poe_sheet',JSON.stringify(V));}catch(e){}}
+const badge=s=>s?'<span class="b '+s+'">'+({ok:'OK',warn:'WARN',bad:'FAIL',info:'INFO'})[s]+'</span>':'';
+function update(){
+  const d=calc(),sum=[];
+  for(const s of SEC){
+    const rows=s.r(d);
+    $('#tb_'+s.id).innerHTML=rows.map(r=>'<tr><td class="p">'+r.p+'</td><td class="eq">'+(r.eq||'')+'</td><td class="v">'+r.v+'</td><td class="s">'+badge(r.s)+'</td><td class="n">'+(r.n||'')+'</td></tr>').join('');
+    for(const r of rows)if(r.b)sum.push('<tr><td>'+r.b[0]+'</td><td class="v">'+r.b[1]+'</td><td>'+r.b[2]+'</td><td>'+badge(r.s==='info'?'':r.s)+'</td></tr>');
+  }
+  $('#sumbody').innerHTML=sum.join('');
+}
+if(typeof document!=='undefined'&&document.querySelector){build();update();}
+</script>
+</body>
+</html>

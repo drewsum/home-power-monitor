@@ -1,0 +1,37 @@
+***********************************************************
+*
+* NSR0240P2
+*
+* onsemi 200mA, 40V Schottky barrier diode, SOD-923
+* IFmax = 200mA, IFSM = 2A
+* VRmax = 40V
+* VF typ/max = 0.34/0.365V @ 10mA, 0.46/0.50V @ 100mA, 0.54/0.60V @ 200mA
+* IR typ/max = 0.2/0.55uA @ VR = 25V, 0.8/5.0uA @ VR = 40V
+* CT    = 7pF typ @ VR = 1V, 1MHz
+*
+* Source: onsemi NSR0240P2/D datasheet (Rev. 4).
+* NOT A VENDOR MODEL: onsemi does not publish a SPICE model for this part.
+* IS/N/RS are fitted exactly to the three typical VF points above (25C).
+* CJO is set so CT = 7pF at 1V with VJ = 0.4, M = 0.5 (assumed).
+* Reverse leakage is modelled only as IS (~85nA), i.e. close to the
+* typical 0.2uA @ 25V figure; no temperature fit, no TT (Schottky).
+*
+***********************************************************
+.MODEL NSR0240P2 D
++ IS=84.56E-9
++ N=1.1060
++ RS=0.6018
++ CJO=13.10E-12
++ VJ=0.4
++ M=0.5
++ BV=40
++ IBV=5E-6
++ EG=0.69
++ XTI=2
+***********************************************************
+* Pin order matches the KiCad Diode symbol / D_SOD-923 footprint:
+*   1 = K (cathode, band), 2 = A (anode)
+***********************************************************
+.SUBCKT NSR0240P2_SOD923 K A
+D1 A K NSR0240P2
+.ENDS NSR0240P2_SOD923

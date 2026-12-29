@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE power stage re-review, 2026-12-02 — Home Power Monitor</title>
+<style>
+:root{--bg:#f6f6f3;--card:#fff;--ink:#1c1c1e;--mut:#6b6b70;--line:#e3e3df;--ok:#1a7f37;--warn:#a65300;--bad:#c62828;--acc:#2f5bd3;--fix:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header,main{max-width:1180px;margin:auto;padding:0 28px}
+header{padding-top:28px}
+h1{font-size:25px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 12px}
+nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin:8px 0 0}
+nav a{color:var(--acc);text-decoration:none}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px 14px;margin:18px 0}
+h2{font-size:18px;margin:0 0 6px}
+h3{font-size:15px;margin:16px 0 6px}
+p{margin:0 0 10px;max-width:920px}
+code{background:#f2f2ee;padding:0 4px;border-radius:3px;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em;border-top:none}
+td.s{width:70px;white-space:nowrap}
+td.p{width:22%}
+td.a{width:30%}
+.b{display:inline-block;padding:1px 8px;border-radius:9px;font-size:11px;font-weight:700}
+.fail{background:#fde8e8;color:var(--bad)}.warn{background:#fff0dc;color:var(--warn)}.ok{background:#e5f3e9;color:var(--ok)}.fixed{background:#dff4f1;color:var(--fix)}.info{background:#e9effd;color:var(--acc)}
+.tally{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
+.tally div{border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:120px;background:#fafaf7}
+.tally b{display:block;font-size:22px}
+.notes td:first-child{width:30%;font-family:ui-monospace,Consolas,monospace;font-size:12px}
+footer{color:var(--mut);font-size:12px;max-width:1180px;margin:0 auto 40px;padding:0 28px}
+@media print{body{background:#fff}nav{display:none}section{break-inside:avoid;border-color:#ccc}}
+</style>
+</head>
+<body>
+<header>
+<h1>PoE power stage re-review</h1>
+<p class="sub">Home Power Monitor rev A · <code>power_over_ethernet_primary</code> + <code>power_over_ethernet_secondary</code> · reviewed 2026-12-02 against the schematic as saved, with Digi-Key part numbers checked through the Digi-Key API. Parts are named by function and value because the sheets are not annotated yet.</p>
+<nav><a href="#summary">Summary</a><a href="#open">Open items</a><a href="#fixed">Fixed since last review</a><a href="#primary">Primary sheet</a><a href="#secondary">Secondary sheet</a><a href="#digikey">Digi-Key PNs</a><a href="#notes">Schematic notes</a></nav>
+</header>
+<main>
+<section id="summary">
+<h2>Summary</h2>
+<p>The design is ready for layout once three Digi-Key part numbers are corrected. All nine items from the last review are fixed. Two of the new warnings are side effects of those fixes, and both are cheap to handle: VCC headroom with the low-gate-charge MOSFET, and the value of the new loop-injection resistor.</p>
+<div class="tally">
+<div><b style="color:var(--bad)">3</b>Must fix (Digi-Key PNs)</div>
+<div><b style="color:var(--warn)">4</b>Warnings</div>
+<div><b style="color:var(--fix)">9</b>Fixed since last review</div>
+<div><b style="color:var(--ok)">26</b>Checked OK</div>
+</div>
+</section>
+<section id="open">
+<h2>Open items</h2>
+<p>The three must-fix items are bill-of-materials errors: the circuit values are right, but the Digi-Key PN fields would order the wrong parts.</p>
+<table><thead><tr><th>Status</th><th>Sheet</th><th>Block / part</th><th>Finding</th><th>Action</th></tr></thead><tbody>
+<tr><td class="s"><span class="b fail">FAIL</span></td><td>Primary</td><td class="p">Active-clamp capacitor, 0.1 µF 200 V 1206</td><td>The Digi-Key PN is still 1276-CL05B104KB5NNNCCT-ND, a 0.1 µF <b>50 V 0402</b> part. The footprint field is still C_0402. This capacitor sees about 92–107 V.</td><td class="a">Assign a 0.1 µF, ≥ 150 V (200 V preferred) X7R 1206/1210 PN and the matching footprint.</td></tr>
+<tr><td class="s"><span class="b fail">FAIL</span></td><td>Secondary</td><td class="p">100 pF compensation capacitor (TL431 cathode → REF)</td><td>Still carries the 0.1 µF 50 V 0402 PN, and its dielectric field says X7R.</td><td class="a">Use a 100 pF C0G/NP0 0402 PN and set the dielectric field to C0G.</td></tr>
+<tr><td class="s"><span class="b fail">FAIL</span></td><td>Secondary</td><td class="p">22 nF compensation capacitor (series with 1 kΩ)</td><td>Still carries the 0.1 µF 50 V 0402 PN.</td><td class="a">Use a 22 nF X7R 50 V 0402 PN.</td></tr>
+<tr><td class="s"><span class="b warn">WARN</span></td><td>Primary</td><td class="p">VCC bias supply (N3 winding, 2× BAS316, 2.2 mH, 1 µF)</td><td>The BSZ900N15NS3 needs much less gate drive, so VCC load drops from about 14 mA to about 5–7 mA. The 2.2 mH bias inductor now sits at or below its continuous-conduction limit (about 2.2 mH at 6.6 mA). At 57 V input and light load, VCC is estimated at about 13–15 V. That is under the 16 V recommended maximum but leaves little margin (19 V absolute maximum).</td><td class="a">Add a pad for a preload of about 4.7 kΩ 0603 from VCC to RTN (about 2.5 mA, 35 mW). That keeps the inductor in continuous conduction and holds VCC near 11.5 V. Measure VCC at 57 V and no load before deciding to fit it.</td></tr>
+<tr><td class="s"><span class="b warn">WARN</span></td><td>Secondary</td><td class="p">Loop-injection resistor, 10 Ω (+12 V → feedback node)</td><td>The placement is right and matches the reference design. But this resistor also carries the LED, TL431 bias and soft-start currents (up to about 8 mA), and regulation happens on the far side of it. So the output shifts by up to about 80 mV (about 0.7 %) as load changes.</td><td class="a">Fit 0 Ω normally and swap in 10–50 Ω only for a Bode measurement, or keep 10 Ω and accept the small shift.</td></tr>
+<tr><td class="s"><span class="b warn">WARN</span></td><td>Primary</td><td class="p">Dead-time resistor 75 kΩ (DT → RTN)</td><td>About 150 ns from the datasheet curve. With the new MOSFET's small output capacitance, the clamp-off transition needs roughly 50 ns, so 150 ns spends about 4 % of the period in dead time. That eats into duty-cycle margin near UVLO (71 % needed against 74.5 % minimum maximum duty).</td><td class="a">Works as a starting point. Consider 49.9 kΩ (about 100 ns), then tune on the bench so V<sub>ds</sub> just reaches 0 V before GATE rises.</td></tr>
+<tr><td class="s"><span class="b warn">WARN</span></td><td>Secondary</td><td class="p">Output caps 5 × 22 µF 25 V X6S 1206</td><td>Unchanged. At 12 V these keep roughly a third of their value, so a 0.6 A load step moves the output about 0.3 V (2.5 %). Ripple is fine.</td><td class="a">Fine for this load. For tighter transients, use 1210 parts or add two more.</td></tr>
+<tr><td class="s"><span class="b info">INFO</span></td><td>Both</td><td class="p">Symbol fields</td><td>The R<sub>CS</sub> and clamp-capacitor footprint fields still say R_0402 / C_0402 against 0805 / 1206 display fields. The 511 Ω still has placeholder fields ("Foot", "W"). Several parts have "PN" placeholders.</td><td class="a">Clean up when you assign footprints.</td></tr>
+</tbody></table>
+</section>
+<section id="fixed">
+<h2>Fixed since last review</h2>
+<table><thead><tr><th>Status</th><th>Sheet</th><th>Block / part</th><th>What changed</th></tr></thead><tbody>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Primary</td><td class="p">Frequency-set resistor</td><td>60.4 kΩ FRS → RTN added: 250 kHz. With 309 kΩ (DTHR → FRS) and 2.2 nF (DTHR → RTN) this gives ±10 % dither (225–275 kHz) at about 11 kHz.</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Primary</td><td class="p">LINEUV (pin 38)</td><td>Now tied to VB.</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Primary</td><td class="p">Main NMOS</td><td>Infineon BSZ900N15NS3GATMA1 (BSZ900N15NS3GATMA1CT-ND): 150 V, 90 mΩ, Q<sub>g</sub> ≤ 7 nC. Conduction loss about 55 mW, and much less gate-drive heat in the TPS23734.</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Primary</td><td class="p">Main gate resistor</td><td>Raised from 2 Ω to 4.7 Ω to damp the faster gate.</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Primary</td><td class="p">TVS</td><td>SMAJ58A (400 W) in place of SMF58A (200 W).</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Primary</td><td class="p">Input filter inductor</td><td>Taiyo Yuden NRS5020T4R7MMGJ (587-2407-1-ND): 4.7 µH, 2 A saturation, 72 mΩ max. Meets the 1.1 A hotswap limit; about 25 mW loss.</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Secondary</td><td class="p">Output inductor</td><td>Bourns SRP1265A-470M (SRP1265A-470MCT-ND): 47 µH, 9.5 A saturation, 6.5 A RMS, 90 mΩ max. About 0.14 W loss; no saturation even at maximum current limit.</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Secondary</td><td class="p">COMP pull-up</td><td>Back to 2.0 kΩ. The opto now needs about 2.4 mA of LED current to reach zero duty, and the 2 kΩ LED resistor can supply about 4 mA.</td></tr>
+<tr><td class="s"><span class="b fixed">FIXED</span></td><td>Secondary</td><td class="p">Loop-injection resistor</td><td>Added between +12 V and the feedback node, as in the reference design. See the warning above about its 10 Ω value.</td></tr>
+</tbody></table>
+</section>
+<section id="primary">
+<h2>Primary sheet: checked OK</h2>
+<p>Operating point: 36–57 V in (30.5 V at UVLO), 12 V at 1.25 A, 250 kHz. Duty is 38 % at 57 V, 61 % at 36 V and 71 % at UVLO. Worst-case off-state drain voltage is about 107 V.</p>
+<table><thead><tr><th>Status</th><th>Block / part</th><th>Check</th></tr></thead><tbody>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">R<sub>DEN</sub> 25.5 kΩ (DEN → VDD)</td><td>Inside the IEEE 23.7–26.3 kΩ detection window.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">R<sub>CLS</sub> 32 Ω (CLS → VSS)</td><td>Class 4, needed for about 17 W input. The board needs an 802.3at (Type 2) PSE port.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">R<sub>REF</sub> 49.9 kΩ (REF → VSS)</td><td>Returns to VSS as the datasheet requires.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">0.1 µF 200 V 1206, VDD–VSS</td><td>Inside the IEEE 0.05–0.12 µF window even with DC-bias loss.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">47 µF 100 V electrolytic (Vishay MAL215099905E3) + 0.1 µF 200 V</td><td>100 V rating; its 0.6 Ω impedance damps the input filter. Charges in about 34 ms at the 100 mA minimum inrush, inside the 80 ms window. The can is 12.5 mm tall.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">6 × 2.2 µF 100 V X7R 1206 at the transformer</td><td>About 5 µF effective. Filter resonance about 32 kHz (about 36 dB down at 250 kHz). Peak filter impedance about 1–2 Ω, well under the converter's 76 Ω input impedance.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">C<sub>SS</sub> 68 nF (SST → RTN)</td><td>About 4 ms primary soft-start.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">R<sub>I_STP</sub> 243 kΩ</td><td>About 4.1 µA discharge, roughly 10 ms soft-stop.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">R<sub>CS</sub> 0.13 Ω 0805 1/8 W</td><td>Peak current limit 1.75–2.1 A; about 55 mW. Slope compensation is ample, because the magnetizing current adds a large ramp.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">Clamp PMOS SQ2325CES</td><td>150 V, 1.77 Ω, Q<sub>g</sub> ≤ 10 nC, ±20 V gate. About 86 mW at about 0.22 A RMS.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">PMOS gate drive: 0.1 µF, 10 kΩ, BAT43WS</td><td>Coupling cap far above 20 × C<sub>iss</sub>; 1 ms DC restore. The BAT43WS (30 V) only sees VCC.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">VB, VBG 0.1 µF; VCC 1 µF + 0.1 µF</td><td>Matches the datasheet (VCC needs 0.7–100 µF).</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">FB → VB, EA_DIS open, PSRS → RTN, APD → RTN, CP and TEST open</td><td>Correct for opto feedback with no aux-adapter input.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">Transformer Würth 750311320</td><td>Peak magnetizing current about 0.48 A against 1.3 A saturation.</td></tr>
+</tbody></table>
+</section>
+<section id="secondary">
+<h2>Secondary sheet: checked OK</h2>
+<table><thead><tr><th>Status</th><th>Block / part</th><th>Check</th></tr></thead><tbody>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">SR MOSFETs CSD19534Q5A × 2</td><td>100 V against about 42 V worst case (forward SR at low line).</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">MIN_TON 5.1 kΩ, MIN_TOFF 7.5 kΩ</td><td>0.51 µs is under the shortest conduction (about 1.5 µs). 0.75 µs is under the shortest off time (about 1.1 µs at UVLO). Re-check MIN_TOFF against measured drain ringing.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">NCP4305 VCC: 10 Ω + 1 µF 25 V</td><td>About 5 mA and 50 mV drop. LLD and TRIG/DIS to GND, so nothing crosses the isolation barrier.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">V10P10 backup diodes (DNP)</td><td>100 V, 10 A.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">Divider 10 kΩ / 2.61 kΩ</td><td>Sets 12.05 V.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">TL431 bias 2.52 kΩ</td><td>Minimum cathode current about 1.4 mA at full load, above the 1 mA spec.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">LED resistor 2 kΩ, TCMT1107</td><td>Up to about 4 mA LED current against about 2.4 mA needed at minimum CTR.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">Compensation 1 kΩ + 22 nF, 100 pF</td><td>Integrator zero about 7.2 kHz; high-frequency pole about 1.6 MHz. Values right; PNs wrong (see open items).</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">COMP RC 511 Ω + 10 nF, with 2.0 kΩ pull-up</td><td>Pole about 6.4 kHz, zero about 31 kHz. Estimated crossover about 8–14 kHz.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">Secondary soft-start 10 kΩ + 1 µF + BAT54S</td><td>About 12 ms, longer than the 4 ms primary soft-start. The BAT54S cathode now sits on the feedback node, as in the reference design.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">Telemetry shunt 10 mΩ (ERJ-B2CFR01V) + 10 Ω sense resistors</td><td>12.5 mV and about 16 mW at 1.25 A.</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td class="p">TL431 (TL431DCK)</td><td>36 V part, as required for a 12 V output.</td></tr>
+</tbody></table>
+</section>
+<section id="digikey">
+<h2>Digi-Key part numbers</h2>
+<p>Checked through the Digi-Key API on 2026-12-02. Stock figures are Digi-Key's at the time of checking.</p>
+<table><thead><tr><th>Status</th><th>Digi-Key PN</th><th>Part</th><th>Used on</th></tr></thead><tbody>
+<tr><td class="s"><span class="b ok">OK</span></td><td>BSZ900N15NS3GATMA1CT-ND</td><td>Infineon BSZ900N15NS3: 150 V, 90 mΩ, Q<sub>g</sub> ≤ 7 nC, TSDSON-8 (about 23k in stock)</td><td>Main NMOS</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>587-2407-1-ND</td><td>Taiyo Yuden NRS5020T4R7MMGJ: 4.7 µH, 2 A, 72 mΩ, 4.9 × 4.9 × 2 mm (about 46k in stock)</td><td>Input filter inductor</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>SRP1265A-470MCT-ND</td><td>Bourns SRP1265A-470M: 47 µH, 9.5 A sat, 90 mΩ, 13.5 × 12.5 × 6.4 mm (about 41k in stock)</td><td>Output inductor</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>811-3637-1-ND</td><td>Murata Power Solutions 84225C: 2.2 mH, 50 mA, 45 Ω max</td><td>VCC bias inductor</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>4747PHCT-ND</td><td>Vishay MAL215099905E3: 47 µF 100 V, 10 × 12.5 mm, AEC-Q200</td><td>Input bulk</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>10-ERJ-B2CFR01VCT-ND</td><td>Panasonic ERJ-B2CFR01V: 10 mΩ 1 % 0612 wide, 1 W</td><td>Telemetry shunt</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>BAT43WSRRGCT-ND</td><td>Taiwan Semi BAT43WS RRG: 30 V, 200 mA Schottky</td><td>PMOS gate clamp</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>311-10.0KLRCT-ND, 311-10.0LRCT-ND</td><td>Yageo RC0402FR-0710KL / -0710RL: 10 kΩ / 10 Ω, 1 %, 0402</td><td>PMOS gate pull-down; telemetry series resistors</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>1297-1321-1-ND, NCP4305DMNTWGOSCT-ND, V10P10-M3/86AGICT-ND</td><td>Würth 750311320, onsemi NCP4305DMNTWG, Vishay V10P10-M3/86A</td><td>Transformer, SR controllers, backup diodes</td></tr>
+<tr><td class="s"><span class="b ok">OK</span></td><td>1276-CL05B104KB5NNNCCT-ND</td><td>Samsung CL05B104KB5NNNC: 0.1 µF 50 V X7R 0402</td><td>VCC, VB, VBG bypass; GAT2 coupling cap</td></tr>
+<tr><td class="s"><span class="b fail">FAIL</span></td><td>1276-CL05B104KB5NNNCCT-ND</td><td>Same 0.1 µF 50 V 0402 part</td><td>Active-clamp cap (needs ≥ 150 V 1206), 100 pF and 22 nF compensation caps</td></tr>
+</tbody></table>
+<p style="margin-top:10px">Parts still without a PN: the 2.2 µF 100 V ceramics, 0.1 µF 200 V input caps, 1 µF caps, 22 µF output caps, most resistors, SQ2325CES, CSD19534Q5A, BAS316, BAT54S, SMAJ58A, TL431 and TCMT1107.</p>
+</section>
+<section id="notes">
+<h2>Schematic notes: what each configuration part sets</h2>
+<p>Text in the right-hand column is written to paste as a schematic note. Values are as currently on the schematic.</p>
+<h3>Primary (TPS23734)</h3>
+<table class="notes"><thead><tr><th>Part</th><th>Note text</th></tr></thead><tbody>
+<tr><td>25.5 kΩ, DEN → VDD</td><td>PoE detection signature (IEEE 23.7–26.3 kΩ)</td></tr>
+<tr><td>32 Ω, CLS → VSS</td><td>PoE Class 4: up to 25.5 W at PD, needs 802.3at PSE</td></tr>
+<tr><td>49.9 kΩ, REF → VSS</td><td>Internal 1.25 V reference bias; must return to VSS, not RTN</td></tr>
+<tr><td>60.4 kΩ, FRS → RTN</td><td>f<sub>sw</sub> = 15000 / R<sub>FRS</sub>(kΩ) kHz = 250 kHz</td></tr>
+<tr><td>309 kΩ, DTHR → FRS</td><td>Dither depth: 0.513 × R<sub>FRS</sub> / %dither → ±10 % (225–275 kHz)</td></tr>
+<tr><td>2.2 nF NP0, DTHR → RTN</td><td>Dither modulation rate ≈ 11 kHz (keep above 9 kHz)</td></tr>
+<tr><td>75 kΩ, DT → RTN</td><td>GATE-to-GAT2 dead time ≈ 150 ns (49.9 kΩ ≈ 100 ns)</td></tr>
+<tr><td>68 nF, SST → RTN</td><td>Primary soft-start ≈ 4 ms (10 µA over the 0.6–1.2 V window)</td></tr>
+<tr><td>243 kΩ, I_STP → RTN</td><td>Soft-stop discharge 1000 / 243 ≈ 4.1 µA → ≈ 10 ms</td></tr>
+<tr><td>0.13 Ω, main FET source</td><td>Peak current limit 1.75–2.1 A (V<sub>CSMAX</sub> 0.227–0.273 V); no RC filter needed (95 ns blanking)</td></tr>
+<tr><td>4.7 Ω, GATE → main FET</td><td>Gate drive damping</td></tr>
+<tr><td>0.1 µF 200 V, main drain → PMOS drain</td><td>Active-clamp reset capacitor; charges to V<sub>in</sub>/(1−D) ≈ 92–107 V</td></tr>
+<tr><td>0.1 µF + BAT43WS + 10 kΩ, GAT2 → PMOS gate</td><td>Level shift: PMOS gate swings 0 V to −VCC; 10 kΩ × 0.1 µF = 1 ms DC restore</td></tr>
+<tr><td>2 × BAS316 + 2.2 mH + 1 µF, N3 → VCC</td><td>Forward-mode bias supply: VCC ≈ 11–13 V from the aux winding (N3:N2 = 1:1)</td></tr>
+<tr><td>0.1 µF on VB, VBG; 1 µF + 0.1 µF on VCC</td><td>Bias rail bypass (VCC needs 0.7–100 µF)</td></tr>
+<tr><td>FB → VB, EA_DIS open, PSRS → RTN, APD → RTN, LINEUV → VB</td><td>Opto feedback drives COMP directly; internal error amp, PSR, aux-adapter input and line UV unused</td></tr>
+<tr><td>4.7 µH + 6 × 2.2 µF + 47 µF</td><td>Input filter, f<sub>0</sub> ≈ 32 kHz; electrolytic ESR damps it</td></tr>
+<tr><td>0.1 µF 200 V VDD–VSS + SMAJ58A</td><td>PD input capacitor (IEEE 0.05–0.12 µF) and surge clamp</td></tr>
+</tbody></table>
+<h3>Secondary (NCP4305 × 2, TL431, TCMT1107)</h3>
+<table class="notes"><thead><tr><th>Part</th><th>Note text</th></tr></thead><tbody>
+<tr><td>5.1 kΩ, MIN_TON → GND</td><td>Minimum SR on-time 0.51 µs (0.1 µs per kΩ): blanks turn-on ringing</td></tr>
+<tr><td>7.5 kΩ, MIN_TOFF → GND</td><td>Minimum SR off-time 0.75 µs: blanks re-triggering on turn-off ringing</td></tr>
+<tr><td>LLD → GND, TRIG/DIS → GND</td><td>Light-load detect off; no external trigger, so nothing crosses the isolation barrier</td></tr>
+<tr><td>10 Ω + 1 µF, +12 V → NCP4305 VCC</td><td>NCP4305 supply filter</td></tr>
+<tr><td>10 Ω, +12 V → feedback node</td><td>Loop-injection point for Bode measurement (fit 0 Ω for normal use)</td></tr>
+<tr><td>10 kΩ / 2.61 kΩ divider</td><td>V<sub>out</sub> = 2.495 V × (1 + 10 / 2.61) = 12.05 V</td></tr>
+<tr><td>2.52 kΩ, feedback node → TL431 cathode</td><td>TL431 bias: keeps cathode current above 1 mA at full load</td></tr>
+<tr><td>2 kΩ, feedback node → opto LED</td><td>LED current limit and fast-lane loop gain</td></tr>
+<tr><td>1 kΩ + 22 nF, cathode → REF</td><td>Type-II integrator zero ≈ 7.2 kHz</td></tr>
+<tr><td>100 pF C0G, cathode → REF</td><td>High-frequency noise pole ≈ 1.6 MHz</td></tr>
+<tr><td>2.0 kΩ, VB → COMP</td><td>Opto collector pull-up; sets the COMP swing for the opto current</td></tr>
+<tr><td>511 Ω + 10 nF, VB → COMP</td><td>Primary-side pole ≈ 6.4 kHz, zero ≈ 31 kHz</td></tr>
+<tr><td>10 kΩ + 1 µF + BAT54S</td><td>Secondary soft-start ≈ 12 ms; resets when V<sub>out</sub> collapses</td></tr>
+<tr><td>10 mΩ shunt + 10 Ω sense resistors</td><td>Output current telemetry: 10 mV/A</td></tr>
+</tbody></table>
+</section>
+</main>
+<footer>Numbers from the TPS23734, NCP4305, TL431 and TCMT1100 datasheets and the design sheet in this folder (<code>poe_design_sheet.html</code>), at 36–57 V in, 12 V / 1.25 A out, 250 kHz. Loop figures are first-order estimates; confirm with a Bode measurement and a load-step test.</footer>
+</body>
+</html>
