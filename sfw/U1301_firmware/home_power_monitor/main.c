@@ -25,18 +25,17 @@
 #include "uart/uart3_console.h"
 
 /*
- * Prints a boot initialization result line matching Thermal_Camera's pattern.
+ * Prints a boot initialization result line matching Thermal_Camera's pattern
+ * via core/debug_log.h so both default (no timestamp) and DEBUG_LOG_VERBOSE
+ * (timestamped + register-level) builds stay consistent.
  * Output queues into the coherent UART3 TX ring buffer even before UART3 /
  * DMA0 is initialized, then flushes automatically once the bridge is ready.
  */
 static bool reportInit(const char *label, bool ok) {
     if (ok) {
-        terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
-        printf("    %s Initialized\r\n", label);
+        LOG_INFO("    %s Initialized\r\n", label);
     } else {
-        terminalTextAttributes(RED_COLOR, BLACK_COLOR, BOLD_FONT);
-        printf("    %s FAILED to initialize\r\n", label);
-        terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
+        LOG_ERROR("    %s FAILED to initialize\r\n", label);
     }
     return ok;
 }
@@ -49,22 +48,17 @@ int main(void) {
     terminalClearScreen();
     terminalSetCursorHome();
     terminalSetTitle("Home Power Monitor Rev A Serial Terminal");
-    terminalTextAttributesReset();
-    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
-    printf("Home Power Monitor Rev A\r\n");
     uint32_t dev_id = getDeviceID();
     uint8_t rev_id = getRevisionID();
-    printf("Device: %s (rev %s, DEVID=0x%07lX, SN=%s)\r\n", getDeviceIDString(dev_id),
-           getRevisionIDString(rev_id), (unsigned long)dev_id, getStringSerialNumber());
-    terminalTextAttributesReset();
+    LOG_INFO("Home Power Monitor Rev A\r\n");
+    LOG_INFO("Device: %s (rev %s, DEVID=0x%07lX, SN=%s)\r\n", getDeviceIDString(dev_id),
+             getRevisionIDString(rev_id), (unsigned long)dev_id, getStringSerialNumber());
 
     // Report RCON reset cause captured at boot and any latched CPU exception
     resetCausePrint();
     exceptionsPrintLastFault();
 
-    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
-    printf("\r\nInitializing subsystems:\r\n");
-    terminalTextAttributesReset();
+    LOG_INFO("Initializing subsystems:\r\n");
 
     // Configure multi-vector interrupts and shadow register sets (global IE remains off)
     (void)reportInit("Interrupt Controller", interruptControllerInitialize());
