@@ -9,19 +9,40 @@
 #include <stdbool.h>
 
 #include "core/pic32mzef_configuration.h"
+#include "core/debug_log.h"
+#include "core/device_control.h"
 #include "core/prefetch.h"
 #include "core/pic32mz_clocks.h"
 #include "core/pmd.h"
 
 int main(void) {
     // Configure flash wait states and predictive prefetch before/for 200 MHz operation
-    (void)prefetchInitialize();
+    bool prefetch_ok = prefetchInitialize();
 
     // Initialize PLL, PBCLK1-PBCLK8 (excluding absent PBCLK6), and REFCLKO1-REFCLKO4
-    (void)clockInitialize();
+    bool clocks_ok = clockInitialize();
 
     // Disable unused peripheral module clocks (including USBMD = 1 per issue #5)
     PMDInitialize();
+
+    // Boot banner (routes through UART3 once issue #12 implements _mon_putc)
+    uint32_t dev_id = getDeviceID();
+    uint8_t rev_id = getRevisionID();
+    LOG_INFO("Home Power Monitor boot\r\n");
+    LOG_INFO("Device: %s (rev %s, DEVID=0x%07lX, SN=%s)\r\n",
+             getDeviceIDString(dev_id),
+             getRevisionIDString(rev_id),
+             (unsigned long)dev_id,
+             getStringSerialNumber());
+    LOG_INFO("Init summary: prefetch=%s, clocks=%s, PMD=done\r\n",
+             prefetch_ok ? "OK" : "FAIL",
+             clocks_ok ? "OK" : "FAIL");
+    if (!prefetch_ok) {
+        LOG_WARN("Prefetch initialization verification failed\r\n");
+    }
+    if (!clocks_ok) {
+        LOG_WARN("Clock initialization verification failed\r\n");
+    }
 
     while (true) {
         // Monitor Fail-Safe Clock Monitor status (hook into error handler in issue #25)

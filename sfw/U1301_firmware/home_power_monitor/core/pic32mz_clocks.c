@@ -15,6 +15,7 @@
 
 #include "core/pic32mz_clocks.h"
 #include "core/device_control.h"
+#include "core/debug_log.h"
 
 // Private prototypes
 static void PLLInitialize(void);
@@ -79,9 +80,36 @@ bool clockInitialize(void) {
 
     deviceLock();
 
-    return (CLKSTATbits.DIVSPLLRDY != 0) &&
-           (OSCCONbits.COSC == 0b001) &&
-           (OSCCONbits.CF == 0);
+    // Log register state safely after SYSKEY relock
+    LOG_VERBOSE("clockInitialize: complete\r\n");
+    LOG_REG("OSCCON", OSCCON);
+    LOG_REG("CLKSTAT", CLKSTAT);
+    LOG_REG("SPLLCON", SPLLCON);
+    LOG_REG("PB1DIV", PB1DIV);
+    LOG_REG("PB2DIV", PB2DIV);
+    LOG_REG("PB3DIV", PB3DIV);
+    LOG_REG("PB4DIV", PB4DIV);
+    LOG_REG("PB5DIV", PB5DIV);
+    LOG_REG("PB7DIV", PB7DIV);
+    LOG_REG("PB8DIV", PB8DIV);
+    LOG_REG("REFO1CON", REFO1CON);
+    LOG_REG("REFO2CON", REFO2CON);
+    LOG_REG("REFO3CON", REFO3CON);
+    LOG_REG("REFO4CON", REFO4CON);
+
+    bool ok = (CLKSTATbits.DIVSPLLRDY != 0) &&
+              (OSCCONbits.COSC == 0b001) &&
+              (OSCCONbits.CF == 0);
+    if (ok) {
+        LOG_INFO("Clocks initialized: SYSCLK=%lu Hz, COSC=%u, SPLL locked\r\n",
+                 (unsigned long)SYSCLK_HZ, (unsigned)OSCCONbits.COSC);
+    } else {
+        LOG_ERROR("Clock init check failed: DIVSPLLRDY=%u, COSC=%u, CF=%u\r\n",
+                  (unsigned)CLKSTATbits.DIVSPLLRDY,
+                  (unsigned)OSCCONbits.COSC,
+                  (unsigned)OSCCONbits.CF);
+    }
+    return ok;
 }
 
 static void PLLInitialize(void) {
@@ -196,6 +224,12 @@ static void REFCLK4Initialize(void) {
 
 bool clockFailCheck(void) {
     if (OSCCONbits.CF != 0) {
+        if (!clock_failure_latched) {
+            LOG_ERROR("Clock failure detected (OSCCON.CF=1, COSC=%u)\r\n",
+                      (unsigned)OSCCONbits.COSC);
+            LOG_REG("OSCCON", OSCCON);
+            LOG_REG("CLKSTAT", CLKSTAT);
+        }
         clock_failure_latched = true;
         return true;
     }
@@ -238,7 +272,10 @@ static uint32_t refclkSourceHz(uint32_t rosel, uint32_t input_sysclk) {
 }
 
 void printClockStatus(uint32_t input_sysclk) {
-    printf("System Clock Settings:\r\n");
+    terminalTextAttributesReset();
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
+    LOG_INFO("System Clock Settings:\r\n");
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("    SYSCLK: %s\r\n", stringFromClockSetting(input_sysclk));
 
     printf("    Current Oscillator (COSC): ");
@@ -312,15 +349,23 @@ void printClockStatus(uint32_t input_sysclk) {
     printf("    PBCLK8: %s\r\n", PB8DIVbits.ON ? stringFromClockSetting(input_sysclk / (PB8DIVbits.PBDIV + 1u)) : "Disabled");
 
     printf("    Clock Settings: %s\r\n", OSCCONbits.CLKLOCK ? "Locked" : "Unlocked");
+    terminalTextAttributes((OSCCONbits.CF || clock_failure_latched) ? RED_COLOR : GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("    Clock Fail (OSCCON.CF): %s (latched: %s)\r\n",
            OSCCONbits.CF ? "Detected" : "Not Detected",
            clock_failure_latched ? "Yes" : "No");
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("    WAIT instruction enters: %s Mode\r\n", OSCCONbits.SLPEN ? "Sleep" : "Idle");
 
     printf("    Oscillator Ready Status:\r\n");
+    terminalTextAttributes(CLKSTATbits.LPRCRDY ? GREEN_COLOR : RED_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("        LPRC: %s\r\n", CLKSTATbits.LPRCRDY ? "Ready" : "Not Ready");
+    terminalTextAttributes(CLKSTATbits.SOSCRDY ? GREEN_COLOR : YELLOW_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("        SOSC: %s\r\n", CLKSTATbits.SOSCRDY ? "Ready" : "Not Ready");
+    terminalTextAttributes(CLKSTATbits.POSCRDY ? GREEN_COLOR : RED_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("        POSC: %s\r\n", CLKSTATbits.POSCRDY ? "Ready" : "Not Ready");
+    terminalTextAttributes(CLKSTATbits.DIVSPLLRDY ? GREEN_COLOR : RED_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("        SPLL: %s\r\n", CLKSTATbits.DIVSPLLRDY ? "Ready" : "Not Ready");
+    terminalTextAttributes(CLKSTATbits.FRCRDY ? GREEN_COLOR : RED_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("        FRC:  %s\r\n", CLKSTATbits.FRCRDY ? "Ready" : "Not Ready");
+    terminalTextAttributesReset();
 }

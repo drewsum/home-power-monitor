@@ -10,6 +10,7 @@
 #include <stdint.h>
 
 #include "core/dma.h"
+#include "core/debug_log.h"
 
 static void printDMAChannel(uint8_t ch, uint32_t con, uint32_t ssa, uint32_t ssiz,
                             uint32_t sptr, uint32_t dsa, uint32_t dsiz, uint32_t dptr,
@@ -29,11 +30,15 @@ static void printDMAChannel(uint8_t ch, uint32_t con, uint32_t ssa, uint32_t ssi
 }
 
 void printDMAStatus(void) {
-    printf("Direct Memory Access Controller Status:\r\n");
+    terminalTextAttributesReset();
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
+    LOG_INFO("Direct Memory Access Controller Status:\r\n");
+    terminalTextAttributes(DMACONbits.ON ? GREEN_COLOR : RED_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("    DMA Controller: %s, Suspended: %s, Busy: %s\r\n",
            DMACONbits.ON ? "On" : "Off",
            DMACONbits.SUSPEND ? "Yes" : "No",
            DMACONbits.DMABUSY ? "Yes" : "No");
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("    Last Error: %s on Ch %u at 0x%08lX\r\n",
            DMASTATbits.RDWR ? "Read" : "Write",
            (unsigned)DMASTATbits.DMACH,
@@ -48,4 +53,5 @@ void printDMAStatus(void) {
     printDMAChannel(5u, DCH5CON, DCH5SSA, DCH5SSIZ, DCH5SPTR, DCH5DSA, DCH5DSIZ, DCH5DPTR, DCH5CSIZ, DCH5CPTR, DCH5DAT);
     printDMAChannel(6u, DCH6CON, DCH6SSA, DCH6SSIZ, DCH6SPTR, DCH6DSA, DCH6DSIZ, DCH6DPTR, DCH6CSIZ, DCH6CPTR, DCH6DAT);
     printDMAChannel(7u, DCH7CON, DCH7SSA, DCH7SSIZ, DCH7SPTR, DCH7DSA, DCH7DSIZ, DCH7DPTR, DCH7CSIZ, DCH7CPTR, DCH7DAT);
+    terminalTextAttributesReset();
 }

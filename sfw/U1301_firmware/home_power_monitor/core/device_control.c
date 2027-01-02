@@ -11,6 +11,7 @@
 #include <stdio.h>
 
 #include "core/device_control.h"
+#include "core/debug_log.h"
 
 void deviceUnlock(void) {
     SYSKEY = 0x00000000;
@@ -43,12 +44,16 @@ void PPSUnlock(void) {
     deviceUnlock();
     CFGCONbits.IOLOCK = 0;
     deviceLock();
+    LOG_VERBOSE("PPS unlocked (CFGCON.IOLOCK=0)\r\n");
+    LOG_REG("CFGCON", CFGCON);
 }
 
 void PPSLock(void) {
     deviceUnlock();
     CFGCONbits.IOLOCK = 1;
     deviceLock();
+    LOG_VERBOSE("PPS locked (CFGCON.IOLOCK=1)\r\n");
+    LOG_REG("CFGCON", CFGCON);
 }
 
 char *getStringSerialNumber(void) {
@@ -148,10 +153,14 @@ void printTimerStatus(uint8_t timer_number) {
     };
 
     if (timer_number < 1u || timer_number > 9u) {
+        LOG_WARN("printTimerStatus: invalid timer number %u\r\n", (unsigned)timer_number);
         return;
     }
 
-    printf("Timer %u Status:\r\n", (unsigned)timer_number);
+    terminalTextAttributesReset();
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
+    LOG_INFO("Timer %u Status:\r\n", (unsigned)timer_number);
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
 
     if (timer_number == 1u) {
         printf("    Enable: %s, Stop in Idle: %s, Async Write Disable: %s\r\n",
@@ -164,6 +173,7 @@ void printTimerStatus(uint8_t timer_number) {
                T1CONbits.TCS ? "External (T1CK)" : "PBCLK3");
         printf("    TMR1: %u, PR1: %u, Prescaler: %s\r\n",
                (unsigned)TMR1, (unsigned)PR1, prescale_type_a[T1CONbits.TCKPS]);
+        terminalTextAttributesReset();
         return;
     }
 
@@ -192,6 +202,7 @@ void printTimerStatus(uint8_t timer_number) {
     printf("    Source: %s, TMR: %lu, PR: %lu, Prescaler: %s\r\n",
            tcs ? "External" : "PBCLK3",
            (unsigned long)tmr, (unsigned long)pr, prescale_type_b[tckps & 0x7u]);
+    terminalTextAttributesReset();
 }
 
 void RNGInitialize(void) {
@@ -200,4 +211,6 @@ void RNGInitialize(void) {
     RNGCONbits.TRNGEN   = 1;
     RNGCONbits.PRNGEN   = 1;
     RNGCONbits.LOAD     = 1;
+    LOG_INFO("RNG initialized (TRNG + PRNG continuous mode)\r\n");
+    LOG_REG("RNGCON", RNGCON);
 }

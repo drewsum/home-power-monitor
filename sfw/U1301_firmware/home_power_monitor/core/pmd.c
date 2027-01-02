@@ -10,6 +10,7 @@
 
 #include "core/pmd.h"
 #include "core/device_control.h"
+#include "core/debug_log.h"
 
 void PMDUnlock(void) {
     deviceUnlock();
@@ -107,10 +108,22 @@ void PMDInitialize(void) {
     PMD7bits.CRYPTMD = 1;
 
     PMDLock();
+
+    LOG_INFO("PMD initialized (unused peripherals disabled, USBMD=1)\r\n");
+    LOG_REG("PMD1", PMD1);
+    LOG_REG("PMD2", PMD2);
+    LOG_REG("PMD3", PMD3);
+    LOG_REG("PMD4", PMD4);
+    LOG_REG("PMD5", PMD5);
+    LOG_REG("PMD6", PMD6);
+    LOG_REG("PMD7", PMD7);
 }
 
 void printPMDStatus(void) {
-    printf("Peripheral Module Disable Status:\r\n");
+    terminalTextAttributesReset();
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
+    LOG_INFO("Peripheral Module Disable Status:\r\n");
+    terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
 
     // PMD1
     printf("    ADC Enabled:                %s\r\n", PMD1bits.ADCMD ? "F" : "T");
@@ -164,4 +177,5 @@ void printPMDStatus(void) {
     printf("    DMA Enabled:                %s\r\n", PMD7bits.DMAMD ? "F" : "T");
     printf("    RNG Enabled:                %s\r\n", PMD7bits.RNGMD ? "F" : "T");
     printf("    Crypto Enabled:             %s\r\n", PMD7bits.CRYPTMD ? "F" : "T");
+    terminalTextAttributesReset();
 }

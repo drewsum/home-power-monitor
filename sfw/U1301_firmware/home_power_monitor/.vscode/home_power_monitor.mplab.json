@@ -1,4 +1,4 @@
-{
+﻿{
     "version":  "1.10",
     "configurations":  [
                            {
@@ -40,6 +40,8 @@
                      {
                          "name":  "default",
                          "files":  [
+                                       "core/debug_log.c",
+                                       "core/debug_log.h",
                                        "core/device_control.c",
                                        "core/device_control.h",
                                        "core/dma.c",
@@ -51,6 +53,8 @@
                                        "core/pmd.h",
                                        "core/prefetch.c",
                                        "core/prefetch.h",
+                                       "core/terminal_control.c",
+                                       "core/terminal_control.h",
                                        "main.c"
                                    ]
                      }
