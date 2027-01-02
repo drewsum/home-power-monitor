@@ -10,6 +10,7 @@
 
 #include "core/pic32mzef_configuration.h"
 #include "core/prefetch.h"
+#include "core/pic32mz_clocks.h"
 #include "core/device_control.h"
 
 int main(void) {

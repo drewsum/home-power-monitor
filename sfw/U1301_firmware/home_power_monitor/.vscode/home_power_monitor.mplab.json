@@ -42,6 +42,8 @@
                          "files":  [
                                        "core/device_control.c",
                                        "core/device_control.h",
+                                       "core/pic32mz_clocks.c",
+                                       "core/pic32mz_clocks.h",
                                        "core/pic32mzef_configuration.h",
                                        "core/prefetch.c",
                                        "core/prefetch.h",
