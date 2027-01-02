@@ -64,7 +64,11 @@
                 "core/cause_of_reset.h",
                 "core/cause_of_reset.c",
                 "gpio/status_leds.h",
-                "gpio/status_leds.c"
+                "gpio/status_leds.c",
+                "uart/console_cli.h",
+                "uart/console_cli.c",
+                "uart/uart3_console.c",
+                "uart/uart3_console.h"
             ]
         }
     ]
