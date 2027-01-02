@@ -1,0 +1,36 @@
+# Optional container image for running XC32 v4.45 + PIC32MZ-EF_DFP 1.4.168 in GitHub Actions.
+# Microchip blocks unauthenticated CI downloads (HTTP 403), so download the two installers
+# once in a browser into tools/ci/installers/ (gitignored) and build/push to GHCR:
+#
+#   docker build -f tools/ci/Dockerfile.xc32 -t ghcr.io/drewsum/xc32-pic32mz:4.45 tools/ci
+#   docker push ghcr.io/drewsum/xc32-pic32mz:4.45
+#
+# Required files in build context:
+#   - xc32-v4.45-full-install-linux-x64-installer.run
+#   - Microchip.PIC32MZ-EF_DFP.1.4.168.atpak
+
+FROM ubuntu:24.04
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    XC32_VERSION=v4.45 \
+    DFP_VERSION=1.4.168
+
+RUN apt-get update -qq && \
+    apt-get install -y -qq --no-install-recommends \
+      ca-certificates \
+      unzip \
+      libc6 \
+      libexpat1 \
+      libstdc++6 && \
+    rm -rf /var/lib/apt/lists/*
+
+COPY xc32-v4.45-full-install-linux-x64-installer.run /tmp/xc32.run
+COPY Microchip.PIC32MZ-EF_DFP.1.4.168.atpak /tmp/dfp.atpak
+
+RUN chmod +x /tmp/xc32.run && \
+    /tmp/xc32.run --mode unattended --netservername dontcare --prefix "/opt/microchip/xc32/${XC32_VERSION}" && \
+    mkdir -p "/opt/microchip/packs/PIC32MZ-EF_DFP/${DFP_VERSION}" && \
+    unzip -q /tmp/dfp.atpak -d "/opt/microchip/packs/PIC32MZ-EF_DFP/${DFP_VERSION}" && \
+    rm -f /tmp/xc32.run /tmp/dfp.atpak
+
+ENV PATH="/opt/microchip/xc32/${XC32_VERSION}/bin:${PATH}"
