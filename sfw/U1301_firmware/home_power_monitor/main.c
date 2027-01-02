@@ -56,6 +56,16 @@ int main(void) {
     // Report any CPU exception latched in persistent RAM prior to reset
     exceptionsPrintLastFault();
 
+    // Turn off Reset_LED (RG6, pulled high to +3.3V during reset) after boot.
+    // Temporary direct register write until issue #10 implements GPIO pin macros.
+    LOG_INFO("Clearing Reset_LED (RG6)\r\n");
+    ANSELGCLR = _ANSELG_ANSG6_MASK;
+    LATGCLR   = _LATG_LATG6_MASK;
+    TRISGCLR  = _TRISG_TRISG6_MASK;
+    LOG_REG("ANSELG", ANSELG);
+    LOG_REG("TRISG",  TRISG);
+    LOG_REG("LATG",   LATG);
+
     while (true) {
         // Monitor Fail-Safe Clock Monitor status (hook into error handler in issue #25)
         (void)clockFailCheck();
