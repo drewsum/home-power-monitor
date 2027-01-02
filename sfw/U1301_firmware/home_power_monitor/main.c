@@ -16,6 +16,7 @@
 #include "core/prefetch.h"
 #include "core/pic32mz_clocks.h"
 #include "core/pmd.h"
+#include "gpio/gpio_control.h"
 
 int main(void) {
     // Configure multi-vector interrupts and shadow register sets (global IE remains off)
@@ -30,6 +31,9 @@ int main(void) {
     // Disable unused peripheral module clocks (including USBMD = 1 per issue #5)
     PMDInitialize();
 
+    // Initialize GPIO ports A-G and PPS mappings (REFCLKO1, UART3 TX/RX)
+    bool gpio_ok = gpioInitialize();
+
     // Boot banner (routes through UART3 once issue #12 implements _mon_putc)
     uint32_t dev_id = getDeviceID();
     uint8_t rev_id = getRevisionID();
@@ -39,10 +43,11 @@ int main(void) {
              getRevisionIDString(rev_id),
              (unsigned long)dev_id,
              getStringSerialNumber());
-    LOG_INFO("Init summary: irq=%s, prefetch=%s, clocks=%s, PMD=done\r\n",
+    LOG_INFO("Init summary: irq=%s, prefetch=%s, clocks=%s, PMD=done, gpio=%s\r\n",
              irq_ok ? "OK" : "FAIL",
              prefetch_ok ? "OK" : "FAIL",
-             clocks_ok ? "OK" : "FAIL");
+             clocks_ok ? "OK" : "FAIL",
+             gpio_ok ? "OK" : "FAIL");
     if (!irq_ok) {
         LOG_WARN("Interrupt controller initialization verification failed\r\n");
     }
@@ -52,19 +57,17 @@ int main(void) {
     if (!clocks_ok) {
         LOG_WARN("Clock initialization verification failed\r\n");
     }
+    if (!gpio_ok) {
+        LOG_WARN("GPIO/PPS initialization verification failed\r\n");
+    }
 
     // Report any CPU exception latched in persistent RAM prior to reset
     exceptionsPrintLastFault();
 
-    // Turn off Reset_LED (RG6, pulled high to +3.3V during reset) after boot.
-    // TODO(#10): Replace direct RG6 register writes with GPIO pin macros.
+    // Turn off Reset_LED (RG6, held HIGH during reset/boot) after boot completes
     LOG_INFO("Clearing Reset_LED (RG6)\r\n");
-    ANSELGCLR = _ANSELG_ANSG6_MASK;
-    LATGCLR   = _LATG_LATG6_MASK;
-    TRISGCLR  = _TRISG_TRISG6_MASK;
-    LOG_REG("ANSELG", ANSELG);
-    LOG_REG("TRISG",  TRISG);
-    LOG_REG("LATG",   LATG);
+    RESET_LED_PIN = LOW;
+    LOG_REG("LATG", LATG);
 
     while (true) {
         // TODO(#25): Forward clockFailCheck() failure state to error handler.

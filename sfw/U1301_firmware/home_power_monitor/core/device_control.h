@@ -8,9 +8,9 @@
  *   - Clock tree / PLL / PBCLK / REFCLK / FSCM: core/pic32mz_clocks.h (#8)
  *   - PMD gating and status:                    core/pmd.h
  *   - DMA status:                               core/dma.h (#15)
+ *   - GPIO / PPS / PPSUnlock / PPSLock:         gpio/gpio_control.h (#10)
  *
  * Planned extractions (tracked in GitHub issues):
- *   - PPSUnlock/PPSLock -> GPIO/PPS module (#10)
  *   - printTimerStatus  -> timers module (#11)
  *   - RNGInitialize     -> crypto module (#20)
  */
@@ -33,10 +33,6 @@ void deviceReset(void);
 
 // Blocking software delay loop
 void softwareDelay(uint32_t inputDelay);
-
-// TODO(#10): Move PPS lock/unlock helpers to GPIO/PPS module.
-void PPSUnlock(void);
-void PPSLock(void);
 
 // Device identification helpers
 char *getStringSerialNumber(void);

@@ -55,7 +55,10 @@
                 "core/interrupt_control.h",
                 "core/interrupt_control.c",
                 "core/exceptions.h",
-                "core/exceptions.c"
+                "core/exceptions.c",
+                "gpio/pin_macros.h",
+                "gpio/gpio_control.h",
+                "gpio/gpio_control.c"
             ]
         }
     ]

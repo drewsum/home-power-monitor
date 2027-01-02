@@ -8,8 +8,6 @@
  * instead of DA's SBFLAG0..3 / SBT12).
  *
  * Hardware bring-up note:
- *   - CPU_Trap_LED (RE1) is driven directly here until issue #10 adds
- *     GPIO/pin_macros.
  *   - Raw UART3 dumps guard on U3MODEbits.ON so an early fault before
  *     issue #12 initializes UART3 will not hang waiting on UTXBF.
  */
@@ -20,15 +18,15 @@
 #include "core/debug_log.h"
 #include "core/interrupt_control.h"
 #include "core/terminal_control.h"
+#include "gpio/pin_macros.h"
 
 /* Persistent across resets so main() can report the last fault via LOG_ERROR */
 static volatile exception_fault_info_t __attribute__((persistent, coherent))
     exception_last_fault;
 
 static inline void exceptionTrapLedOn(void) {
-    /* TODO(#10): Replace direct RE1 register writes with CPU_Trap_LED pin macros. */
-    TRISECLR = _TRISE_TRISE1_MASK;
-    LATESET = _LATE_LATE1_MASK;
+    CPU_TRAP_LED_TRIS_CLR();
+    CPU_TRAP_LED_LAT_SET();
 }
 
 static inline void exceptionKickWatchdogAndDmt(void) {

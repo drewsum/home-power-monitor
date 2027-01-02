@@ -177,7 +177,7 @@ static void PBCLK8Initialize(void) {
 }
 
 static void REFCLK1Initialize(void) {
-    // TODO(#10): Configure REFCLKO1 PPS (RPB1R = 0b1111) in GPIO/PPS init.
+    // REFCLKO1 PPS (RPB1R = 0b1111) is configured in gpioInitialize() (gpio/gpio_control.c).
     // Sourced from PBCLK1 (100 MHz) per issue #5 errata: REFCLKO1 cannot divide
     // inputs above 100 MHz. Output = 100 MHz / (2 * 50) = 1 MHz.
     REFO1CONbits.ON = 0;

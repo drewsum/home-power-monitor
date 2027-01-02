@@ -40,22 +40,6 @@ void softwareDelay(uint32_t inputDelay) {
     }
 }
 
-void PPSUnlock(void) {
-    deviceUnlock();
-    CFGCONbits.IOLOCK = 0;
-    deviceLock();
-    LOG_VERBOSE("PPS unlocked (CFGCON.IOLOCK=0)\r\n");
-    LOG_REG("CFGCON", CFGCON);
-}
-
-void PPSLock(void) {
-    deviceUnlock();
-    CFGCONbits.IOLOCK = 1;
-    deviceLock();
-    LOG_VERBOSE("PPS locked (CFGCON.IOLOCK=1)\r\n");
-    LOG_REG("CFGCON", CFGCON);
-}
-
 char *getStringSerialNumber(void) {
     static char return_string[20];
     sprintf(return_string, "0x%08lX%08lX",
