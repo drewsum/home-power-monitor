@@ -42,19 +42,17 @@ typedef struct {
     uint16_t cnpd;
 } gpio_port_init_t;
 
-#define GPIO_PORT_ENTRY(letter, mask, sr0, sr1)                             \
-    { #letter, (mask),                                                      \
-      &ANSEL##letter, &TRIS##letter, &PORT##letter, &LAT##letter,           \
-      &ODC##letter, &CNPU##letter, &CNPD##letter, &CNCON##letter,           \
-      &CNEN##letter, &CNSTAT##letter, &CNNE##letter, &CNF##letter,          \
-      (sr0), (sr1) }
+#define GPIO_PORT_ENTRY(letter, mask, sr0, sr1)                                                    \
+    {#letter,       (mask),        &ANSEL##letter, &TRIS##letter,  &PORT##letter, &LAT##letter,    \
+     &ODC##letter,  &CNPU##letter, &CNPD##letter,  &CNCON##letter, &CNEN##letter, &CNSTAT##letter, \
+     &CNNE##letter, &CNF##letter,  (sr0),          (sr1)}
 
 /* Bonded-pin masks verified against U1301 (VFBGA-100) footprint. */
 static const gpio_port_regs_t gpio_ports[GPIO_PORT_COUNT] = {
     [GPIO_PORT_A] = GPIO_PORT_ENTRY(A, 0xC6FFu, &SRCON0A, &SRCON1A),
     [GPIO_PORT_B] = GPIO_PORT_ENTRY(B, 0xFFFFu, &SRCON0B, &SRCON1B),
-    [GPIO_PORT_C] = GPIO_PORT_ENTRY(C, 0xF01Eu, NULL,     NULL),
-    [GPIO_PORT_D] = GPIO_PORT_ENTRY(D, 0xFE3Fu, NULL,     NULL),
+    [GPIO_PORT_C] = GPIO_PORT_ENTRY(C, 0xF01Eu, NULL, NULL),
+    [GPIO_PORT_D] = GPIO_PORT_ENTRY(D, 0xFE3Fu, NULL, NULL),
     [GPIO_PORT_E] = GPIO_PORT_ENTRY(E, 0x03FFu, &SRCON0E, &SRCON1E),
     [GPIO_PORT_F] = GPIO_PORT_ENTRY(F, 0x313Fu, &SRCON0F, &SRCON1F),
     [GPIO_PORT_G] = GPIO_PORT_ENTRY(G, 0xF3C3u, &SRCON0G, &SRCON1G),
@@ -70,13 +68,13 @@ static const gpio_port_regs_t gpio_ports[GPIO_PORT_COUNT] = {
  */
 static const gpio_port_init_t gpio_init_table[GPIO_PORT_COUNT] = {
     /*             ANSEL    TRIS     LAT      ODC      CNPU     CNPD   */
-    [GPIO_PORT_A] = { 0x0623u, 0xC6E3u, 0x0000u, 0x0000u, 0x0000u, 0x0000u },
-    [GPIO_PORT_B] = { 0xC411u, 0xFCD1u, 0x0000u, 0x0000u, 0x0000u, 0x0000u },
-    [GPIO_PORT_C] = { 0x001Eu, 0x501Eu, 0x0000u, 0x0000u, 0x0000u, 0x0000u },
-    [GPIO_PORT_D] = { 0x0000u, 0x8001u, 0x4010u, 0x0000u, 0x0000u, 0x0000u },
-    [GPIO_PORT_E] = { 0x03F0u, 0x03FCu, 0x0000u, 0x0000u, 0x0000u, 0x0000u },
-    [GPIO_PORT_F] = { 0x3000u, 0x3124u, 0x0000u, 0x0000u, 0x0000u, 0x0000u },
-    [GPIO_PORT_G] = { 0x8080u, 0xF380u, 0x0040u, 0x0000u, 0x0000u, 0x0000u },
+    [GPIO_PORT_A] = {0x0623u, 0xC6E3u, 0x0000u, 0x0000u, 0x0000u, 0x0000u},
+    [GPIO_PORT_B] = {0xC411u, 0xFCD1u, 0x0000u, 0x0000u, 0x0000u, 0x0000u},
+    [GPIO_PORT_C] = {0x001Eu, 0x501Eu, 0x0000u, 0x0000u, 0x0000u, 0x0000u},
+    [GPIO_PORT_D] = {0x0000u, 0x8001u, 0x4010u, 0x0000u, 0x0000u, 0x0000u},
+    [GPIO_PORT_E] = {0x03F0u, 0x03FCu, 0x0000u, 0x0000u, 0x0000u, 0x0000u},
+    [GPIO_PORT_F] = {0x3000u, 0x3124u, 0x0000u, 0x0000u, 0x0000u, 0x0000u},
+    [GPIO_PORT_G] = {0x8080u, 0xF380u, 0x0040u, 0x0000u, 0x0000u, 0x0000u},
 };
 
 void PPSUnlock(void) {
@@ -95,11 +93,7 @@ void PPSLock(void) {
     LOG_REG("CFGCON", CFGCON);
 }
 
-void gpioPinSetup(gpio_port_t port,
-                  uint8_t pin,
-                  uint8_t tris,
-                  uint8_t lat,
-                  uint8_t odc,
+void gpioPinSetup(gpio_port_t port, uint8_t pin, uint8_t tris, uint8_t lat, uint8_t odc,
                   uint8_t analog) {
     if ((port >= GPIO_PORT_COUNT) || (pin > 15u)) {
         return;
@@ -113,17 +107,25 @@ void gpioPinSetup(gpio_port_t port,
      * and INV (+0x0C) atomic registers. Update LAT before TRIS to avoid
      * output glitches when switching a pin to output mode.
      */
-    p->lat[1] = mask;                         /* LATxCLR */
-    if (lat) { p->lat[2] = mask; }            /* LATxSET */
+    p->lat[1] = mask; /* LATxCLR */
+    if (lat) {
+        p->lat[2] = mask;
+    } /* LATxSET */
 
-    p->odc[1] = mask;                         /* ODCxCLR */
-    if (odc) { p->odc[2] = mask; }            /* ODCxSET */
+    p->odc[1] = mask; /* ODCxCLR */
+    if (odc) {
+        p->odc[2] = mask;
+    } /* ODCxSET */
 
-    p->ansel[1] = mask;                       /* ANSELxCLR */
-    if (analog) { p->ansel[2] = mask; }       /* ANSELxSET */
+    p->ansel[1] = mask; /* ANSELxCLR */
+    if (analog) {
+        p->ansel[2] = mask;
+    } /* ANSELxSET */
 
-    p->tris[1] = mask;                        /* TRISxCLR */
-    if (tris) { p->tris[2] = mask; }          /* TRISxSET */
+    p->tris[1] = mask; /* TRISxCLR */
+    if (tris) {
+        p->tris[2] = mask;
+    } /* TRISxSET */
 }
 
 bool gpioInitialize(void) {
@@ -135,50 +137,50 @@ bool gpioInitialize(void) {
         uint32_t bonded = p->pin_mask;
 
         /* Write LAT/ODC/ANSEL/CNPU/CNPD before TRIS so outputs never glitch */
-        *p->lat   = (*p->lat   & ~bonded) | (cfg->lat   & bonded);
-        *p->odc   = (*p->odc   & ~bonded) | (cfg->odc   & bonded);
+        *p->lat = (*p->lat & ~bonded) | (cfg->lat & bonded);
+        *p->odc = (*p->odc & ~bonded) | (cfg->odc & bonded);
         *p->ansel = (*p->ansel & ~bonded) | (cfg->ansel & bonded);
-        *p->cnpu  = (*p->cnpu  & ~bonded) | (cfg->cnpu  & bonded);
-        *p->cnpd  = (*p->cnpd  & ~bonded) | (cfg->cnpd  & bonded);
-        *p->tris  = (*p->tris  & ~bonded) | (cfg->tris  & bonded);
+        *p->cnpu = (*p->cnpu & ~bonded) | (cfg->cnpu & bonded);
+        *p->cnpd = (*p->cnpd & ~bonded) | (cfg->cnpd & bonded);
+        *p->tris = (*p->tris & ~bonded) | (cfg->tris & bonded);
     }
 
     /* Configure Peripheral Pin Select (PPS) mappings */
     PPSUnlock();
-    RPB1Rbits.RPB1R   = PPS_OUT_REFCLKO1;   /* RB1  (A2) -> 1 MHz REFCLKO1 */
-    RPD14Rbits.RPD14R = PPS_OUT_U3TX;       /* RD14 (J2) -> UART3 TX       */
-    U3RXRbits.U3RXR   = PPS_IN_RPD15;       /* RD15 (J1) <- UART3 RX       */
+    RPB1Rbits.RPB1R = PPS_OUT_REFCLKO1; /* RB1  (A2) -> 1 MHz REFCLKO1 */
+    RPD14Rbits.RPD14R = PPS_OUT_U3TX;   /* RD14 (J2) -> UART3 TX       */
+    U3RXRbits.U3RXR = PPS_IN_RPD15;     /* RD15 (J1) <- UART3 RX       */
     PPSLock();
 
     LOG_INFO("GPIO/PPS initialized (ports A-G; TELEM_CFG=%s, ETC_CFG=%s)\r\n",
              isTelemetryConfigPopulated() ? "LOW/POP" : "HIGH/OPEN",
              isEtcConfigPopulated() ? "LOW/POP" : "HIGH/OPEN");
 
-    LOG_REG("TRISA",  TRISA);
+    LOG_REG("TRISA", TRISA);
     LOG_REG("ANSELA", ANSELA);
-    LOG_REG("TRISB",  TRISB);
+    LOG_REG("TRISB", TRISB);
     LOG_REG("ANSELB", ANSELB);
-    LOG_REG("TRISC",  TRISC);
+    LOG_REG("TRISC", TRISC);
     LOG_REG("ANSELC", ANSELC);
-    LOG_REG("TRISD",  TRISD);
-    LOG_REG("TRISE",  TRISE);
+    LOG_REG("TRISD", TRISD);
+    LOG_REG("TRISE", TRISE);
     LOG_REG("ANSELE", ANSELE);
-    LOG_REG("TRISF",  TRISF);
+    LOG_REG("TRISF", TRISF);
     LOG_REG("ANSELF", ANSELF);
-    LOG_REG("TRISG",  TRISG);
+    LOG_REG("TRISG", TRISG);
     LOG_REG("ANSELG", ANSELG);
-    LOG_REG("RPB1R",  RPB1R);
+    LOG_REG("RPB1R", RPB1R);
     LOG_REG("RPD14R", RPD14R);
-    LOG_REG("U3RXR",  U3RXR);
+    LOG_REG("U3RXR", U3RXR);
 
     return true;
 }
 
-#define GPIO_GRID_LABEL_WIDTH       9
-#define GPIO_GRID_COL_WIDTH         5
+#define GPIO_GRID_LABEL_WIDTH 9
+#define GPIO_GRID_COL_WIDTH 5
 
 void printGPIOPortsStatus(void) {
-    static const char *const slew_strings[4] = { "Fst", "Med", "Slo", "Slw" };
+    static const char *const slew_strings[4] = {"Fst", "Med", "Slo", "Slw"};
 
     terminalTextAttributesReset();
     terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
@@ -191,30 +193,28 @@ void printGPIOPortsStatus(void) {
 
     for (uint32_t i = 0u; i < GPIO_PORT_COUNT; i++) {
         const gpio_port_regs_t *p = &gpio_ports[i];
-        uint32_t mask   = p->pin_mask;
-        uint32_t ansel  = *p->ansel;
-        uint32_t tris   = *p->tris;
-        uint32_t port   = *p->port;
-        uint32_t lat    = *p->lat;
-        uint32_t odc    = *p->odc;
-        uint32_t cnpu   = *p->cnpu;
-        uint32_t cnpd   = *p->cnpd;
-        uint32_t cncon  = *p->cncon;
-        uint32_t cnen   = *p->cnen;
+        uint32_t mask = p->pin_mask;
+        uint32_t ansel = *p->ansel;
+        uint32_t tris = *p->tris;
+        uint32_t port = *p->port;
+        uint32_t lat = *p->lat;
+        uint32_t odc = *p->odc;
+        uint32_t cnpu = *p->cnpu;
+        uint32_t cnpd = *p->cnpd;
+        uint32_t cncon = *p->cncon;
+        uint32_t cnen = *p->cnen;
         uint32_t cnstat = *p->cnstat;
-        uint32_t cnne   = *p->cnne;
-        uint32_t cnf    = *p->cnf;
-        bool has_slew   = (p->srcon0 != NULL) && (p->srcon1 != NULL);
-        uint32_t sr0    = has_slew ? *p->srcon0 : 0u;
-        uint32_t sr1    = has_slew ? *p->srcon1 : 0u;
+        uint32_t cnne = *p->cnne;
+        uint32_t cnf = *p->cnf;
+        bool has_slew = (p->srcon0 != NULL) && (p->srcon1 != NULL);
+        uint32_t sr0 = has_slew ? *p->srcon0 : 0u;
+        uint32_t sr1 = has_slew ? *p->srcon1 : 0u;
 
-        bool cn_on   = ((cncon >> 15) & 0x1u) != 0u;
+        bool cn_on = ((cncon >> 15) & 0x1u) != 0u;
         bool cn_edge = ((cncon >> 11) & 0x1u) != 0u;
 
         terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, BOLD_FONT);
-        printf("\r\nPort %s (CN %s%s):\r\n",
-               p->name,
-               cn_on ? "On" : "Off",
+        printf("\r\nPort %s (CN %s%s):\r\n", p->name, cn_on ? "On" : "Off",
                cn_on ? (cn_edge ? ", edge" : ", mismatch") : "");
         terminalTextAttributes(GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
 
@@ -229,8 +229,7 @@ void printGPIOPortsStatus(void) {
         printf("%-*s", GPIO_GRID_LABEL_WIDTH, "Mode");
         for (uint32_t pin = 0u; pin < 16u; pin++) {
             if (!((mask >> pin) & 0x1u)) continue;
-            const char *m = ((ansel >> pin) & 0x1u) ? "Ana" :
-                            ((tris  >> pin) & 0x1u) ? "In"  : "Out";
+            const char *m = ((ansel >> pin) & 0x1u) ? "Ana" : ((tris >> pin) & 0x1u) ? "In" : "Out";
             printf("%*s", GPIO_GRID_COL_WIDTH, m);
         }
         printf("\r\n");
@@ -238,35 +237,40 @@ void printGPIOPortsStatus(void) {
         /* State (PORT) */
         printf("%-*s", GPIO_GRID_LABEL_WIDTH, "State");
         for (uint32_t pin = 0u; pin < 16u; pin++) {
-            if ((mask >> pin) & 0x1u) printf("%*lu", GPIO_GRID_COL_WIDTH, (unsigned long)((port >> pin) & 0x1u));
+            if ((mask >> pin) & 0x1u)
+                printf("%*lu", GPIO_GRID_COL_WIDTH, (unsigned long)((port >> pin) & 0x1u));
         }
         printf("\r\n");
 
         /* Latch (LAT) */
         printf("%-*s", GPIO_GRID_LABEL_WIDTH, "Latch");
         for (uint32_t pin = 0u; pin < 16u; pin++) {
-            if ((mask >> pin) & 0x1u) printf("%*lu", GPIO_GRID_COL_WIDTH, (unsigned long)((lat >> pin) & 0x1u));
+            if ((mask >> pin) & 0x1u)
+                printf("%*lu", GPIO_GRID_COL_WIDTH, (unsigned long)((lat >> pin) & 0x1u));
         }
         printf("\r\n");
 
         /* Drive */
         printf("%-*s", GPIO_GRID_LABEL_WIDTH, "Drive");
         for (uint32_t pin = 0u; pin < 16u; pin++) {
-            if ((mask >> pin) & 0x1u) printf("%*s", GPIO_GRID_COL_WIDTH, ((odc >> pin) & 0x1u) ? "OD" : "PP");
+            if ((mask >> pin) & 0x1u)
+                printf("%*s", GPIO_GRID_COL_WIDTH, ((odc >> pin) & 0x1u) ? "OD" : "PP");
         }
         printf("\r\n");
 
         /* Pull-Up */
         printf("%-*s", GPIO_GRID_LABEL_WIDTH, "Pull-Up");
         for (uint32_t pin = 0u; pin < 16u; pin++) {
-            if ((mask >> pin) & 0x1u) printf("%*s", GPIO_GRID_COL_WIDTH, ((cnpu >> pin) & 0x1u) ? "On" : "--");
+            if ((mask >> pin) & 0x1u)
+                printf("%*s", GPIO_GRID_COL_WIDTH, ((cnpu >> pin) & 0x1u) ? "On" : "--");
         }
         printf("\r\n");
 
         /* Pull-Down */
         printf("%-*s", GPIO_GRID_LABEL_WIDTH, "Pull-Dn");
         for (uint32_t pin = 0u; pin < 16u; pin++) {
-            if ((mask >> pin) & 0x1u) printf("%*s", GPIO_GRID_COL_WIDTH, ((cnpd >> pin) & 0x1u) ? "On" : "--");
+            if ((mask >> pin) & 0x1u)
+                printf("%*s", GPIO_GRID_COL_WIDTH, ((cnpd >> pin) & 0x1u) ? "On" : "--");
         }
         printf("\r\n");
 
@@ -279,15 +283,21 @@ void printGPIOPortsStatus(void) {
                 uint32_t r = (cnen >> pin) & 0x1u;
                 uint32_t f = (cnne >> pin) & 0x1u;
                 uint32_t fl = (cnf >> pin) & 0x1u;
-                if (r && f)      s = fl ? "RF!" : "RF";
-                else if (r)      s = fl ? "R!"  : "R";
-                else if (f)      s = fl ? "F!"  : "F";
-                else             s = fl ? "--!" : "--";
+                if (r && f)
+                    s = fl ? "RF!" : "RF";
+                else if (r)
+                    s = fl ? "R!" : "R";
+                else if (f)
+                    s = fl ? "F!" : "F";
+                else
+                    s = fl ? "--!" : "--";
             } else {
-                uint32_t en = (cnen   >> pin) & 0x1u;
+                uint32_t en = (cnen >> pin) & 0x1u;
                 uint32_t fl = (cnstat >> pin) & 0x1u;
-                if (en)          s = fl ? "M!"  : "M";
-                else             s = fl ? "--!" : "--";
+                if (en)
+                    s = fl ? "M!" : "M";
+                else
+                    s = fl ? "--!" : "--";
             }
             printf("%*s", GPIO_GRID_COL_WIDTH, s);
         }

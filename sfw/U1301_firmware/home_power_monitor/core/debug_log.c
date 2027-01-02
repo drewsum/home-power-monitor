@@ -17,9 +17,9 @@
 #include "core/debug_log.h"
 #include "core/pic32mz_clocks.h"
 
-#define CORE_TIMER_HZ               (SYSCLK_HZ / 2u)
-#define CORE_TIMER_TICKS_PER_MS     (CORE_TIMER_HZ / 1000u)
-#define CORE_TIMER_TICKS_PER_US     (CORE_TIMER_HZ / 1000000u)
+#define CORE_TIMER_HZ (SYSCLK_HZ / 2u)
+#define CORE_TIMER_TICKS_PER_MS (CORE_TIMER_HZ / 1000u)
+#define CORE_TIMER_TICKS_PER_US (CORE_TIMER_HZ / 1000000u)
 
 static uint32_t s_last_cp0_count = 0u;
 static uint64_t s_total_cp0_ticks = 0u;

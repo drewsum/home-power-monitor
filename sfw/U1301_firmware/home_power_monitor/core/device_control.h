@@ -23,8 +23,8 @@
 #include <stdint.h>
 
 // Logic level macros
-#define HIGH                        1
-#define LOW                         0
+#define HIGH 1
+#define LOW 0
 
 // System unlock / lock / reset
 void deviceUnlock(void);

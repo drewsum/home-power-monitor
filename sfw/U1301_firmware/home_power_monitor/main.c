@@ -38,15 +38,10 @@ int main(void) {
     uint32_t dev_id = getDeviceID();
     uint8_t rev_id = getRevisionID();
     LOG_INFO("Home Power Monitor boot\r\n");
-    LOG_INFO("Device: %s (rev %s, DEVID=0x%07lX, SN=%s)\r\n",
-             getDeviceIDString(dev_id),
-             getRevisionIDString(rev_id),
-             (unsigned long)dev_id,
-             getStringSerialNumber());
+    LOG_INFO("Device: %s (rev %s, DEVID=0x%07lX, SN=%s)\r\n", getDeviceIDString(dev_id),
+             getRevisionIDString(rev_id), (unsigned long)dev_id, getStringSerialNumber());
     LOG_INFO("Init summary: irq=%s, prefetch=%s, clocks=%s, PMD=done, gpio=%s\r\n",
-             irq_ok ? "OK" : "FAIL",
-             prefetch_ok ? "OK" : "FAIL",
-             clocks_ok ? "OK" : "FAIL",
+             irq_ok ? "OK" : "FAIL", prefetch_ok ? "OK" : "FAIL", clocks_ok ? "OK" : "FAIL",
              gpio_ok ? "OK" : "FAIL");
     if (!irq_ok) {
         LOG_WARN("Interrupt controller initialization verification failed\r\n");

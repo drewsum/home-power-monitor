@@ -17,15 +17,15 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#define EXCEPTION_FAULT_MAGIC   (0x45584331u) /* "EXC1" */
-#define EXCEPTION_EXCCODE_DBE   (7u)          /* Data Bus Error */
-#define EXCEPTION_SB_TARGETS    (14u)         /* SBT0..SBT13 on PIC32MZ EF */
+#define EXCEPTION_FAULT_MAGIC (0x45584331u) /* "EXC1" */
+#define EXCEPTION_EXCCODE_DBE (7u)          /* Data Bus Error */
+#define EXCEPTION_SB_TARGETS (14u)          /* SBT0..SBT13 on PIC32MZ EF */
 
 typedef enum {
-    EXC_TYPE_NONE      = 0u,
-    EXC_TYPE_GENERAL   = 1u,
-    EXC_TYPE_TLB       = 2u,
-    EXC_TYPE_CACHE     = 3u,
+    EXC_TYPE_NONE = 0u,
+    EXC_TYPE_GENERAL = 1u,
+    EXC_TYPE_TLB = 2u,
+    EXC_TYPE_CACHE = 3u,
     EXC_TYPE_BOOTSTRAP = 4u
 } exception_type_t;
 

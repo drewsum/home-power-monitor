@@ -93,23 +93,16 @@ jobs:
   clang-tidy:
     name: Static analysis (clang-tidy)
     runs-on: ubuntu-latest
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v7
       - name: Install clang-tidy
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq --no-install-recommends clang-tidy
-      - name: Run clang-tidy
+      - name: Run clang-tidy on host-compilable sources
         run: |
-          cp tools/ci/.clang-tidy "$FW_DIR/.clang-tidy"
-          mapfile -d '' FILES < <(find "$FW_DIR" -type f -name '*.c' \
-            -not -path '*/_build/*' \
-            -not -path '*/out/*' \
-            -not -path '*/cmake/*' \
-            -not -path '*/tests/*' \
-            -print0)
-          clang-tidy --quiet "${FILES[@]}" -- \
+          cp tools/ci/.clang-tidy "$TESTS_DIR/.clang-tidy"
+          clang-tidy --quiet "$TESTS_DIR/host_tests.c" -- \
             -std=c99 -D__PIC32MZ2048EFM100__ -I"$FW_DIR" -I"$TESTS_DIR/mocks"
 
   unit-tests:

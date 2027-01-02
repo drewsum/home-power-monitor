@@ -25,20 +25,20 @@
 #include "gpio/pin_macros.h"
 
 /* Pin configuration constants */
-#define TRIS_INPUT                  1u
-#define TRIS_OUTPUT                 0u
-#define LAT_HIGH                    1u
-#define LAT_LOW                     0u
-#define ODC_ENABLE                  1u
-#define ODC_DISABLE                 0u
-#define ANALOG_ENABLE               1u
-#define ANALOG_DISABLE              0u
+#define TRIS_INPUT 1u
+#define TRIS_OUTPUT 0u
+#define LAT_HIGH 1u
+#define LAT_LOW 0u
+#define ODC_ENABLE 1u
+#define ODC_DISABLE 0u
+#define ANALOG_ENABLE 1u
+#define ANALOG_DISABLE 0u
 
 /* PPS selection values used by Home Power Monitor (PIC32MZ EF DS60001320) */
-#define PPS_OUT_NONE                0b0000u
-#define PPS_OUT_U3TX                0b0001u     /* RPD14R -> U3TX (USB_UART_TX) */
-#define PPS_OUT_REFCLKO1            0b1111u     /* RPB1R  -> REFCLKO1 (1 MHz)   */
-#define PPS_IN_RPD15                0b1011u     /* U3RXR  <- RPD15 (USB_UART_RX) */
+#define PPS_OUT_NONE 0b0000u
+#define PPS_OUT_U3TX 0b0001u     /* RPD14R -> U3TX (USB_UART_TX) */
+#define PPS_OUT_REFCLKO1 0b1111u /* RPB1R  -> REFCLKO1 (1 MHz)   */
+#define PPS_IN_RPD15 0b1011u     /* U3RXR  <- RPD15 (USB_UART_RX) */
 
 typedef enum {
     GPIO_PORT_A = 0,
@@ -56,11 +56,7 @@ void PPSUnlock(void);
 void PPSLock(void);
 
 /* Configure a single pin at runtime using direct port table lookup */
-void gpioPinSetup(gpio_port_t port,
-                  uint8_t pin,
-                  uint8_t tris,
-                  uint8_t lat,
-                  uint8_t odc,
+void gpioPinSetup(gpio_port_t port, uint8_t pin, uint8_t tris, uint8_t lat, uint8_t odc,
                   uint8_t analog);
 
 /* Initialize all GPIO ports (A..G) and PPS mappings atomically */

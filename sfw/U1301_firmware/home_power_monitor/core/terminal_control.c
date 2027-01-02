@@ -33,12 +33,11 @@ void terminalReturnCursor(void) {
     printf("\033[u");
 }
 
-void terminalTextAttributes(const char *foreground_color,
-                            const char *background_color,
+void terminalTextAttributes(const char *foreground_color, const char *background_color,
                             const char *input_attribute) {
     char print_string[16];
-    snprintf(print_string, sizeof(print_string), "\033[%s;3%s;4%sm",
-             input_attribute, foreground_color, background_color);
+    snprintf(print_string, sizeof(print_string), "\033[%s;3%s;4%sm", input_attribute,
+             foreground_color, background_color);
     printf("%s", print_string);
 }
 
@@ -83,8 +82,8 @@ void terminalSetTitle(const char *title_string) {
 // Live screen (differential redraw)
 // -----------------------------------------------------------------------------
 
-#define TERMINAL_LIVE_ROWS  64
-#define TERMINAL_LIVE_COLS  112
+#define TERMINAL_LIVE_ROWS 64
+#define TERMINAL_LIVE_COLS 112
 
 static char terminal_live_shadow[TERMINAL_LIVE_ROWS][TERMINAL_LIVE_COLS];
 static unsigned int terminal_live_row = 0u;
@@ -141,8 +140,7 @@ void terminalBlankRow(void) {
 
 void terminalLiveScreenEnd(void) {
     for (unsigned int row = terminal_live_row;
-         row <= terminal_live_prev_rows && row <= TERMINAL_LIVE_ROWS;
-         row++) {
+         row <= terminal_live_prev_rows && row <= TERMINAL_LIVE_ROWS; row++) {
         printf("\033[%u;1H\033[K", row);
         terminal_live_shadow[row - 1u][0] = '\0';
     }

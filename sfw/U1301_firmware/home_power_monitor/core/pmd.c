@@ -69,12 +69,12 @@ void PMDInitialize(void) {
 
     // PMD5: Keep UART3 and I2C1 enabled; disable unused serial, CAN, and USB
     // (USBMD = 1 per issue #5: VUSB3V3 is tied to ground, VBUS/USBID are NC)
-    PMD5bits.U1MD   = 1;
-    PMD5bits.U2MD   = 1;
-    PMD5bits.U3MD   = 0;
-    PMD5bits.U4MD   = 1;
-    PMD5bits.U5MD   = 1;
-    PMD5bits.U6MD   = 1;
+    PMD5bits.U1MD = 1;
+    PMD5bits.U2MD = 1;
+    PMD5bits.U3MD = 0;
+    PMD5bits.U4MD = 1;
+    PMD5bits.U5MD = 1;
+    PMD5bits.U6MD = 1;
     PMD5bits.SPI1MD = 1;
     PMD5bits.SPI2MD = 1;
     PMD5bits.SPI3MD = 1;
@@ -86,25 +86,25 @@ void PMDInitialize(void) {
     PMD5bits.I2C3MD = 1;
     PMD5bits.I2C4MD = 1;
     PMD5bits.I2C5MD = 1;
-    PMD5bits.USBMD  = 1;
+    PMD5bits.USBMD = 1;
     PMD5bits.CAN1MD = 1;
     PMD5bits.CAN2MD = 1;
 
     // PMD6: Keep RTCC, REFCLKO1, REFCLKO2, SQI1, and ETH enabled;
     // disable REFCLKO3, REFCLKO4, PMP, and EBI
-    PMD6bits.RTCCMD  = 0;
+    PMD6bits.RTCCMD = 0;
     PMD6bits.REFO1MD = 0;
     PMD6bits.REFO2MD = 0;
     PMD6bits.REFO3MD = 1;
     PMD6bits.REFO4MD = 1;
-    PMD6bits.PMPMD   = 1;
-    PMD6bits.EBIMD   = 1;
-    PMD6bits.SQI1MD  = 0;
-    PMD6bits.ETHMD   = 0;
+    PMD6bits.PMPMD = 1;
+    PMD6bits.EBIMD = 1;
+    PMD6bits.SQI1MD = 0;
+    PMD6bits.ETHMD = 0;
 
     // PMD7: Keep DMA and RNG enabled; disable Crypto engine
-    PMD7bits.DMAMD   = 0;
-    PMD7bits.RNGMD   = 0;
+    PMD7bits.DMAMD = 0;
+    PMD7bits.RNGMD = 0;
     PMD7bits.CRYPTMD = 1;
 
     PMDLock();
@@ -150,24 +150,24 @@ void printPMDStatus(void) {
            PMD4bits.T7MD ? "F" : "T", PMD4bits.T8MD ? "F" : "T", PMD4bits.T9MD ? "F" : "T");
 
     // PMD5
-    printf("    UART1..UART6 Enabled:       %s %s %s %s %s %s\r\n",
-           PMD5bits.U1MD ? "F" : "T", PMD5bits.U2MD ? "F" : "T", PMD5bits.U3MD ? "F" : "T",
-           PMD5bits.U4MD ? "F" : "T", PMD5bits.U5MD ? "F" : "T", PMD5bits.U6MD ? "F" : "T");
-    printf("    SPI1..SPI6 Enabled:         %s %s %s %s %s %s\r\n",
-           PMD5bits.SPI1MD ? "F" : "T", PMD5bits.SPI2MD ? "F" : "T", PMD5bits.SPI3MD ? "F" : "T",
-           PMD5bits.SPI4MD ? "F" : "T", PMD5bits.SPI5MD ? "F" : "T", PMD5bits.SPI6MD ? "F" : "T");
-    printf("    I2C1..I2C5 Enabled:         %s %s %s %s %s\r\n",
-           PMD5bits.I2C1MD ? "F" : "T", PMD5bits.I2C2MD ? "F" : "T", PMD5bits.I2C3MD ? "F" : "T",
-           PMD5bits.I2C4MD ? "F" : "T", PMD5bits.I2C5MD ? "F" : "T");
+    printf("    UART1..UART6 Enabled:       %s %s %s %s %s %s\r\n", PMD5bits.U1MD ? "F" : "T",
+           PMD5bits.U2MD ? "F" : "T", PMD5bits.U3MD ? "F" : "T", PMD5bits.U4MD ? "F" : "T",
+           PMD5bits.U5MD ? "F" : "T", PMD5bits.U6MD ? "F" : "T");
+    printf("    SPI1..SPI6 Enabled:         %s %s %s %s %s %s\r\n", PMD5bits.SPI1MD ? "F" : "T",
+           PMD5bits.SPI2MD ? "F" : "T", PMD5bits.SPI3MD ? "F" : "T", PMD5bits.SPI4MD ? "F" : "T",
+           PMD5bits.SPI5MD ? "F" : "T", PMD5bits.SPI6MD ? "F" : "T");
+    printf("    I2C1..I2C5 Enabled:         %s %s %s %s %s\r\n", PMD5bits.I2C1MD ? "F" : "T",
+           PMD5bits.I2C2MD ? "F" : "T", PMD5bits.I2C3MD ? "F" : "T", PMD5bits.I2C4MD ? "F" : "T",
+           PMD5bits.I2C5MD ? "F" : "T");
     printf("    USB Enabled:                %s\r\n", PMD5bits.USBMD ? "F" : "T");
-    printf("    CAN1..CAN2 Enabled:         %s %s\r\n",
-           PMD5bits.CAN1MD ? "F" : "T", PMD5bits.CAN2MD ? "F" : "T");
+    printf("    CAN1..CAN2 Enabled:         %s %s\r\n", PMD5bits.CAN1MD ? "F" : "T",
+           PMD5bits.CAN2MD ? "F" : "T");
 
     // PMD6
     printf("    RTCC Enabled:               %s\r\n", PMD6bits.RTCCMD ? "F" : "T");
-    printf("    REFCLK1..REFCLK4 Enabled:   %s %s %s %s\r\n",
-           PMD6bits.REFO1MD ? "F" : "T", PMD6bits.REFO2MD ? "F" : "T",
-           PMD6bits.REFO3MD ? "F" : "T", PMD6bits.REFO4MD ? "F" : "T");
+    printf("    REFCLK1..REFCLK4 Enabled:   %s %s %s %s\r\n", PMD6bits.REFO1MD ? "F" : "T",
+           PMD6bits.REFO2MD ? "F" : "T", PMD6bits.REFO3MD ? "F" : "T",
+           PMD6bits.REFO4MD ? "F" : "T");
     printf("    PMP Enabled:                %s\r\n", PMD6bits.PMPMD ? "F" : "T");
     printf("    EBI Enabled:                %s\r\n", PMD6bits.EBIMD ? "F" : "T");
     printf("    SQI1 Enabled:               %s\r\n", PMD6bits.SQI1MD ? "F" : "T");

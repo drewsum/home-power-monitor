@@ -19,17 +19,17 @@
 #include <stdbool.h>
 
 #ifndef HIGH
-#define HIGH                        1
+#define HIGH 1
 #endif
 #ifndef LOW
-#define LOW                         0
+#define LOW 0
 #endif
 
 /* ---- Port A ---- */
 /* RA0  (C4):  CURRENT_SENSE_3  (AN24, ADC input) */
 /* RA1  (E5):  CURRENT_SENSE_5  (AN29, ADC input) */
 /* RA2  (H5):  unconnected */
-#define ETH_PHY_RESET_PIN           LATAbits.LATA3      /* J5: Ethernet PHY reset */
+#define ETH_PHY_RESET_PIN LATAbits.LATA3 /* J5: Ethernet PHY reset */
 /* RA4  (H6):  unconnected */
 /* RA5  (A8):  CURRENT_SENSE_12 (AN34, ADC input) */
 /* RA6  (E9):  SQI_CLK          (SQI1 clock) */
@@ -72,24 +72,24 @@
 /* RD1  (H10): unconnected */
 /* RD2  (H9):  ETH_RMII_TXEN    (Ethernet RMII) */
 /* RD3  (H8):  unconnected */
-#define nSQI_CS0_PIN                LATDbits.LATD4      /* G8: ~{SQI_CS0} (active low) */
-#define ETH_PHY_CLKIN_EN_PIN        LATDbits.LATD5      /* G9: Ethernet PHY clock-in enable */
+#define nSQI_CS0_PIN LATDbits.LATD4         /* G8: ~{SQI_CS0} (active low) */
+#define ETH_PHY_CLKIN_EN_PIN LATDbits.LATD5 /* G9: Ethernet PHY clock-in enable */
 /* RD9  (K7):  unconnected */
 /* RD10 (J7):  unconnected */
 /* RD11 (K8):  ETH_RMII_MDC     (Ethernet RMII MDC) */
 /* RD12 (H7):  unconnected */
-#define REFERENCE_ENABLE_PIN        LATDbits.LATD13     /* G7: 1.6 V reference enable */
+#define REFERENCE_ENABLE_PIN LATDbits.LATD13 /* G7: 1.6 V reference enable */
 /* RD14 (J2):  USB_UART_TX      (RPD14R = U3TX, PPS-owned) */
 /* RD15 (J1):  USB_UART_RX      (U3RXR  = RPD15, PPS-owned) */
 
 /* ---- Port E ---- */
-#define ERROR_LED_PIN               LATEbits.LATE0      /* E7: Error_LED */
-#define CPU_TRAP_LED_PIN            LATEbits.LATE1      /* D8: CPU_Trap_LED */
-#define CPU_TRAP_LED_TRIS_CLR()     (TRISECLR = _TRISE_TRISE1_MASK)
-#define CPU_TRAP_LED_LAT_SET()      (LATESET  = _LATE_LATE1_MASK)
-#define CPU_TRAP_LED_LAT_CLR()      (LATECLR  = _LATE_LATE1_MASK)
-#define nTELEMETRY_CONFIG_PIN       PORTEbits.RE2       /* B10: ~{TELEMETRY_CONFIG} (active low strap) */
-#define nETC_CONFIG_PIN             PORTEbits.RE3       /* A10: ~{ETC_CONFIG} (active low strap) */
+#define ERROR_LED_PIN LATEbits.LATE0    /* E7: Error_LED */
+#define CPU_TRAP_LED_PIN LATEbits.LATE1 /* D8: CPU_Trap_LED */
+#define CPU_TRAP_LED_TRIS_CLR() (TRISECLR = _TRISE_TRISE1_MASK)
+#define CPU_TRAP_LED_LAT_SET() (LATESET = _LATE_LATE1_MASK)
+#define CPU_TRAP_LED_LAT_CLR() (LATECLR = _LATE_LATE1_MASK)
+#define nTELEMETRY_CONFIG_PIN PORTEbits.RE2 /* B10: ~{TELEMETRY_CONFIG} (active low strap) */
+#define nETC_CONFIG_PIN PORTEbits.RE3       /* A10: ~{ETC_CONFIG} (active low strap) */
 /* RE4  (B9):  CURRENT_SENSE_10 (AN18, ADC input) */
 /* RE5  (B8):  CURRENT_SENSE_9  (AN17, ADC input) */
 /* RE6  (C8):  CURRENT_SENSE_8  (AN16, ADC input) */
@@ -100,18 +100,18 @@
 /* ---- Port F ---- */
 /* RF0  (F8):  ETH_RMII_TXD1    (Ethernet RMII) */
 /* RF1  (F9):  ETH_RMII_TXD0    (Ethernet RMII) */
-#define POS12_PGOOD_PIN             PORTFbits.RF2       /* F5: POS12_PGOOD_PIC */
+#define POS12_PGOOD_PIN PORTFbits.RF2 /* F5: POS12_PGOOD_PIC */
 /* RF3  (J4):  unconnected      (USBID unused) */
-#define POS1P2_ETH_RUN_PIN          LATFbits.LATF4      /* F6: POS1P2_ETH_RUN */
-#define POS1P2_ETH_PGOOD_PIN        PORTFbits.RF5       /* G6: POS1P2_ETH_PGOOD */
-#define POS3P3_PGOOD_PIN            PORTFbits.RF8       /* G5: POS3P3_PGOOD */
+#define POS1P2_ETH_RUN_PIN LATFbits.LATF4  /* F6: POS1P2_ETH_RUN */
+#define POS1P2_ETH_PGOOD_PIN PORTFbits.RF5 /* G6: POS1P2_ETH_PGOOD */
+#define POS3P3_PGOOD_PIN PORTFbits.RF8     /* G5: POS3P3_PGOOD */
 /* RF12 (G1):  CURRENT_SENSE_0  (AN31, ADC input) */
 /* RF13 (F2):  CURRENT_SENSE_1  (AN30, ADC input) */
 
 /* ---- Port G ---- */
-#define CURRENT_SENSE_ENABLE_PIN    LATGbits.LATG0      /* E8: Current_Sense_Enable */
-#define HEARTBEAT_LED_PIN           LATGbits.LATG1      /* F10: Heartbeat_LED */
-#define RESET_LED_PIN               LATGbits.LATG6      /* C6: Reset_LED (LOW = OFF) */
+#define CURRENT_SENSE_ENABLE_PIN LATGbits.LATG0 /* E8: Current_Sense_Enable */
+#define HEARTBEAT_LED_PIN LATGbits.LATG1        /* F10: Heartbeat_LED */
+#define RESET_LED_PIN LATGbits.LATG6            /* C6: Reset_LED (LOW = OFF) */
 /* RG7  (D6):  CURRENT_SENSE_6  (AN13, ADC input) */
 /* RG8  (C5):  ETH_RMII_CRSDV   (Ethernet RMII) */
 /* RG9  (D4):  ETH_RMII_REFCLK  (Ethernet RMII) */

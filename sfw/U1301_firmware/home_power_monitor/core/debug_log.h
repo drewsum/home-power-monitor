@@ -46,67 +46,65 @@ void debugLogGetTimestamp(uint32_t *out_ms, uint32_t *out_us);
 
 #ifdef DEBUG_LOG_VERBOSE
 
-#define DEBUG_LOG_PREFIX()                                                  \
-    do {                                                                    \
-        uint32_t _log_ms = 0u, _log_us = 0u;                                \
-        debugLogGetTimestamp(&_log_ms, &_log_us);                           \
-        printf(TERMINAL_SGR(CYAN_COLOR, NORMAL_FONT)                        \
-               "[%8lu.%03lu ms] " TERMINAL_SGR_RESET,                       \
-               (unsigned long)_log_ms, (unsigned long)_log_us);             \
+#define DEBUG_LOG_PREFIX()                                                                         \
+    do {                                                                                           \
+        uint32_t _log_ms = 0u, _log_us = 0u;                                                       \
+        debugLogGetTimestamp(&_log_ms, &_log_us);                                                  \
+        printf(TERMINAL_SGR(CYAN_COLOR, NORMAL_FONT) "[%8lu.%03lu ms] " TERMINAL_SGR_RESET,        \
+               (unsigned long)_log_ms, (unsigned long)_log_us);                                    \
     } while (0)
 
-#define LOG_INFO(fmt, ...)                                                  \
-    do {                                                                    \
-        DEBUG_LOG_PREFIX();                                                 \
-        printf(TERMINAL_SGR(GREEN_COLOR, NORMAL_FONT)                       \
-               fmt TERMINAL_SGR_RESET, ##__VA_ARGS__);                      \
+#define LOG_INFO(fmt, ...)                                                                         \
+    do {                                                                                           \
+        DEBUG_LOG_PREFIX();                                                                        \
+        printf(TERMINAL_SGR(GREEN_COLOR, NORMAL_FONT) fmt TERMINAL_SGR_RESET, ##__VA_ARGS__);      \
     } while (0)
 
-#define LOG_WARN(fmt, ...)                                                  \
-    do {                                                                    \
-        DEBUG_LOG_PREFIX();                                                 \
-        printf(TERMINAL_SGR(YELLOW_COLOR, BOLD_FONT)                        \
-               "[WARN] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__);            \
+#define LOG_WARN(fmt, ...)                                                                          \
+    do {                                                                                            \
+        DEBUG_LOG_PREFIX();                                                                         \
+        printf(                                                                                     \
+            TERMINAL_SGR(YELLOW_COLOR, BOLD_FONT) "[WARN] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__); \
     } while (0)
 
-#define LOG_ERROR(fmt, ...)                                                 \
-    do {                                                                    \
-        DEBUG_LOG_PREFIX();                                                 \
-        printf(TERMINAL_SGR(RED_COLOR, BOLD_FONT)                           \
-               "[ERR] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__);             \
+#define LOG_ERROR(fmt, ...)                                                                        \
+    do {                                                                                           \
+        DEBUG_LOG_PREFIX();                                                                        \
+        printf(TERMINAL_SGR(RED_COLOR, BOLD_FONT) "[ERR] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__); \
     } while (0)
 
-#define LOG_VERBOSE(fmt, ...)                                               \
-    do {                                                                    \
-        DEBUG_LOG_PREFIX();                                                 \
-        printf(TERMINAL_SGR(CYAN_COLOR, NORMAL_FONT)                        \
-               "[VERB] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__);            \
+#define LOG_VERBOSE(fmt, ...)                                                                       \
+    do {                                                                                            \
+        DEBUG_LOG_PREFIX();                                                                         \
+        printf(                                                                                     \
+            TERMINAL_SGR(CYAN_COLOR, NORMAL_FONT) "[VERB] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__); \
     } while (0)
 
-#define LOG_REG(reg_name, reg_val)                                          \
-    do {                                                                    \
-        DEBUG_LOG_PREFIX();                                                 \
-        printf(TERMINAL_SGR(MAGENTA_COLOR, NORMAL_FONT)                     \
-               "[REG] %s = 0x%08lX\r\n" TERMINAL_SGR_RESET,                 \
-               (reg_name), (unsigned long)(reg_val));                       \
+#define LOG_REG(reg_name, reg_val)                                                                 \
+    do {                                                                                           \
+        DEBUG_LOG_PREFIX();                                                                        \
+        printf(                                                                                    \
+            TERMINAL_SGR(MAGENTA_COLOR, NORMAL_FONT) "[REG] %s = 0x%08lX\r\n" TERMINAL_SGR_RESET,  \
+            (reg_name), (unsigned long)(reg_val));                                                 \
     } while (0)
 
 #else /* Default verbosity */
 
-#define LOG_INFO(fmt, ...)                                                  \
-    printf(TERMINAL_SGR(GREEN_COLOR, NORMAL_FONT)                           \
-           fmt TERMINAL_SGR_RESET, ##__VA_ARGS__)
+#define LOG_INFO(fmt, ...)                                                                         \
+    printf(TERMINAL_SGR(GREEN_COLOR, NORMAL_FONT) fmt TERMINAL_SGR_RESET, ##__VA_ARGS__)
 
-#define LOG_WARN(fmt, ...)                                                  \
-    printf(TERMINAL_SGR(YELLOW_COLOR, BOLD_FONT)                            \
-           "[WARN] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__)
+#define LOG_WARN(fmt, ...)                                                                         \
+    printf(TERMINAL_SGR(YELLOW_COLOR, BOLD_FONT) "[WARN] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__)
 
-#define LOG_ERROR(fmt, ...)                                                 \
-    printf(TERMINAL_SGR(RED_COLOR, BOLD_FONT)                               \
-           "[ERR] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__)
+#define LOG_ERROR(fmt, ...)                                                                        \
+    printf(TERMINAL_SGR(RED_COLOR, BOLD_FONT) "[ERR] " fmt TERMINAL_SGR_RESET, ##__VA_ARGS__)
 
-#define LOG_VERBOSE(fmt, ...)       do { } while (0)
-#define LOG_REG(reg_name, reg_val)  do { } while (0)
+#define LOG_VERBOSE(fmt, ...)                                                                      \
+    do {                                                                                           \
+    } while (0)
+#define LOG_REG(reg_name, reg_val)                                                                 \
+    do {                                                                                           \
+    } while (0)
 
 #endif /* DEBUG_LOG_VERBOSE */
 

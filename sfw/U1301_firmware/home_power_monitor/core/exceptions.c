@@ -21,8 +21,7 @@
 #include "gpio/pin_macros.h"
 
 /* Persistent across resets so main() can report the last fault via LOG_ERROR */
-static volatile exception_fault_info_t __attribute__((persistent, coherent))
-    exception_last_fault;
+static volatile exception_fault_info_t __attribute__((persistent, coherent)) exception_last_fault;
 
 static inline void exceptionTrapLedOn(void) {
     CPU_TRAP_LED_TRIS_CLR();
@@ -153,18 +152,26 @@ void exceptionsPrintLastFault(void) {
 
     const char *type_str = "Unknown";
     switch ((exception_type_t)exception_last_fault.type) {
-        case EXC_TYPE_GENERAL:   type_str = "General";   break;
-        case EXC_TYPE_TLB:       type_str = "TLB Refill"; break;
-        case EXC_TYPE_CACHE:     type_str = "Cache Error"; break;
-        case EXC_TYPE_BOOTSTRAP: type_str = "Bootstrap"; break;
-        default: break;
+        case EXC_TYPE_GENERAL:
+            type_str = "General";
+            break;
+        case EXC_TYPE_TLB:
+            type_str = "TLB Refill";
+            break;
+        case EXC_TYPE_CACHE:
+            type_str = "Cache Error";
+            break;
+        case EXC_TYPE_BOOTSTRAP:
+            type_str = "Bootstrap";
+            break;
+        default:
+            break;
     }
 
-    LOG_ERROR("Latched CPU exception: type=%s, EXCCODE=%lu, EPC=0x%08lX, BadVAddr=0x%08lX, Cause=0x%08lX, SBFLAG=0x%08lX\r\n",
-              type_str,
-              (unsigned long)exception_last_fault.exccode,
-              (unsigned long)exception_last_fault.epc,
-              (unsigned long)exception_last_fault.badvaddr,
+    LOG_ERROR("Latched CPU exception: type=%s, EXCCODE=%lu, EPC=0x%08lX, BadVAddr=0x%08lX, "
+              "Cause=0x%08lX, SBFLAG=0x%08lX\r\n",
+              type_str, (unsigned long)exception_last_fault.exccode,
+              (unsigned long)exception_last_fault.epc, (unsigned long)exception_last_fault.badvaddr,
               (unsigned long)exception_last_fault.cause,
               (unsigned long)exception_last_fault.sbflag);
 }

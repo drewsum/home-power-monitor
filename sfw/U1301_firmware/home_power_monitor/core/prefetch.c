@@ -40,11 +40,11 @@ bool prefetchInitialize(void) {
     bool ok = (PRECONbits.PREFEN == PREFETCH_MODE_CPU_INST) &&
               (PRECONbits.PFMWS == PREFETCH_WAIT_STATES_200MHZ);
     if (ok) {
-        LOG_INFO("Prefetch initialized: PREFEN=%u, PFMWS=%u\r\n",
-                 (unsigned)PRECONbits.PREFEN, (unsigned)PRECONbits.PFMWS);
+        LOG_INFO("Prefetch initialized: PREFEN=%u, PFMWS=%u\r\n", (unsigned)PRECONbits.PREFEN,
+                 (unsigned)PRECONbits.PFMWS);
     } else {
-        LOG_ERROR("Prefetch init mismatch: PREFEN=%u, PFMWS=%u\r\n",
-                  (unsigned)PRECONbits.PREFEN, (unsigned)PRECONbits.PFMWS);
+        LOG_ERROR("Prefetch init mismatch: PREFEN=%u, PFMWS=%u\r\n", (unsigned)PRECONbits.PREFEN,
+                  (unsigned)PRECONbits.PFMWS);
     }
     return ok;
 }
@@ -101,10 +101,11 @@ void printPrefetchStatus(void) {
     terminalTextAttributes(PRECONbits.PFMSECEN ? GREEN_COLOR : RED_COLOR, BLACK_COLOR, NORMAL_FONT);
     printf("    Prefetch SEC Interrupt: %s\r\n", PRECONbits.PFMSECEN ? "Enabled" : "Disabled");
     terminalTextAttributes(PRESTATbits.PFMDED ? RED_COLOR : GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
-    printf("    Prefetch Double-bit Error (DED): %s\r\n", PRESTATbits.PFMDED ? "Detected" : "Not Detected");
-    terminalTextAttributes(PRESTATbits.PFMSEC ? YELLOW_COLOR : GREEN_COLOR, BLACK_COLOR, NORMAL_FONT);
+    printf("    Prefetch Double-bit Error (DED): %s\r\n",
+           PRESTATbits.PFMDED ? "Detected" : "Not Detected");
+    terminalTextAttributes(PRESTATbits.PFMSEC ? YELLOW_COLOR : GREEN_COLOR, BLACK_COLOR,
+                           NORMAL_FONT);
     printf("    Prefetch Single-bit Error (SEC): %s (count: %u)\r\n",
-           PRESTATbits.PFMSEC ? "Corrected" : "Not Detected",
-           (unsigned)PRESTATbits.PFMSECCNT);
+           PRESTATbits.PFMSEC ? "Corrected" : "Not Detected", (unsigned)PRESTATbits.PFMSECCNT);
     terminalTextAttributesReset();
 }

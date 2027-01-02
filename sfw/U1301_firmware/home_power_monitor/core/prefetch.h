@@ -18,13 +18,13 @@
 //   0 WS:   0 < SYSCLK <=  66 MHz
 //   1 WS:  66 < SYSCLK <= 133 MHz
 //   2 WS: 133 < SYSCLK <= 200 MHz
-#define PREFETCH_WAIT_STATES_200MHZ     0b010u
+#define PREFETCH_WAIT_STATES_200MHZ 0b010u
 
 // Predictive prefetch mode (PRECON.PREFEN)
-#define PREFETCH_MODE_DISABLED          0b00u
-#define PREFETCH_MODE_CPU_INST          0b01u
-#define PREFETCH_MODE_CPU_INST_DATA     0b10u
-#define PREFETCH_MODE_ANY_ADDR          0b11u
+#define PREFETCH_MODE_DISABLED 0b00u
+#define PREFETCH_MODE_CPU_INST 0b01u
+#define PREFETCH_MODE_CPU_INST_DATA 0b10u
+#define PREFETCH_MODE_ANY_ADDR 0b11u
 
 // Initialize the prefetch module and flash wait states for 200 MHz operation.
 // Returns true if predictive prefetch is enabled with the expected wait states.
