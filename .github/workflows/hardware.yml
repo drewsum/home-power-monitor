@@ -8,12 +8,12 @@ on:
     branches: ['**']
     paths:
       - 'hdw/**'
-      - 'tools/ci/**'
+      - 'tools/ci/kicad_ci.py'
       - '.github/workflows/hardware.yml'
   pull_request:
     paths:
       - 'hdw/**'
-      - 'tools/ci/**'
+      - 'tools/ci/kicad_ci.py'
       - '.github/workflows/hardware.yml'
   workflow_dispatch:
 
