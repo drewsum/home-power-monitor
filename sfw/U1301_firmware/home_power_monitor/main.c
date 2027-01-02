@@ -57,7 +57,7 @@ int main(void) {
     exceptionsPrintLastFault();
 
     // Turn off Reset_LED (RG6, pulled high to +3.3V during reset) after boot.
-    // Temporary direct register write until issue #10 implements GPIO pin macros.
+    // TODO(#10): Replace direct RG6 register writes with GPIO pin macros.
     LOG_INFO("Clearing Reset_LED (RG6)\r\n");
     ANSELGCLR = _ANSELG_ANSG6_MASK;
     LATGCLR   = _LATG_LATG6_MASK;
@@ -67,7 +67,7 @@ int main(void) {
     LOG_REG("LATG",   LATG);
 
     while (true) {
-        // Monitor Fail-Safe Clock Monitor status (hook into error handler in issue #25)
+        // TODO(#25): Forward clockFailCheck() failure state to error handler.
         (void)clockFailCheck();
         Nop();
     }

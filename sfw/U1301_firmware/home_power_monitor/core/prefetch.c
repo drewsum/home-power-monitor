@@ -62,7 +62,7 @@ void __ISR(_PREFETCH_VECTOR, ipl4SRS) prefetchSECEventISR(void) {
     // Reset SEC event counter
     PRESTATbits.PFMSECCNT = 0;
 
-    // Latch SEC flag (to be forwarded to error_handler when issue #25 lands)
+    // TODO(#25): Forward latched SEC flag to error_handler.
     prefetch_sec_event_latched = true;
 
     // Clear interrupt flag

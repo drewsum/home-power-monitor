@@ -26,7 +26,7 @@ static volatile exception_fault_info_t __attribute__((persistent, coherent))
     exception_last_fault;
 
 static inline void exceptionTrapLedOn(void) {
-    /* Temporary direct RE1 control until issue #10 provides pin macros */
+    /* TODO(#10): Replace direct RE1 register writes with CPU_Trap_LED pin macros. */
     TRISECLR = _TRISE_TRISE1_MASK;
     LATESET = _LATE_LATE1_MASK;
 }

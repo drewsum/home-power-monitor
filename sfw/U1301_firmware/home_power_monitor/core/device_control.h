@@ -34,7 +34,7 @@ void deviceReset(void);
 // Blocking software delay loop
 void softwareDelay(uint32_t inputDelay);
 
-// PPS lock/unlock helpers (to move to GPIO/PPS module in #10)
+// TODO(#10): Move PPS lock/unlock helpers to GPIO/PPS module.
 void PPSUnlock(void);
 void PPSLock(void);
 
@@ -45,10 +45,10 @@ const char *getDeviceIDString(uint32_t device_ID);
 uint8_t getRevisionID(void);
 const char *getRevisionIDString(uint8_t revision_ID);
 
-// Timer diagnostic printer (to move to timers module in #11)
+// TODO(#11): Move timer diagnostic printer to timers module.
 void printTimerStatus(uint8_t timer_number);
 
-// Hardware random number generator init (to move to crypto module in #20)
+// TODO(#20): Move hardware random number generator init to crypto module.
 void RNGInitialize(void);
 
 #endif /* _DEVICE_CONTROL_H */

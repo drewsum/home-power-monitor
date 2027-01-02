@@ -7,8 +7,8 @@
  * from reset with zero peripheral configuration). Tracks 32-bit rollovers
  * (~42.95 s period at 100 MHz) into a 64-bit accumulator.
  *
- * TODO (issue #11): Optionally override with the hardware 1 ms system tick
- *                   so long idle gaps (>42.95 s) never lose a rollover.
+ * TODO(#11): Optionally override with the hardware 1 ms system tick
+ *            so long idle gaps (>42.95 s) never lose a rollover.
  */
 
 #include <xc.h>

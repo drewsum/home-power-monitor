@@ -32,7 +32,7 @@ static void REFCLK3Initialize(void);
 static void REFCLK4Initialize(void);
 static uint32_t refclkSourceHz(uint32_t rosel, uint32_t input_sysclk);
 
-// Latched clock failure flag (to be forwarded to error_handler when issue #25 lands)
+// TODO(#25): Forward latched clock failure flag to error_handler.
 static volatile bool clock_failure_latched = false;
 
 bool clockInitialize(void) {
@@ -177,7 +177,7 @@ static void PBCLK8Initialize(void) {
 }
 
 static void REFCLK1Initialize(void) {
-    // REFCLKO1 on RPB1 (PPS RPB1R = 0b1111 configured in GPIO/PPS init, issue #10).
+    // TODO(#10): Configure REFCLKO1 PPS (RPB1R = 0b1111) in GPIO/PPS init.
     // Sourced from PBCLK1 (100 MHz) per issue #5 errata: REFCLKO1 cannot divide
     // inputs above 100 MHz. Output = 100 MHz / (2 * 50) = 1 MHz.
     REFO1CONbits.ON = 0;
