@@ -17,6 +17,13 @@
             ],
             "fileSet": "default",
             "toolchain": "default-XC32"
+        },
+        {
+            "name": "verbose",
+            "extend": "default",
+            "id": "",
+            "imagePath": "./out/home_power_monitor/verbose.elf",
+            "toolchain": "verbose-XC32"
         }
     ],
     "propertyGroups": [
@@ -25,6 +32,17 @@
             "type": "toolchain",
             "provider": "microchip.toolchains:xc32@4.45",
             "properties": {}
+        },
+        {
+            "name": "verbose-XC32",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc32@4.45",
+            "extend": "default-XC32",
+            "properties": {
+                "compiler.preprocessor-macros": [
+                    "DEBUG_LOG_VERBOSE"
+                ]
+            }
         },
         {
             "name": "default-tool-base",

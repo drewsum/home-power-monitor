@@ -19,6 +19,25 @@
       "noDebug": true,
       "preLaunchTask": "home_power_monitor: default - Build (Production)",
       "program": "${workspaceFolder}/out/home_power_monitor/production/default-production.hex"
+    },
+    {
+      "name": "Launch home_power_monitor: verbose",
+      "type": "mplab-core-da",
+      "request": "launch",
+      "project": "home_power_monitor",
+      "configuration": "verbose",
+      "stopOnEntry": true,
+      "program": "${workspaceFolder}/out/home_power_monitor/verbose.elf"
+    },
+    {
+      "name": "Program home_power_monitor: verbose - Production",
+      "type": "mplab-core-da",
+      "request": "launch",
+      "project": "home_power_monitor",
+      "configuration": "verbose",
+      "noDebug": true,
+      "preLaunchTask": "home_power_monitor: verbose - Build (Production)",
+      "program": "${workspaceFolder}/out/home_power_monitor/production/verbose-production.hex"
     }
   ]
 }

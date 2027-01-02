@@ -28,6 +28,34 @@
 				"$cmakeBuildLinker"
 			],
 			"group": "build"
+		},
+		{
+			"type": "MPLAB-CMake",
+			"label": "home_power_monitor: verbose - Build",
+			"action": "fullbuild",
+			"buildType": "debug",
+			"configName": "verbose",
+			"configPath": "${workspaceFolder}/.vscode/home_power_monitor.mplab.json",
+			"problemMatcher": [
+				"$cmakeGenerate",
+				"$cmakeBuildCompiler",
+				"$cmakeBuildLinker"
+			],
+			"group": "build"
+		},
+		{
+			"type": "MPLAB-CMake",
+			"label": "home_power_monitor: verbose - Build (Production)",
+			"action": "fullbuild",
+			"buildType": "production",
+			"configName": "verbose",
+			"configPath": "${workspaceFolder}/.vscode/home_power_monitor.mplab.json",
+			"problemMatcher": [
+				"$cmakeGenerate",
+				"$cmakeBuildCompiler",
+				"$cmakeBuildLinker"
+			],
+			"group": "build"
 		}
 	]
 }
