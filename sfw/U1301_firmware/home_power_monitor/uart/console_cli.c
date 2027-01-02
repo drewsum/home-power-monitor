@@ -26,7 +26,7 @@
 #include "gpio/pin_macros.h"
 #include "gpio/status_leds.h"
 
-typedef void (*cli_handler_t)(int argc, char *argv[]);
+typedef void (*cli_handler_t)(int argc, const char *const argv[]);
 
 typedef struct {
     const char *name;
@@ -56,9 +56,9 @@ static void printPrompt(void) {
     printf(TERMINAL_SGR(WHITE_COLOR, NORMAL_FONT) "> " TERMINAL_SGR_RESET);
 }
 
-static void cmdHelp(int argc, char *argv[]);
+static void cmdHelp(int argc, const char *const argv[]);
 
-static void cmdStatus(int argc, char *argv[]) {
+static void cmdStatus(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
 
@@ -91,13 +91,13 @@ static void cmdStatus(int argc, char *argv[]) {
     terminalTextAttributesReset();
 }
 
-static void cmdClocks(int argc, char *argv[]) {
+static void cmdClocks(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     printClockStatus(SYSCLK_HZ);
 }
 
-static void cmdPgood(int argc, char *argv[]) {
+static void cmdPgood(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
 
@@ -117,7 +117,7 @@ static void cmdPgood(int argc, char *argv[]) {
     terminalTextAttributesReset();
 }
 
-static void cmdStraps(int argc, char *argv[]) {
+static void cmdStraps(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
 
@@ -135,7 +135,7 @@ static void cmdStraps(int argc, char *argv[]) {
     terminalTextAttributesReset();
 }
 
-static void cmdLed(int argc, char *argv[]) {
+static void cmdLed(int argc, const char *const argv[]) {
     if (argc < 3) {
         printf(TERMINAL_SGR(YELLOW_COLOR,
                             NORMAL_FONT) "Usage: led <hb|err|reset|trap> "
@@ -197,14 +197,14 @@ static void cmdLed(int argc, char *argv[]) {
     }
 }
 
-static void cmdClear(int argc, char *argv[]) {
+static void cmdClear(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     terminalClearScreen();
     terminalSetCursorHome();
 }
 
-static void cmdIdn(int argc, char *argv[]) {
+static void cmdIdn(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     uint32_t dev_id = getDeviceID();
@@ -213,7 +213,7 @@ static void cmdIdn(int argc, char *argv[]) {
              getRevisionIDString(rev_id), getStringSerialNumber());
 }
 
-static void cmdReset(int argc, char *argv[]) {
+static void cmdReset(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     LOG_WARN("Software reset requested via CLI\r\n");
@@ -221,31 +221,31 @@ static void cmdReset(int argc, char *argv[]) {
     deviceReset();
 }
 
-static void cmdGpio(int argc, char *argv[]) {
+static void cmdGpio(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     printGPIOPortsStatus();
 }
 
-static void cmdPmd(int argc, char *argv[]) {
+static void cmdPmd(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     printPMDStatus();
 }
 
-static void cmdDma(int argc, char *argv[]) {
+static void cmdDma(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     printDMAStatus();
 }
 
-static void cmdIrq(int argc, char *argv[]) {
+static void cmdIrq(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     printInterruptStatus();
 }
 
-static void cmdTimer(int argc, char *argv[]) {
+static void cmdTimer(int argc, const char *const argv[]) {
     uint8_t num = 2u;
     if (argc >= 2) {
         num = (uint8_t)atoi(argv[1]);
@@ -253,7 +253,7 @@ static void cmdTimer(int argc, char *argv[]) {
     printTimerStatus(num);
 }
 
-static void cmdPrefetch(int argc, char *argv[]) {
+static void cmdPrefetch(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
     printPrefetchStatus();
@@ -280,7 +280,7 @@ static const cli_cmd_t s_cli_commands[] = {
 
 #define CLI_CMD_COUNT (sizeof(s_cli_commands) / sizeof(s_cli_commands[0]))
 
-static void cmdHelp(int argc, char *argv[]) {
+static void cmdHelp(int argc, const char *const argv[]) {
     (void)argc;
     (void)argv;
 
@@ -295,7 +295,7 @@ static void cmdHelp(int argc, char *argv[]) {
 }
 
 static void dispatchLine(char *line) {
-    char *argv[CLI_MAX_ARGS];
+    const char *argv[CLI_MAX_ARGS];
     int argc = 0;
 
     char *p = line;
