@@ -1,0 +1,16 @@
+{
+    "mplab.clangd.arguments": [
+        "--header-insertion=never"
+    ],
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/home_power_monitor/default",
+    "mplab.clangd.path": "c:\\Program Files\\Microchip\\xc32\\v4.45\\bin\\xc32-clangd.exe",
+    "memory-inspector.debugTypes": [
+        "arm-debugger",
+        "embedded-debug",
+        "gdb",
+        "mplab-core-da"
+    ],
+    "cmake.sourceDirectory": "C:/Users/drewm/Documents/KiCad Projects/Projects/home-power-monitor/sfw/U1301_firmware/home_power_monitor/cmake/home_power_monitor/default",
+    "mplab.project.workspace.addNewSourceFiles": "Always",
+    "C_Cpp.intelliSenseEngine": "disabled"
+}

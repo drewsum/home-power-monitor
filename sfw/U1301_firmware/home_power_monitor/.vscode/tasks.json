@@ -1,0 +1,33 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "MPLAB-CMake",
+			"label": "home_power_monitor: default - Build",
+			"action": "fullbuild",
+			"buildType": "debug",
+			"configName": "default",
+			"configPath": "${workspaceFolder}/.vscode/home_power_monitor.mplab.json",
+			"problemMatcher": [
+				"$cmakeGenerate",
+				"$cmakeBuildCompiler",
+				"$cmakeBuildLinker"
+			],
+			"group": "build"
+		},
+		{
+			"type": "MPLAB-CMake",
+			"label": "home_power_monitor: default - Build (Production)",
+			"action": "fullbuild",
+			"buildType": "production",
+			"configName": "default",
+			"configPath": "${workspaceFolder}/.vscode/home_power_monitor.mplab.json",
+			"problemMatcher": [
+				"$cmakeGenerate",
+				"$cmakeBuildCompiler",
+				"$cmakeBuildLinker"
+			],
+			"group": "build"
+		}
+	]
+}
