@@ -58,7 +58,13 @@
                 "core/exceptions.c",
                 "gpio/pin_macros.h",
                 "gpio/gpio_control.h",
-                "gpio/gpio_control.c"
+                "gpio/gpio_control.c",
+                "core/timers.h",
+                "core/timers.c",
+                "core/cause_of_reset.h",
+                "core/cause_of_reset.c",
+                "gpio/status_leds.h",
+                "gpio/status_leds.c"
             ]
         }
     ]

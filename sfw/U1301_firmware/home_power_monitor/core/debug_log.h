@@ -13,8 +13,9 @@
  *       LOG_VERBOSE and LOG_REG compile out completely (zero overhead).
  *   - Verbose (define DEBUG_LOG_VERBOSE at compile time, e.g. -DDEBUG_LOG_VERBOSE):
  *       All log macros prefix output with cyan boot time [      ms.us ms]
- *       sourced from the CP0 core timer (until issue #11 wires up the 1 ms
- *       systick), and LOG_VERBOSE / LOG_REG emit fine-grained / register-level
+ *       sourced from the CP0 core timer early in boot and from the 1 ms
+ *       Timer2 systick once systickInitialize() runs (core/timers.c, #11),
+ *       and LOG_VERBOSE / LOG_REG emit fine-grained / register-level
  *       detail.
  *
  * Color scheme (both default and verbose levels):

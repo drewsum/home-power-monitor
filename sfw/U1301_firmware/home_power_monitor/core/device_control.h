@@ -9,9 +9,9 @@
  *   - PMD gating and status:                    core/pmd.h
  *   - DMA status:                               core/dma.h (#15)
  *   - GPIO / PPS / PPSUnlock / PPSLock:         gpio/gpio_control.h (#10)
+ *   - printTimerStatus:                         core/timers.h (#11)
  *
  * Planned extractions (tracked in GitHub issues):
- *   - printTimerStatus  -> timers module (#11)
  *   - RNGInitialize     -> crypto module (#20)
  */
 
@@ -40,9 +40,6 @@ uint32_t getDeviceID(void);
 const char *getDeviceIDString(uint32_t device_ID);
 uint8_t getRevisionID(void);
 const char *getRevisionIDString(uint8_t revision_ID);
-
-// TODO(#11): Move timer diagnostic printer to timers module.
-void printTimerStatus(uint8_t timer_number);
 
 // TODO(#20): Move hardware random number generator init to crypto module.
 void RNGInitialize(void);
