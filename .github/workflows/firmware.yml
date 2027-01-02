@@ -126,7 +126,7 @@ jobs:
           /tmp/host_tests | tee -a "$GITHUB_STEP_SUMMARY"
 
   build-xc32:
-    name: Build firmware (XC32 ${{ env.XC32_VERSION }})
+    name: Build firmware (XC32 v4.45)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
