@@ -64,19 +64,64 @@ uint32_t getDeviceID(void) {
 }
 
 const char *getDeviceIDString(uint32_t device_ID) {
+    // Verified against PIC32MZ-EF_DFP 1.4.168 ATDF DEVID_DEVID entries
     switch (device_ID) {
+        // 64-pin
+        case 0x7201053u: return "PIC32MZ0512EFE064";
+        case 0x7206053u: return "PIC32MZ0512EFF064";
+        case 0x722E053u: return "PIC32MZ0512EFK064";
+        case 0x7202053u: return "PIC32MZ1024EFE064";
+        case 0x7207053u: return "PIC32MZ1024EFF064";
+        case 0x7203053u: return "PIC32MZ1024EFG064";
+        case 0x7208053u: return "PIC32MZ1024EFH064";
+        case 0x722F053u: return "PIC32MZ1024EFK064";
+        case 0x7230053u: return "PIC32MZ1024EFM064";
+        case 0x7204053u: return "PIC32MZ2048EFG064";
+        case 0x7209053u: return "PIC32MZ2048EFH064";
+        case 0x7231053u: return "PIC32MZ2048EFM064";
+
+        // 100-pin
         case 0x720B053u: return "PIC32MZ0512EFE100";
         case 0x7210053u: return "PIC32MZ0512EFF100";
         case 0x7238053u: return "PIC32MZ0512EFK100";
         case 0x720C053u: return "PIC32MZ1024EFE100";
         case 0x7211053u: return "PIC32MZ1024EFF100";
-        case 0x7239053u: return "PIC32MZ1024EFK100";
         case 0x720D053u: return "PIC32MZ1024EFG100";
         case 0x7212053u: return "PIC32MZ1024EFH100";
+        case 0x7239053u: return "PIC32MZ1024EFK100";
         case 0x723A053u: return "PIC32MZ1024EFM100";
         case 0x720E053u: return "PIC32MZ2048EFG100";
         case 0x7213053u: return "PIC32MZ2048EFH100";
         case 0x723B053u: return "PIC32MZ2048EFM100";
+
+        // 124-pin
+        case 0x7215053u: return "PIC32MZ0512EFE124";
+        case 0x721A053u: return "PIC32MZ0512EFF124";
+        case 0x7242053u: return "PIC32MZ0512EFK124";
+        case 0x7216053u: return "PIC32MZ1024EFE124";
+        case 0x721B053u: return "PIC32MZ1024EFF124";
+        case 0x7217053u: return "PIC32MZ1024EFG124";
+        case 0x721C053u: return "PIC32MZ1024EFH124";
+        case 0x7243053u: return "PIC32MZ1024EFK124";
+        case 0x7244053u: return "PIC32MZ1024EFM124";
+        case 0x7218053u: return "PIC32MZ2048EFG124";
+        case 0x721D053u: return "PIC32MZ2048EFH124";
+        case 0x7245053u: return "PIC32MZ2048EFM124";
+
+        // 144-pin
+        case 0x721F053u: return "PIC32MZ0512EFE144";
+        case 0x7224053u: return "PIC32MZ0512EFF144";
+        case 0x724C053u: return "PIC32MZ0512EFK144";
+        case 0x7220053u: return "PIC32MZ1024EFE144";
+        case 0x7225053u: return "PIC32MZ1024EFF144";
+        case 0x7221053u: return "PIC32MZ1024EFG144";
+        case 0x7226053u: return "PIC32MZ1024EFH144";
+        case 0x724D053u: return "PIC32MZ1024EFK144";
+        case 0x724E053u: return "PIC32MZ1024EFM144";
+        case 0x7222053u: return "PIC32MZ2048EFG144";
+        case 0x7227053u: return "PIC32MZ2048EFH144";
+        case 0x724F053u: return "PIC32MZ2048EFM144";
+
         default:         return "Undefined";
     }
 }
