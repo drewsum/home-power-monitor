@@ -160,15 +160,15 @@ static void uart3SetBridgeState(bool ready) {
 }
 
 bool uart3Initialize(void) {
-    /* Reset ring-buffer indices and statistics */
-    s_tx_head = 0u;
-    s_tx_tail = 0u;
+    /*
+     * Preserve TX ring-buffer contents queued during early boot before
+     * uart3Initialize() ran so every boot-step log flushes over DMA0 once
+     * the bridge becomes ready. Reset RX index and error counters only.
+     */
     s_tx_dma_len = 0u;
     s_tx_dma_active = false;
     s_rx_tail = 0u;
 
-    s_tx_bytes = 0u;
-    s_tx_dropped_bytes = 0u;
     s_tx_dma_errors = 0u;
     s_rx_bytes = 0u;
     s_rx_dma_blocks = 0u;
@@ -249,10 +249,6 @@ bool uart3IsBridgeReady(void) {
 }
 
 bool uart3WriteByte(uint8_t byte) {
-    if (!s_initialized) {
-        return false;
-    }
-
     uint8_t saved_ie = getGlobalInterruptsState();
     disableGlobalInterrupts();
 
@@ -267,7 +263,13 @@ bool uart3WriteByte(uint8_t byte) {
     s_tx_head = next_head;
     s_tx_bytes++;
 
-    uart3KickTxDma();
+    /*
+     * Bytes queued before uart3Initialize() / POS3P3_PGOOD stay in s_tx_buf
+     * and flush automatically via DMA0 once the bridge becomes ready.
+     */
+    if (s_initialized && s_bridge_ready) {
+        uart3KickTxDma();
+    }
 
     setGlobalInterruptsState(saved_ie);
     return true;
