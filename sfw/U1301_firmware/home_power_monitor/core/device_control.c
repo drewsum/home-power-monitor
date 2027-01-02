@@ -1,21 +1,16 @@
 /*
  * File:   device_control.c
  *
- * System unlock/lock/reset, PMD gating, PPS lock helpers, device ID helpers,
- * and peripheral diagnostic printers for PIC32MZ2048EFM100-I/GJX (U1301).
+ * System unlock/lock/reset, delay, and device ID helpers for
+ * PIC32MZ2048EFM100-I/GJX (U1301).
  *
- * Clock tree, PLL, PBCLK, REFCLK, and FSCM code lives in core/pic32mz_clocks.c.
+ * See core/device_control.h for extracted and planned module splits.
  */
 
 #include <xc.h>
 #include <stdio.h>
 
 #include "core/device_control.h"
-
-// Private prototype
-static void printDMAChannel(uint8_t ch, uint32_t con, uint32_t ssa, uint32_t ssiz,
-                            uint32_t sptr, uint32_t dsa, uint32_t dsiz, uint32_t dptr,
-                            uint32_t csiz, uint32_t cptr, uint32_t dat);
 
 void deviceUnlock(void) {
     SYSKEY = 0x00000000;
@@ -44,92 +39,6 @@ void softwareDelay(uint32_t inputDelay) {
     }
 }
 
-void PMDInitialize(void) {
-    // Unlock PMD (PMDL1WAY = ON allows one unlock/lock sequence per reset)
-    PMDUnlock();
-
-    // PMD1: Keep ADC enabled; disable CVREF
-    PMD1bits.ADCMD = 0;
-    PMD1bits.CVRMD = 1;
-
-    // PMD2: Disable analog comparators
-    PMD2bits.CMP1MD = 1;
-    PMD2bits.CMP2MD = 1;
-
-    // PMD3: Disable all Input Capture and Output Compare modules
-    PMD3bits.IC1MD = 1;
-    PMD3bits.IC2MD = 1;
-    PMD3bits.IC3MD = 1;
-    PMD3bits.IC4MD = 1;
-    PMD3bits.IC5MD = 1;
-    PMD3bits.IC6MD = 1;
-    PMD3bits.IC7MD = 1;
-    PMD3bits.IC8MD = 1;
-    PMD3bits.IC9MD = 1;
-    PMD3bits.OC1MD = 1;
-    PMD3bits.OC2MD = 1;
-    PMD3bits.OC3MD = 1;
-    PMD3bits.OC4MD = 1;
-    PMD3bits.OC5MD = 1;
-    PMD3bits.OC6MD = 1;
-    PMD3bits.OC7MD = 1;
-    PMD3bits.OC8MD = 1;
-    PMD3bits.OC9MD = 1;
-
-    // PMD4: Keep Timers 1-9 enabled for system tick, sampling, and diagnostics
-    PMD4bits.T1MD = 0;
-    PMD4bits.T2MD = 0;
-    PMD4bits.T3MD = 0;
-    PMD4bits.T4MD = 0;
-    PMD4bits.T5MD = 0;
-    PMD4bits.T6MD = 0;
-    PMD4bits.T7MD = 0;
-    PMD4bits.T8MD = 0;
-    PMD4bits.T9MD = 0;
-
-    // PMD5: Keep UART3 and I2C1 enabled; disable unused serial, CAN, and USB
-    // (USBMD = 1 per issue #5: VUSB3V3 is tied to ground, VBUS/USBID are NC)
-    PMD5bits.U1MD   = 1;
-    PMD5bits.U2MD   = 1;
-    PMD5bits.U3MD   = 0;
-    PMD5bits.U4MD   = 1;
-    PMD5bits.U5MD   = 1;
-    PMD5bits.U6MD   = 1;
-    PMD5bits.SPI1MD = 1;
-    PMD5bits.SPI2MD = 1;
-    PMD5bits.SPI3MD = 1;
-    PMD5bits.SPI4MD = 1;
-    PMD5bits.SPI5MD = 1;
-    PMD5bits.SPI6MD = 1;
-    PMD5bits.I2C1MD = 0;
-    PMD5bits.I2C2MD = 1;
-    PMD5bits.I2C3MD = 1;
-    PMD5bits.I2C4MD = 1;
-    PMD5bits.I2C5MD = 1;
-    PMD5bits.USBMD  = 1;
-    PMD5bits.CAN1MD = 1;
-    PMD5bits.CAN2MD = 1;
-
-    // PMD6: Keep RTCC, REFCLKO1, REFCLKO2, SQI1, and ETH enabled;
-    // disable REFCLKO3, REFCLKO4, PMP, and EBI
-    PMD6bits.RTCCMD  = 0;
-    PMD6bits.REFO1MD = 0;
-    PMD6bits.REFO2MD = 0;
-    PMD6bits.REFO3MD = 1;
-    PMD6bits.REFO4MD = 1;
-    PMD6bits.PMPMD   = 1;
-    PMD6bits.EBIMD   = 1;
-    PMD6bits.SQI1MD  = 0;
-    PMD6bits.ETHMD   = 0;
-
-    // PMD7: Keep DMA and RNG enabled; disable Crypto engine
-    PMD7bits.DMAMD   = 0;
-    PMD7bits.RNGMD   = 0;
-    PMD7bits.CRYPTMD = 1;
-
-    PMDLock();
-}
-
 void PPSUnlock(void) {
     deviceUnlock();
     CFGCONbits.IOLOCK = 0;
@@ -139,18 +48,6 @@ void PPSUnlock(void) {
 void PPSLock(void) {
     deviceUnlock();
     CFGCONbits.IOLOCK = 1;
-    deviceLock();
-}
-
-void PMDUnlock(void) {
-    deviceUnlock();
-    CFGCONbits.PMDLOCK = 0;
-    deviceLock();
-}
-
-void PMDLock(void) {
-    deviceUnlock();
-    CFGCONbits.PMDLOCK = 1;
     deviceLock();
 }
 
@@ -195,63 +92,6 @@ const char *getRevisionIDString(uint8_t revision_ID) {
         case 0x6u: return "B2";
         default:   return "Undefined";
     }
-}
-
-void printPMDStatus(void) {
-    printf("Peripheral Module Disable Status:\r\n");
-
-    // PMD1
-    printf("    ADC Enabled:                %s\r\n", PMD1bits.ADCMD ? "F" : "T");
-    printf("    Comparator VREF Enabled:    %s\r\n", PMD1bits.CVRMD ? "F" : "T");
-
-    // PMD2
-    printf("    Comparator 1 Enabled:       %s\r\n", PMD2bits.CMP1MD ? "F" : "T");
-    printf("    Comparator 2 Enabled:       %s\r\n", PMD2bits.CMP2MD ? "F" : "T");
-
-    // PMD3
-    printf("    IC1..IC9 Enabled:           %s %s %s %s %s %s %s %s %s\r\n",
-           PMD3bits.IC1MD ? "F" : "T", PMD3bits.IC2MD ? "F" : "T", PMD3bits.IC3MD ? "F" : "T",
-           PMD3bits.IC4MD ? "F" : "T", PMD3bits.IC5MD ? "F" : "T", PMD3bits.IC6MD ? "F" : "T",
-           PMD3bits.IC7MD ? "F" : "T", PMD3bits.IC8MD ? "F" : "T", PMD3bits.IC9MD ? "F" : "T");
-    printf("    OC1..OC9 Enabled:           %s %s %s %s %s %s %s %s %s\r\n",
-           PMD3bits.OC1MD ? "F" : "T", PMD3bits.OC2MD ? "F" : "T", PMD3bits.OC3MD ? "F" : "T",
-           PMD3bits.OC4MD ? "F" : "T", PMD3bits.OC5MD ? "F" : "T", PMD3bits.OC6MD ? "F" : "T",
-           PMD3bits.OC7MD ? "F" : "T", PMD3bits.OC8MD ? "F" : "T", PMD3bits.OC9MD ? "F" : "T");
-
-    // PMD4
-    printf("    T1..T9 Enabled:             %s %s %s %s %s %s %s %s %s\r\n",
-           PMD4bits.T1MD ? "F" : "T", PMD4bits.T2MD ? "F" : "T", PMD4bits.T3MD ? "F" : "T",
-           PMD4bits.T4MD ? "F" : "T", PMD4bits.T5MD ? "F" : "T", PMD4bits.T6MD ? "F" : "T",
-           PMD4bits.T7MD ? "F" : "T", PMD4bits.T8MD ? "F" : "T", PMD4bits.T9MD ? "F" : "T");
-
-    // PMD5
-    printf("    UART1..UART6 Enabled:       %s %s %s %s %s %s\r\n",
-           PMD5bits.U1MD ? "F" : "T", PMD5bits.U2MD ? "F" : "T", PMD5bits.U3MD ? "F" : "T",
-           PMD5bits.U4MD ? "F" : "T", PMD5bits.U5MD ? "F" : "T", PMD5bits.U6MD ? "F" : "T");
-    printf("    SPI1..SPI6 Enabled:         %s %s %s %s %s %s\r\n",
-           PMD5bits.SPI1MD ? "F" : "T", PMD5bits.SPI2MD ? "F" : "T", PMD5bits.SPI3MD ? "F" : "T",
-           PMD5bits.SPI4MD ? "F" : "T", PMD5bits.SPI5MD ? "F" : "T", PMD5bits.SPI6MD ? "F" : "T");
-    printf("    I2C1..I2C5 Enabled:         %s %s %s %s %s\r\n",
-           PMD5bits.I2C1MD ? "F" : "T", PMD5bits.I2C2MD ? "F" : "T", PMD5bits.I2C3MD ? "F" : "T",
-           PMD5bits.I2C4MD ? "F" : "T", PMD5bits.I2C5MD ? "F" : "T");
-    printf("    USB Enabled:                %s\r\n", PMD5bits.USBMD ? "F" : "T");
-    printf("    CAN1..CAN2 Enabled:         %s %s\r\n",
-           PMD5bits.CAN1MD ? "F" : "T", PMD5bits.CAN2MD ? "F" : "T");
-
-    // PMD6
-    printf("    RTCC Enabled:               %s\r\n", PMD6bits.RTCCMD ? "F" : "T");
-    printf("    REFCLK1..REFCLK4 Enabled:   %s %s %s %s\r\n",
-           PMD6bits.REFO1MD ? "F" : "T", PMD6bits.REFO2MD ? "F" : "T",
-           PMD6bits.REFO3MD ? "F" : "T", PMD6bits.REFO4MD ? "F" : "T");
-    printf("    PMP Enabled:                %s\r\n", PMD6bits.PMPMD ? "F" : "T");
-    printf("    EBI Enabled:                %s\r\n", PMD6bits.EBIMD ? "F" : "T");
-    printf("    SQI1 Enabled:               %s\r\n", PMD6bits.SQI1MD ? "F" : "T");
-    printf("    Ethernet Enabled:           %s\r\n", PMD6bits.ETHMD ? "F" : "T");
-
-    // PMD7
-    printf("    DMA Enabled:                %s\r\n", PMD7bits.DMAMD ? "F" : "T");
-    printf("    RNG Enabled:                %s\r\n", PMD7bits.RNGMD ? "F" : "T");
-    printf("    Crypto Enabled:             %s\r\n", PMD7bits.CRYPTMD ? "F" : "T");
 }
 
 void printTimerStatus(uint8_t timer_number) {
@@ -307,45 +147,6 @@ void printTimerStatus(uint8_t timer_number) {
     printf("    Source: %s, TMR: %lu, PR: %lu, Prescaler: %s\r\n",
            tcs ? "External" : "PBCLK3",
            (unsigned long)tmr, (unsigned long)pr, prescale_type_b[tckps & 0x7u]);
-}
-
-static void printDMAChannel(uint8_t ch, uint32_t con, uint32_t ssa, uint32_t ssiz,
-                            uint32_t sptr, uint32_t dsa, uint32_t dsiz, uint32_t dptr,
-                            uint32_t csiz, uint32_t cptr, uint32_t dat) {
-    printf("DMA Channel %u Status:\r\n", (unsigned)ch);
-    printf("    Enabled: %s, Busy: %s, Pattern Match: %s (CHPIGN=0x%02lX)\r\n",
-           (con & _DCH0CON_CHEN_MASK) ? "Yes" : "No",
-           (con & _DCH0CON_CHBUSY_MASK) ? "Yes" : "No",
-           (con & _DCH0CON_CHPIGNEN_MASK) ? "Enabled" : "Disabled",
-           (unsigned long)((con & _DCH0CON_CHPIGN_MASK) >> _DCH0CON_CHPIGN_POSITION));
-    printf("    SSA=0x%08lX SSIZ=0x%08lX SPTR=0x%08lX\r\n",
-           (unsigned long)ssa, (unsigned long)ssiz, (unsigned long)sptr);
-    printf("    DSA=0x%08lX DSIZ=0x%08lX DPTR=0x%08lX\r\n",
-           (unsigned long)dsa, (unsigned long)dsiz, (unsigned long)dptr);
-    printf("    CSIZ=0x%08lX CPTR=0x%08lX DAT=0x%04lX\r\n",
-           (unsigned long)csiz, (unsigned long)cptr, (unsigned long)dat);
-}
-
-void printDMAStatus(void) {
-    printf("Direct Memory Access Controller Status:\r\n");
-    printf("    DMA Controller: %s, Suspended: %s, Busy: %s\r\n",
-           DMACONbits.ON ? "On" : "Off",
-           DMACONbits.SUSPEND ? "Yes" : "No",
-           DMACONbits.DMABUSY ? "Yes" : "No");
-    printf("    Last Error: %s on Ch %u at 0x%08lX\r\n",
-           DMASTATbits.RDWR ? "Read" : "Write",
-           (unsigned)DMASTATbits.DMACH,
-           (unsigned long)DMAADDR);
-    printf("    DMA CRC: %s\r\n", DCRCCONbits.CRCEN ? "Enabled" : "Disabled");
-
-    printDMAChannel(0u, DCH0CON, DCH0SSA, DCH0SSIZ, DCH0SPTR, DCH0DSA, DCH0DSIZ, DCH0DPTR, DCH0CSIZ, DCH0CPTR, DCH0DAT);
-    printDMAChannel(1u, DCH1CON, DCH1SSA, DCH1SSIZ, DCH1SPTR, DCH1DSA, DCH1DSIZ, DCH1DPTR, DCH1CSIZ, DCH1CPTR, DCH1DAT);
-    printDMAChannel(2u, DCH2CON, DCH2SSA, DCH2SSIZ, DCH2SPTR, DCH2DSA, DCH2DSIZ, DCH2DPTR, DCH2CSIZ, DCH2CPTR, DCH2DAT);
-    printDMAChannel(3u, DCH3CON, DCH3SSA, DCH3SSIZ, DCH3SPTR, DCH3DSA, DCH3DSIZ, DCH3DPTR, DCH3CSIZ, DCH3CPTR, DCH3DAT);
-    printDMAChannel(4u, DCH4CON, DCH4SSA, DCH4SSIZ, DCH4SPTR, DCH4DSA, DCH4DSIZ, DCH4DPTR, DCH4CSIZ, DCH4CPTR, DCH4DAT);
-    printDMAChannel(5u, DCH5CON, DCH5SSA, DCH5SSIZ, DCH5SPTR, DCH5DSA, DCH5DSIZ, DCH5DPTR, DCH5CSIZ, DCH5CPTR, DCH5DAT);
-    printDMAChannel(6u, DCH6CON, DCH6SSA, DCH6SSIZ, DCH6SPTR, DCH6DSA, DCH6DSIZ, DCH6DPTR, DCH6CSIZ, DCH6CPTR, DCH6DAT);
-    printDMAChannel(7u, DCH7CON, DCH7SSA, DCH7SSIZ, DCH7SPTR, DCH7DSA, DCH7DSIZ, DCH7DPTR, DCH7CSIZ, DCH7CPTR, DCH7DAT);
 }
 
 void RNGInitialize(void) {

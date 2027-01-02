@@ -11,7 +11,7 @@
 #include "core/pic32mzef_configuration.h"
 #include "core/prefetch.h"
 #include "core/pic32mz_clocks.h"
-#include "core/device_control.h"
+#include "core/pmd.h"
 
 int main(void) {
     // Configure flash wait states and predictive prefetch before/for 200 MHz operation

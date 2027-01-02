@@ -1,10 +1,18 @@
 /*
  * File:   device_control.h
  *
- * System unlock/lock/reset, PMD gating, PPS lock helpers, device ID helpers,
- * and peripheral diagnostic printers for PIC32MZ2048EFM100-I/GJX (U1301).
+ * System unlock/lock/reset, delay, and device ID helpers for
+ * PIC32MZ2048EFM100-I/GJX (U1301).
  *
- * Clock tree, PLL, PBCLK, REFCLK, and FSCM code lives in core/pic32mz_clocks.h.
+ * Extracted modules:
+ *   - Clock tree / PLL / PBCLK / REFCLK / FSCM: core/pic32mz_clocks.h (#8)
+ *   - PMD gating and status:                    core/pmd.h
+ *   - DMA status:                               core/dma.h (#15)
+ *
+ * Planned extractions (tracked in GitHub issues):
+ *   - PPSUnlock/PPSLock -> GPIO/PPS module (#10)
+ *   - printTimerStatus  -> timers module (#11)
+ *   - RNGInitialize     -> crypto module (#20)
  */
 
 #ifndef _DEVICE_CONTROL_H
@@ -26,15 +34,9 @@ void deviceReset(void);
 // Blocking software delay loop
 void softwareDelay(uint32_t inputDelay);
 
-// Disable unused peripheral clocks via PMD1..PMD7 (including USBMD = 1 per #5).
-// Locks PMD when finished (PMDL1WAY = ON allows one unlock/lock sequence per reset).
-void PMDInitialize(void);
-
-// PPS and PMD lock/unlock helpers (one-way per reset with IOL1WAY/PMDL1WAY = ON)
+// PPS lock/unlock helpers (to move to GPIO/PPS module in #10)
 void PPSUnlock(void);
 void PPSLock(void);
-void PMDUnlock(void);
-void PMDLock(void);
 
 // Device identification helpers
 char *getStringSerialNumber(void);
@@ -43,12 +45,10 @@ const char *getDeviceIDString(uint32_t device_ID);
 uint8_t getRevisionID(void);
 const char *getRevisionIDString(uint8_t revision_ID);
 
-// Diagnostic status printers
-void printPMDStatus(void);
+// Timer diagnostic printer (to move to timers module in #11)
 void printTimerStatus(uint8_t timer_number);
-void printDMAStatus(void);
 
-// Initialize the hardware random number generator
+// Hardware random number generator init (to move to crypto module in #20)
 void RNGInitialize(void);
 
 #endif /* _DEVICE_CONTROL_H */
