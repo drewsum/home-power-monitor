@@ -11,11 +11,16 @@
 #include "core/pic32mzef_configuration.h"
 #include "core/debug_log.h"
 #include "core/device_control.h"
+#include "core/exceptions.h"
+#include "core/interrupt_control.h"
 #include "core/prefetch.h"
 #include "core/pic32mz_clocks.h"
 #include "core/pmd.h"
 
 int main(void) {
+    // Configure multi-vector interrupts and shadow register sets (global IE remains off)
+    bool irq_ok = interruptControllerInitialize();
+
     // Configure flash wait states and predictive prefetch before/for 200 MHz operation
     bool prefetch_ok = prefetchInitialize();
 
@@ -34,15 +39,22 @@ int main(void) {
              getRevisionIDString(rev_id),
              (unsigned long)dev_id,
              getStringSerialNumber());
-    LOG_INFO("Init summary: prefetch=%s, clocks=%s, PMD=done\r\n",
+    LOG_INFO("Init summary: irq=%s, prefetch=%s, clocks=%s, PMD=done\r\n",
+             irq_ok ? "OK" : "FAIL",
              prefetch_ok ? "OK" : "FAIL",
              clocks_ok ? "OK" : "FAIL");
+    if (!irq_ok) {
+        LOG_WARN("Interrupt controller initialization verification failed\r\n");
+    }
     if (!prefetch_ok) {
         LOG_WARN("Prefetch initialization verification failed\r\n");
     }
     if (!clocks_ok) {
         LOG_WARN("Clock initialization verification failed\r\n");
     }
+
+    // Report any CPU exception latched in persistent RAM prior to reset
+    exceptionsPrintLastFault();
 
     while (true) {
         // Monitor Fail-Safe Clock Monitor status (hook into error handler in issue #25)

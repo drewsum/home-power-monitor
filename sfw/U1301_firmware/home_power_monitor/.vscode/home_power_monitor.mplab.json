@@ -1,62 +1,62 @@
-﻿{
-    "version":  "1.10",
-    "configurations":  [
-                           {
-                               "name":  "default",
-                               "id":  "",
-                               "device":  "PIC32MZ2048EFM100",
-                               "imagePath":  "./out/home_power_monitor/default.elf",
-                               "toolProperties":  "default-tool-base",
-                               "tool":  "PICkit 4",
-                               "packs":  [
-                                             {
-                                                 "name":  "PIC32MZ-EF_DFP",
-                                                 "vendor":  "Microchip",
-                                                 "version":  "1.4.168"
-                                             }
-                                         ],
-                               "fileSet":  "default",
-                               "toolchain":  "default-XC32"
-                           }
-                       ],
-    "propertyGroups":  [
-                           {
-                               "name":  "default-XC32",
-                               "type":  "toolchain",
-                               "provider":  "microchip.toolchains:xc32@4.45",
-                               "properties":  {
-
-                                              }
-                           },
-                           {
-                               "name":  "default-tool-base",
-                               "type":  "tool",
-                               "properties":  {
-
-                                              }
-                           }
-                       ],
-    "fileSets":  [
-                     {
-                         "name":  "default",
-                         "files":  [
-                                       "core/debug_log.c",
-                                       "core/debug_log.h",
-                                       "core/device_control.c",
-                                       "core/device_control.h",
-                                       "core/dma.c",
-                                       "core/dma.h",
-                                       "core/pic32mz_clocks.c",
-                                       "core/pic32mz_clocks.h",
-                                       "core/pic32mzef_configuration.h",
-                                       "core/pmd.c",
-                                       "core/pmd.h",
-                                       "core/prefetch.c",
-                                       "core/prefetch.h",
-                                       "core/terminal_control.c",
-                                       "core/terminal_control.h",
-                                       "main.c"
-                                   ]
-                     }
-                 ]
+{
+    "version": "1.10",
+    "configurations": [
+        {
+            "name": "default",
+            "id": "",
+            "device": "PIC32MZ2048EFM100",
+            "imagePath": "./out/home_power_monitor/default.elf",
+            "toolProperties": "default-tool-base",
+            "tool": "PICkit 4",
+            "packs": [
+                {
+                    "name": "PIC32MZ-EF_DFP",
+                    "vendor": "Microchip",
+                    "version": "1.4.168"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "default-XC32"
+        }
+    ],
+    "propertyGroups": [
+        {
+            "name": "default-XC32",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc32@4.45",
+            "properties": {}
+        },
+        {
+            "name": "default-tool-base",
+            "type": "tool",
+            "properties": {}
+        }
+    ],
+    "fileSets": [
+        {
+            "name": "default",
+            "files": [
+                "core/device_control.c",
+                "core/device_control.h",
+                "core/dma.c",
+                "core/dma.h",
+                "core/pic32mz_clocks.c",
+                "core/pic32mz_clocks.h",
+                "core/pic32mzef_configuration.h",
+                "core/pmd.c",
+                "core/pmd.h",
+                "core/prefetch.c",
+                "core/prefetch.h",
+                "main.c",
+                "core/debug_log.h",
+                "core/debug_log.c",
+                "core/terminal_control.h",
+                "core/terminal_control.c",
+                "core/interrupt_control.h",
+                "core/interrupt_control.c",
+                "core/exceptions.h",
+                "core/exceptions.c"
+            ]
+        }
+    ]
 }
