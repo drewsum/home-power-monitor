@@ -1,0 +1,9 @@
+// cppcheck suppressions for PIC32MZ EF bare-metal firmware
+missingIncludeSystem
+unusedFunction
+// Volatile SFR reads/writes are intentional on MCUs
+knownConditionTrueFalse
+// Designated initializers and XC32 attributes
+syntaxError:*p32mz*
+// Suppress informational notes
+information
